@@ -1,0 +1,36 @@
+{
+  "registered_at": "2026-11-18T10:09:59.941034+08:00",
+  "purpose": "First public-input numerical audit of TCA 24 charts, B0, quantized ordinary and competition assignment.",
+  "scope": "Artificial example first, then the same three previously selected dev parents. No truth/pose labels are loaded.",
+  "dev_scene_ids": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "dev_tasks": "tasks/tca_foundations_dev.csv",
+  "dev_task_sha256": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5",
+  "artificial_input": "runs/artificial_g0_input2/public",
+  "manifest": "runs/20261117_phase1_verified/eval/core_manifest_v1.csv",
+  "seed": 20261118,
+  "halfwidths": [
+    1.0,
+    0.25,
+    0.00390625,
+    0.000244140625,
+    0.0
+  ],
+  "samples_per_cell": 8,
+  "root_count": 24,
+  "expected_cells_per_scene": 120,
+  "expected_samples_per_scene": 960,
+  "assignment_scale_bits": 32,
+  "precision_mode": "prototype_float64",
+  "formal_bound_validity_established": false,
+  "source_hash": "7aa99bd319249700c2531f932a4208698eff09cf83e41e85bcc1f697bffe1c8b",
+  "script_sha256": "a2abd6181bff3623ed5505395b9e7d5b8a1295551a21449b28b0ca724e2636ab",
+  "stop_on_counterexample": true,
+  "outputs": [
+    "runs/20261118_tca_foundations/artif",
+    "runs/20261118_tca_foundations/dev"
+  ]
+}

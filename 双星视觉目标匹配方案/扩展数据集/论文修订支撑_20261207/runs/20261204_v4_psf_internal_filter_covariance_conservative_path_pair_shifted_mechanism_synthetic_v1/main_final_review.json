@@ -1,0 +1,57 @@
+{
+  "decision": "The conservative path-and-pair whole-window guard passes an independent fresh synthetic confirmation under the held-out heavy-tailed supported-refit mechanism and is the current leading candidate for this abstract timestamped-2D tracking problem.",
+  "kind": "main_review_after_conservative_path_pair_guard_shifted_mechanism_confirmation_v1",
+  "next_study": {
+    "candidate": "Run a project-input compatibility and data-contract audit, then perform project-level validation only if an independently defined reference or truth protocol exists; retain the candidate as synthetic-only until that validation.",
+    "rationale": "The guard is now supported across three synthetic cohorts, including a fresh heavy-tailed confirmation. Remaining uncertainty is transfer to the project observation stream and the absence or quality of project-level truth.",
+    "requirements": [
+      "Verify the project input exposes the two comparable observation streams and frame support metadata required by the candidate.",
+      "Do not use project labels or project metrics to tune the candidate before an evaluation protocol is frozen.",
+      "If no valid project truth/reference exists, report compatibility and failure diagnostics only.",
+      "No production parameter or project metric change before external validation."
+    ],
+    "status": "Synthetic candidate confirmed; project compatibility audit is next."
+  },
+  "production_parameters_changed": false,
+  "project_metrics_updated": false,
+  "reason": "The frozen candidate retained the fixed covariance scale and ambiguity rule, then added two label-free structural checks: refined stable complete endpoint paths must be retained and total within-track observation-pair count must not decrease. On 128 fresh non-overlapping cases, it improved transition-group association recall by 5.95 percentage points with a 95% stratified case-bootstrap interval of [3.89, 8.09] points. Every registered per-case safety gate passed and independent replay/recount matched.",
+  "results": {
+    "all_registered_tracking_gates_passed": true,
+    "bootstrap_95_percentile_interval": [
+      0.03887867647058818,
+      0.08085171568627458
+    ],
+    "bootstrap_lower_bound_above_zero": true,
+    "confirmation_statistics_sha256": "77e491ac842cc78a60d3834ed911f782f60e3c046f01eec9613405df2d568da9",
+    "evaluation_sha256": "aa11a29a0701d56695e875fac00b753d523029b442e53b7ddaabcc7af5d78566",
+    "independent_review_sha256": "20b4b5df57503f74e1b049bbc421a3ea91a06210cdd26f8689e052b6b140fa4c",
+    "measurement_calibration": {
+      "ambiguity_guard_scale_010": {
+        "coverage_68_27": 0.25,
+        "coverage_95": 0.45535714285714285,
+        "mean_gaussian_nll": 8.45008103962346,
+        "mean_mahalanobis2": 26.6340368163991,
+        "measurements": 224
+      },
+      "identical_by_construction": true,
+      "refined": {
+        "coverage_68_27": 0.25,
+        "coverage_95": 0.45535714285714285,
+        "mean_gaussian_nll": 8.45008103962346,
+        "mean_mahalanobis2": 26.6340368163991,
+        "measurements": 224
+      }
+    },
+    "sample_cases": 128,
+    "transition_association_recall_difference": 0.059466911764705865,
+    "transition_association_recall_guard": 0.9265625,
+    "transition_association_recall_refined": 0.8670955882352941
+  },
+  "scope_limits": [
+    "Abstract timestamped 2D synthetic sequences only.",
+    "The cohort uses independent Student-t df=3 perturbations on supported refined pair observations.",
+    "No project images, project truth, ephemerides, project metrics, or production parameters were used.",
+    "The internal covariance remains a tracker weighting intervention; the public coordinates and reported measurement covariance are unchanged.",
+    "The poor marginal Gaussian calibration in this stress mechanism is evidence that the candidate does not establish calibrated uncertainty."
+  ]
+}

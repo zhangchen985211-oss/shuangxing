@@ -1,0 +1,792 @@
+# 场景目录 (scenario catalog) -- 由 proto/make_splits.py 生成，勿手改
+# 一个 cell = 一组固定参数；每个 cell 内 scenes 个独立窗口
+version: v1.0
+seed0: 20261102
+cells:
+  - config_id: "N0_K2_s2_B100_R800_d480_static_pa6pb6"
+    family: null_correspondence
+    split: challenge
+    n_scenes: 100
+    N: 0
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      null_h0_supported: 100
+  - config_id: "N0_K2_s2_B100_R800_d480_static_pa8pb8"
+    family: null_correspondence
+    split: challenge
+    n_scenes: 100
+    N: 0
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      null_h0_supported: 100
+  - config_id: "N5_K2_s2_B100_R800_d480_static"
+    family: correspondence_boundary
+    split: test_id
+    n_scenes: 500
+    N: 5
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 17
+      phys_certified_unique: 478
+      underdetermined: 5
+  - config_id: "N6_K1_s2_B100_R800_d480_static"
+    family: correspondence_boundary
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 1
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      underdetermined: 500
+  - config_id: "N6_K2_s1_B100_R800_d480_static"
+    family: information_diversity
+    split: test_ood
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 1.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 37
+      phys_certified_unique: 463
+  - config_id: "N6_K2_s2_B100_R800_d0_static"
+    family: information_diversity
+    split: dev
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 0.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 63
+      phys_certified_unique: 7
+      underdetermined: 430
+  - config_id: "N6_K2_s2_B100_R800_d120_static"
+    family: information_diversity
+    split: calibration
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 120.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 9
+      phys_certified_unique: 489
+      underdetermined: 2
+  - config_id: "N6_K2_s2_B100_R800_d1800_static"
+    family: information_diversity
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 202
+      phys_certified_unique: 298
+  - config_id: "N6_K2_s2_B100_R800_d1800_static_dt10"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 123
+      phys_certified_unique: 206
+      true_failed: 171
+  - config_id: "N6_K2_s2_B100_R800_d1800_static_dt100"
+    family: timing_error
+    split: challenge
+    n_scenes: 50
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 1
+      phys_certified_unique: 1
+      true_failed: 48
+  - config_id: "N6_K2_s2_B100_R800_d1800_static_dt5"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 193
+      phys_certified_unique: 292
+      true_failed: 15
+  - config_id: "N6_K2_s2_B100_R800_d1800_static_dt50"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 2.09e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 20
+      phys_certified_unique: 27
+      true_failed: 453
+  - config_id: "N6_K2_s2_B100_R800_d240_static"
+    family: information_diversity
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 240.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 2
+      phys_certified_unique: 497
+      underdetermined: 1
+  - config_id: "N6_K2_s2_B100_R800_d480_free"
+    family: pose_drift
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: free
+    relative_pose_change_truth: 0.00730285
+    baseline_drift_frac_truth: 0.00133241
+    verdicts:
+      phys_certified_unique: 44
+      true_failed: 456
+  - config_id: "N6_K2_s2_B100_R800_d480_m1_r0.2b0.2"
+    family: continuous_motion
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: m1
+    relative_pose_change_truth: 0.0002
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 2
+      phys_certified_unique: 98
+  - config_id: "N6_K2_s2_B100_R800_d480_m1_r20b0.2"
+    family: continuous_motion
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: m1
+    relative_pose_change_truth: 0.02
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      phys_certified_unique: 9
+      true_failed: 91
+  - config_id: "N6_K2_s2_B100_R800_d480_m1_r2b0.2"
+    family: continuous_motion
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: m1
+    relative_pose_change_truth: 0.002
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 1
+      phys_certified_unique: 96
+      true_failed: 3
+  - config_id: "N6_K2_s2_B100_R800_d480_smooth"
+    family: pose_drift
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: smooth
+    relative_pose_change_truth: 0.03
+    baseline_drift_frac_truth: 0.00132033
+    verdicts:
+      phys_certified_unique: 19
+      true_failed: 481
+  - config_id: "N6_K2_s2_B100_R800_d480_static"
+    family: nominal
+    split: calibration
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 4
+      phys_certified_unique: 496
+  - config_id: "N6_K2_s2_B100_R800_d480_static_collinear100"
+    family: spatial_degeneracy
+    split: challenge
+    n_scenes: 200
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      underdetermined: 200
+  - config_id: "N6_K2_s2_B100_R800_d480_static_collinear2000"
+    family: spatial_degeneracy
+    split: challenge
+    n_scenes: 200
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.71e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      underdetermined: 200
+  - config_id: "N6_K2_s2_B100_R800_d480_static_dt10"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 5
+      phys_certified_unique: 495
+  - config_id: "N6_K2_s2_B100_R800_d480_static_dt5"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.71e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 1
+      phys_certified_unique: 499
+  - config_id: "N6_K2_s2_B100_R800_d480_static_dt50"
+    family: timing_error
+    split: challenge
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 2
+      phys_certified_unique: 263
+      true_failed: 235
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pa0pb1"
+    family: partial_overlap
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      partial_ambiguous: 25
+      partial_unique: 75
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pa1pb0"
+    family: partial_overlap
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      partial_ambiguous: 30
+      partial_unique: 70
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pd085"
+    family: degraded_detection
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      degraded_ambiguous: 1
+      degraded_unique: 38
+      underdetermined_coverage: 61
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pd085fa05"
+    family: degraded_detection
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      degraded_ambiguous: 2
+      degraded_infeasible: 8
+      degraded_unique: 41
+      underdetermined_coverage: 49
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pd095"
+    family: degraded_detection
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      degraded_ambiguous: 9
+      degraded_unique: 81
+      underdetermined_coverage: 10
+  - config_id: "N6_K2_s2_B100_R800_d480_static_pd1"
+    family: degraded_detection
+    split: challenge
+    n_scenes: 100
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.71e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      degraded_ambiguous: 26
+      degraded_unique: 74
+  - config_id: "N6_K2_s2_B100_R800_d60_static"
+    family: information_diversity
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 60.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 12
+      phys_certified_unique: 477
+      underdetermined: 11
+  - config_id: "N6_K2_s2_B2.4_R800_d1800_static"
+    family: parallax_sweep
+    split: pressure
+    n_scenes: 50
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 2.4
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 18
+      phys_certified_unique: 30
+      underdetermined: 2
+  - config_id: "N6_K2_s2_B2.4_R800_d480_static"
+    family: parallax_sweep
+    split: pressure
+    n_scenes: 50
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 2.4
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 18
+      phys_certified_unique: 32
+  - config_id: "N6_K2_s2_B200_R800_d480_static"
+    family: parallax_sweep
+    split: calibration
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 200.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 1
+      lin_certified_unique: 1
+      phys_certified_unique: 498
+  - config_id: "N6_K2_s2_B24_R800_d1800_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 24.0
+    R_km: 800.0
+    los_disp_as: 1800.0
+    geom: static
+    relative_pose_change_truth: 1.71e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 4
+      lin_certified_unique: 3
+      phys_certified_unique: 493
+  - config_id: "N6_K2_s2_B24_R800_d240_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 24.0
+    R_km: 800.0
+    los_disp_as: 240.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 18
+      phys_certified_unique: 471
+      underdetermined: 11
+  - config_id: "N6_K2_s2_B24_R800_d480_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 24.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 22
+      phys_certified_unique: 471
+      underdetermined: 7
+  - config_id: "N6_K2_s2_B50_R800_d240_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 50.0
+    R_km: 800.0
+    los_disp_as: 240.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 13
+      phys_certified_unique: 486
+      underdetermined: 1
+  - config_id: "N6_K2_s2_B50_R800_d480_static"
+    family: parallax_sweep
+    split: calibration
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 50.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 7
+      phys_certified_unique: 493
+  - config_id: "N6_K2_s2_B8_R800_d480_static"
+    family: parallax_sweep
+    split: pressure
+    n_scenes: 50
+    N: 6
+    K: 2
+    sig_as: 2.0
+    B_km: 8.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 7
+      phys_certified_unique: 43
+  - config_id: "N6_K2_s5_B100_R800_d480_static"
+    family: information_diversity
+    split: test_ood
+    n_scenes: 500
+    N: 6
+    K: 2
+    sig_as: 5.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 12
+      phys_certified_unique: 485
+      underdetermined: 3
+  - config_id: "N6_K3_s2_B100_R800_d480_static"
+    family: nominal
+    split: calibration
+    n_scenes: 500
+    N: 6
+    K: 3
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 1.21e-06
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 11
+      phys_certified_unique: 489
+  - config_id: "N7_K2_s2_B100_R800_d480_static"
+    family: nominal
+    split: test_id
+    n_scenes: 500
+    N: 7
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 3
+      lin_certified_unique: 5
+      phys_certified_unique: 492
+  - config_id: "N7_K3_s2_B100_R800_d480_static"
+    family: nominal
+    split: test_id
+    n_scenes: 500
+    N: 7
+    K: 3
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 2
+      phys_certified_unique: 498
+  - config_id: "N8_K2_s2_B100_R800_d480_static"
+    family: nominal
+    split: test_id
+    n_scenes: 500
+    N: 8
+    K: 2
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 70
+      phys_certified_unique: 430
+  - config_id: "N8_K2_s2_B24_R800_d480_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 8
+    K: 2
+    sig_as: 2.0
+    B_km: 24.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 1
+      phys_certified_unique: 499
+  - config_id: "N8_K2_s2_B50_R800_d480_static"
+    family: parallax_sweep
+    split: test_id
+    n_scenes: 500
+    N: 8
+    K: 2
+    sig_as: 2.0
+    B_km: 50.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      lin_certified_unique: 7
+      phys_certified_unique: 493
+  - config_id: "N8_K3_s2_B100_R800_d480_static"
+    family: nominal
+    split: test_id
+    n_scenes: 500
+    N: 8
+    K: 3
+    sig_as: 2.0
+    B_km: 100.0
+    R_km: 800.0
+    los_disp_as: 480.0
+    geom: static
+    relative_pose_change_truth: 0.0
+    baseline_drift_frac_truth: 0.0
+    verdicts:
+      ambiguous: 2
+      lin_certified_unique: 14
+      phys_certified_unique: 484

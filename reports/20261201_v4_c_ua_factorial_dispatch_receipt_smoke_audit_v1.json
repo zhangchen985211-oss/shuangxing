@@ -1,0 +1,66 @@
+{
+  "batch_id": "20261201_v4_c_ua_factorial_dispatch_receipt_smoke_v2",
+  "decision": "PASS_ENGINEERING_ONLY_NO_PERFORMANCE_CLAIM",
+  "kind": "v4_c_ua_factorial_dispatch_receipt_smoke_readonly_audit_v1",
+  "limitations": [
+    "This is a two-family public engineering smoke, not a performance sample; no accuracy/recall claim is supported.",
+    "The runtime receipt hashes argument values and array content without exposing private object values; it does not prove lack of transient mutation that is fully restored before the after-snapshot.",
+    "Thread-pool inventory is recorded in each actual worker after imports and before data processing; it does not measure OS scheduler activity or libraries loaded later by an unforeseen lazy code path.",
+    "S6762 under the UA frontend is refused by admission, so the UA-frontend solver contrast is unobservable for that family."
+  ],
+  "max_worker_wall_s": 38.614243656396866,
+  "paired_runtime_dispatch_audit": {
+    "S6762": {
+      "C": {
+        "admitted": true,
+        "batch_sha256": "2c7dcaf7635519524cc386abe2cf0dfee1fa9288d50a0bcc800a86b89c076497",
+        "camera_sha256": "e90be566699fa5a9dba627260b6899f95f7e940ab77e475851da82ec25681fd0",
+        "solver_comparison_observable": true,
+        "solver_configs_differ": true,
+        "tracking_sha256": "e3072d05335141a75741c2c67be4038e8b3c20a705a08396817661bd6d151111"
+      },
+      "UA": {
+        "admitted": false,
+        "solver_comparison_observable": false
+      }
+    },
+    "S8878": {
+      "C": {
+        "admitted": true,
+        "batch_sha256": "512b292aba7b7b808459c744f21e0d9df1374b9d6bcfeec4501f44403b2ae160",
+        "camera_sha256": "e90be566699fa5a9dba627260b6899f95f7e940ab77e475851da82ec25681fd0",
+        "solver_comparison_observable": true,
+        "solver_configs_differ": true,
+        "tracking_sha256": "b4fca2aa6b6943569af4d231572f28f5143d8d3650859d67ec8eaf702bafa1a5"
+      },
+      "UA": {
+        "admitted": true,
+        "batch_sha256": "512b292aba7b7b808459c744f21e0d9df1374b9d6bcfeec4501f44403b2ae160",
+        "camera_sha256": "e90be566699fa5a9dba627260b6899f95f7e940ab77e475851da82ec25681fd0",
+        "solver_comparison_observable": true,
+        "solver_configs_differ": true,
+        "tracking_sha256": "b4fca2aa6b6943569af4d231572f28f5143d8d3650859d67ec8eaf702bafa1a5"
+      }
+    }
+  },
+  "preserved_v1_attempt": {
+    "disposition": "PRESERVED_ABORTED_BEFORE_SOLVER_DUPLICATED_CLI_ARGUMENTS",
+    "first_stderr_sha256": "8c3266f3d164ac271c876b0a51daca9573c945002bf9aba0939b7bb9799f8a5c",
+    "first_terminal_sha256": "2db8efa6ced69b940defa00040938ee9b70829ec35f3985b564b6404b0073f98",
+    "registration_sha256": "e66a1d187004916939f8c0207c96ec470f7c606fee911d44aaa5108e323d018d"
+  },
+  "previous_v4_frozen_artifacts_unchanged": {
+    "runs/20261201_v4_c_ua_independent_replication_v4/predictions/predictions_frozen.json": "10dac9d842cbf9b1bed67287a54a5114e85fd81087aad58af28516969588e835",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/evaluation_replay.json": "98702975fc3d5d2d624bb0b8234e7263ff3f6c2ec063762ac265b9ceae95e15e",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/initial_evaluation.json": "913a28d650a29684cb5a5929c50d598566e5d6fc7a97569ed6e6e8deb1254737",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/summary.json": "aa3df5a3e92f3280331129e3cdb162fe213096c51f42a728c27e1dbbe13287a0"
+  },
+  "registration_sha256": "c563d52e718be510b2e8ee025570f2c1ae40bdba15e7a3e4190c13c4e46127dd",
+  "scoring_performed": false,
+  "smoke_result_sha256": "b8db70e431b2477978b0cc69d2ea05124206553a7df933e5e75a9b87c3725b2f",
+  "solver_dispatches_verified": 6,
+  "tasks_verified": 8,
+  "threadpool_warnings": 0,
+  "truth_opened": false,
+  "worker_solver_invoked_by_audit": false
+}

@@ -1,0 +1,14 @@
+numpy
+scipy
+pillow
+matplotlib
+pyyaml
+tqdm
+pydantic
+jsonlines
+jsonschema
+psutil
+pytest
+opencv-python-headless
+pandas
+threadpoolctl

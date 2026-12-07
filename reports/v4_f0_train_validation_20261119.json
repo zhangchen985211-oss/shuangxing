@@ -1,0 +1,39 @@
+{
+  "run_id": "20261119_v4_f0_train_v1",
+  "date": "2026-11-19",
+  "status": "TRAIN_ONLY_F0_DETECTION_LOCALIZATION_SMOKE_PASSED",
+  "usage_status": "development",
+  "completed_sequence_workers": 12,
+  "public_files": 36,
+  "complete_windows": 96,
+  "window_denominator": 96,
+  "primary_duration_s": 32,
+  "primary_exposure_midpoints_s": [44, 60, 76],
+  "processed_frames": 72,
+  "frames_with_valid_locations": 72,
+  "valid_locations_by_threshold": {"4": 486, "5": 486, "6": 486},
+  "thresholds_yield_identical_candidates": true,
+  "all_stored_pixel_and_tangent_covariances_symmetric_positive_definite": true,
+  "os_isolation": "bwrap_unshare_all_mount_and_namespace_receipts_verified",
+  "read_only_replay": "file_pixel_window_and_receipt_checks_passed_hashes_unchanged_no_detection_rerun",
+  "worker_wall_seconds_range_rounded": [9.324, 9.326],
+  "worker_wall_scope": "launch_to_exit_only_excludes_host_audit_and_unimplemented_stages",
+  "tests": {"focused_passed": 36, "full_passed": 849, "full_elapsed_s": 59.57},
+  "scope": {
+    "tracking": false,
+    "cross_camera_association": false,
+    "threshold_selection": false,
+    "truth_scoring": false,
+    "validation_test_images": false,
+    "calibration": false,
+    "formal_test": false,
+    "new_v3_dev_solves": 0
+  },
+  "artifact_sha256": {
+    "reports/20261119_v4_f0_train_v1_registration.json": "0360967516282557fe0fa13ef75ceafcc2221459909226945a1d35767d63a78b",
+    "reports/20261119_v4_f0_train_v1_registration.public.sha256": "805656bdc9409c3413f966feadfa115036a8687e457cfa5040c6dc60fd85ac2f",
+    "runs/20261119_v4_f0_train_v1/audit.json": "584806b337843ad4347d1cd5d33f88b3f4c358cfae8518dca41b4378ea8bf86a",
+    "runs/logs/20261119_v4_f0_train_full_tests.log": "c198b88ff9f3a5ec14d8d20448af20c9f770b6e156bd17cd1e59f8bc6980be08",
+    "runs/logs/20261119_v4_f0_train_verify.log": "ae173ab8c4c8811d6a56979046a12e77a8535a631ab2e960f7fbc02f1e44b934"
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "address_space_bytes": 2147483648,
+  "association_run": false,
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "machine": "x86_64",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "failure_receipts": 5,
+  "fixture_hashes": {
+    "binding_lineage_sha256": "1ad93571469e4003134c5cf045a0ddb3effdaafc430d89e62012878d93dcdb31",
+    "lineage_sha256": "bbf1ca995d2ad95e8c367231511a0de48f7f5433d3b222245bf74cf6f272e057",
+    "orbit_policy_sha256": "73fa068d50ba55080afd1b2ceab8d293c50af12f102f292ed90d01dd69b5ed39",
+    "requirements_sha256": "9417b7cca4609bb5be13b1ce0e7f4698c08bacef96171f5af87c104c43285150",
+    "stream_policy_sha256": "9621d253e4dd322a0b5082418dcdbf6be02732083d38abc3e4a2bf54d9b9f8be"
+  },
+  "fixture_payload_persisted": false,
+  "formal_roster_or_seeds_created": false,
+  "full_grid_fixture_families": 4,
+  "full_grid_frames": 488,
+  "generation_authorized": false,
+  "isolated_worker_wall_s": 44.72141893953085,
+  "old_payloads_accessed": false,
+  "preflight_stops": 6,
+  "real_catalog_accessed": false,
+  "registration_sha256": "b56367038b6cae3233dbef469f7e0bc38d4bd3491273b9a15856be1516de7389",
+  "release_authorized": false,
+  "results": {
+    "anonymous_key_leak_after_first_slot": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "SLOT_QA_PASSED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 2,
+      "render_calls": 4,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": 1,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 1,
+        "qa_frames": 122,
+        "reason": "QA_FAILURE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "qa",
+        "status": "FIXTURE_ENTRY_FAILED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    },
+    "anonymous_partial_write_failure": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 2,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": 0,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "ANONYMOUS_WRITE_FAILURE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "anonymous_write",
+        "status": "FIXTURE_ENTRY_FAILED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    },
+    "clean_full_grid": {
+      "batch_completion_manifest_present": true,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "SLOT_QA_PASSED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "SLOT_QA_PASSED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "SLOT_QA_PASSED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "SLOT_QA_PASSED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 4,
+      "render_calls": 8,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 4,
+        "qa_frames": 488,
+        "qa_manifest_sha256": "3692b9323bf1a5ac47edbcaa8d15438b614b98510c7221445016eaada06e32b8",
+        "reason": null,
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "finalize",
+        "status": "FIXTURE_ENTRY_QA_PASSED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    },
+    "invalid_private_reprojection": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "PRIVATE_WRITTEN",
+        "ANONYMOUS_STAGED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 1,
+      "render_calls": 2,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": 0,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "QA_FAILURE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "qa",
+        "status": "FIXTURE_ENTRY_FAILED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    },
+    "last_slot_cross_n_orbit_conflict": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "69e828414af252c2b5ee0d973c37f40b3c3a222ce33ddc51ce15010c7faf47d7",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "ARCHIVE_ORBIT_CONFLICT",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "orbits",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "last_slot_effective_stream_conflict": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "131f7fd385ffce851d96285c1df4cf90318094ac06575ac9437ac3a7ce3872b8",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "EFFECTIVE_STREAM_CONFLICT",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "streams",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "last_slot_renderer_binding_mismatch": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "10e3cd3412143fbda724389345c9be01bf96cc720f6440ad092f0496f2dab4e6",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "RENDER_INPUT_BINDING_MISMATCH",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "preflight",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "missing_history_family": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "FAMILY_COVERAGE_MISMATCH",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "catalog",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "missing_locked_last_slot": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "89d23b00df619510827e71b955071944ad4ca767e5aecfd9472bfdbb1c6c6b09",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "LINEAGE_LOCK_MISMATCH",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "lock",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "missing_source": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 0,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": null,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "MISSING_SOURCE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "catalog",
+        "status": "STOP_BEFORE_RENDER"
+      },
+      "whole_batch_single_track_comparisons": null
+    },
+    "private_partial_write_failure": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 2,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": 0,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "PRIVATE_WRITE_FAILURE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "private_write",
+        "status": "FIXTURE_ENTRY_FAILED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    },
+    "render_failure": {
+      "batch_completion_manifest_present": false,
+      "journal_events": [
+        "ATTEMPT_STARTED",
+        "BATCH_LOCKED",
+        "ALL_SLOTS_PRECHECKED",
+        "SLOT_STARTED",
+        "ATTEMPT_TERMINAL"
+      ],
+      "qa_calls": 0,
+      "render_calls": 2,
+      "same_attempt_restart_blocked": true,
+      "terminal": {
+        "batch_lock_sha256": "2fd467a3db83a52f86cf581ee2213ccec0cc10272452e7aeb505bd31a48da37f",
+        "current_slot": 0,
+        "generation_authorized": false,
+        "no_replacement": true,
+        "qa_completed_slots": 0,
+        "qa_frames": 0,
+        "reason": "RENDER_FAILURE",
+        "release_authorized": false,
+        "scoring_authorized": false,
+        "stage": "render",
+        "status": "FIXTURE_ENTRY_FAILED_NO_AUTHORIZATION"
+      },
+      "whole_batch_single_track_comparisons": 2358
+    }
+  },
+  "scoring_authorized": false,
+  "screen": "4173855.shuangxing_v41_g1_entry_v2_20261120",
+  "source_only_isolation_verified": true,
+  "status": "ARTIFICIAL_ENTRY_INTEGRATION_PASSED_NO_AUTHORIZATION",
+  "thread_counts": [
+    1
+  ]
+}

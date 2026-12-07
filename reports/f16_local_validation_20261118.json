@@ -1,0 +1,57 @@
+{
+  "recorded_at": "2026-11-18T23:39:14.613647+08:00",
+  "status": "synthetic_local_component_acceptance_passed",
+  "registration": "reports/20261118_f16_local_v1_registration.json",
+  "registration_sha256": "b67306e499ed4ee56413c6d96ebbd28259ebadcac2d6a6f8685b8728bfd978f0",
+  "scope": "Synthetic component acceptance only: fixed-pose angular edges and a single spherical triangle at a supplied rotation. No pose search or benchmark run.",
+  "reference": "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+  "reference_sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+  "source_archive": "reports/reproducibility/20261118_f16_local_v1.tar.gz",
+  "source_archive_sha256": "85923787ea2025758b09ead54d419f686a6169345c914c247ea6baab5a2e7d90",
+  "solver_source_hash_at_acceptance": "edaa5c48f3d4ee7f5928f3cf06a87ad07b2f3cf683c5ba9be61c668042907319",
+  "file_hash_scope": "Paths inside source_archive, captured at F16 local acceptance; later workspace documentation and TCA changes are not part of this snapshot. Every listed archive member was hash-verified on 2026-11-19.",
+  "files": {
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/tests/test_f16_local.py": "b8354acf7f5085679944359f397d54ca4503814237a7f92507018defb459b6f8",
+    "docs/f16_spec.md": "0460a03ee4ce52b45931038888b2cce02b68c4c274709994856b212cd704c4b8",
+    "docs/baselines/Epoch-vote_F16_原语状态.md": "1bfa52802462d7627cf7d80c2854a1b954e3b50e5eb9a6b587160ea8a134320f"
+  },
+  "tests": {
+    "status": "passed",
+    "passed": 695,
+    "new_tests": 52,
+    "elapsed_seconds": 26.65,
+    "log": "runs/logs/20261118_f16_local_full_tests.log",
+    "log_sha256": "3c99e1592b583c890630d3c0193fef173ec9093c5f2affb8ff30d156b9167d44",
+    "command": "PYTHONPATH=dualstar_assoc OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q"
+  },
+  "accepted": [
+    "exactly replayable fixed-pose sufficient witnesses and conservative exclusions",
+    "conservative upper graph for a single spherical triangle at a supplied rotation",
+    "pairwise-epoch evidence with all-epoch intersection and exhaustive small-N matching checks"
+  ],
+  "review_findings_resolved": [
+    "B side angular relaxation may not shrink the original tolerance; search and replay reject it.",
+    "A finite B side angular relaxation at or above pi/2 retains the full graph."
+  ],
+  "not_accepted": [
+    "full rotation/translation coverage",
+    "global pose search",
+    "identity exclusion",
+    "native or tracklet-adaptation baseline",
+    "benchmark performance"
+  ],
+  "depth_diagnostic_validation": "reports/tca_depth_validation_20261118.json",
+  "depth_diagnostic_validation_sha256": "62a39af07562d6d520ea91caa6d0a5d52462f96d820dce49626f418811477fb3",
+  "depth_snapshot": "reports/reproducibility/20261118_tca_depth_v1/manifest.json",
+  "depth_snapshot_sha256": "a3d01dc19c6ae60e61d7114b75e7c292ba823ce99fa95cb4ffde39b73dce361d",
+  "depth_snapshot_files_hash_verified": 664,
+  "tca_policy": "STOP_BEFORE_PILOT32",
+  "pilot32_started": false,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false
+}

@@ -1,0 +1,29 @@
+{
+  "budget_s": 60.0,
+  "dev_truth_or_scores_read": false,
+  "formal_payload_read": false,
+  "registration_sha256": "699991a2bc668cb2263696d7c1bbf63fccf9949e61418d9435bf091d7584f9ad",
+  "release_authorized": false,
+  "rows": [
+    {
+      "dev_ordinal": 0,
+      "end_to_end_s": 3.471399899572134,
+      "new_f0_s": 0.416489752009511,
+      "peaks_tracks_admission_and_candidate_unchanged": true,
+      "reference_end_to_end_s": 53.45073592662811,
+      "reference_f0_s": 50.420376755297184
+    },
+    {
+      "dev_ordinal": 1,
+      "end_to_end_s": 5.318744082935154,
+      "new_f0_s": 0.4605933176353574,
+      "peaks_tracks_admission_and_candidate_unchanged": true,
+      "reference_end_to_end_s": 55.251717259176075,
+      "reference_f0_s": 50.49018338136375
+    }
+  ],
+  "scenes": 2,
+  "scoring_authorized": false,
+  "screen": "955785.shuangxing_v41_dev_exact_f0_replay_20261120",
+  "status": "EXACT_F0_END_TO_END_DEV_MATCH_NO_FORMAL_GRANT"
+}

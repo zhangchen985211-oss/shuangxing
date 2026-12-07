@@ -1,0 +1,40 @@
+{
+  "purpose": "Development-only controlled N7 G0 beam throughput and candidate-quality diagnostic.",
+  "input_scene": "3f07a7f2ce955a86",
+  "selection": "Reuse the already selected N7 pilot-rank-1 dev scene; same scene in both arms, no result-driven scene selection.",
+  "method_id": "g0-beam",
+  "beam_width": 128,
+  "arms": [
+    {
+      "five_point_subsets": 1,
+      "config": "configs/v3_g0_dev_diag_n7_1subset.yaml",
+      "run": "runs/20261118_g0_n7_subset_grid/one",
+      "config_hash": "3cecf900097ba2bb43a29ea5ee54ea665f7a48153c4c79c2fd914559736e572f",
+      "task_sha256": "0c82b5c92c2126fcd4cab58ccf69d1159e93dfb3acab6b5fcc040f2d60c732ce"
+    },
+    {
+      "five_point_subsets": 4,
+      "config": "configs/v3_g0_dev_diag_n7_4subset.yaml",
+      "run": "runs/20261118_g0_n7_subset_grid/four",
+      "config_hash": "b1d98c317669b4cb7e4c67f132d6ffd47ee1ff76eaf44b40f3dd641f480c7cdc",
+      "task_sha256": "0c82b5c92c2126fcd4cab58ccf69d1159e93dfb3acab6b5fcc040f2d60c732ce"
+    }
+  ],
+  "fixed": {
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective": "objective_v1",
+    "max_nfev": 200,
+    "optimizer_tolerances": [
+      1e-10,
+      1e-10,
+      1e-10
+    ],
+    "wall_time_s": 60,
+    "verify_reserve_s": 10,
+    "confirmation_policy": "candidate_only"
+  },
+  "evaluation": "The solver sees only the public JSONL and opaque task ID. Evaluator scores frozen prediction bytes after each run.",
+  "scope_limit": "One reused development scene is a throughput diagnostic, not a generalization or risk estimate.",
+  "registered_at": "2026-11-17T22:47:09.596570+08:00"
+}

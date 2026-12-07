@@ -1,0 +1,117 @@
+{
+  "dataset": "dataset_v2",
+  "dataset_version": "v2.5",
+  "version_note": "dataset_version 是数据集自身版本。v2 = 修好 D8/D2/D5 后重建；v2.1 = 补 G5（LICENSE/DATASHEET）+ G6（200 个部分重叠场景，manifest 30→33 列）+ G4 八个逐观测字段回填到部分格。v2.2 = 补 G1（每场景八个逐目标字段，四态标签落到目标级）+ G3（A/B 曝光偏移轴，7 格共 3,050 场景，manifest 33→36 列）。v2.3 = 补 spatial_degeneracy 场景族（2 个共线格共 400 场景，manifest 36→38 列，新增 layout 与 collinear_sep_as）。v2.3 的核心要点是第三种失效模式：共面等距布置使设计矩阵结构性降秩，nullity=2~4，400/400 场景全部 underdetermined —— 方程数够（m=12）、观测准（sigma=2 arcsec），但没有置换可辨识。核心 12,650 个场景逐字节未变（逐位回归 200/200、种子重放 652/652）。与方案文档的 v2.x 不是同一个编号体系。v2.4 = 补 H0 场景族（2 个零重叠格共 200 场景，scene_family=null_correspondence，归 challenge）。在此之前全库没有任何一个场景的正确答案是\"没有任何对应\"，四态混淆矩阵里那一格恒为空，从不输出 confirmed_unmatched 的方法在核心集上看起来完美。这 200 个场景的证书是穷举全部置换（n=6 时 720、n=8 时 40320）逐个精化后全部拒绝，判决 null_h0_supported —— 不是\"没找到\"而是\"证明没有\"。注意：认证器对零重叠场景早退时的 true_failed 不构成该证据（实测 cert_hypotheses_examined=0），必须先修认证器。既有 16,300 个场景逐字节未变（逐位回归 150/150 覆盖 41 格、种子重放 660/660）。v2.5 = 补两个场景族，共 700 个场景，manifest 38→47 列。（a）S6 前端退化轴 degraded_detection（4 格共 400 场景，按轨迹丢点 p_d=1.0/0.95/0.85 + 虚警 lambda_fa=0/0.5，含一个 p_d=1.0 的对照格），认证走 INJECTION space 而非permutation space，判决 degraded_unique/degraded_ambiguous/underdetermined_coverage/degraded_infeasible；（b）S7 连续运动轴 continuous_motion（3 格共 300 场景，窗口内姿态按 R(t)=expm((t-t0)[w]_x)R0 转动 0.0002/0.002/0.02 度，基线按 b(t)=B*unit(b0+v_b t) 漂移），新增真值 omega_gt / v_b_gt / motion_model 与 manifest 列 omega_deg_per_s / vb_sweep_frac。连续运动格里 true_failed 是正确答案不是缺陷：实测同一批场景用真实逐历元位姿算残差恒为 1.29 sigma（噪声底），而单一本质矩阵模型的残差随转角升到 4.57/15.78 sigma，说明\"位姿在窗口内变化，单一 E 模型不成立\"。看到 true_failed 就提高重启预算去重认证是错误反应。既有 16,500 个场景逐字节未变（逐位回归 150/150 覆盖 48 格、种子重放 688/688）。",
+  "v3_version": "v3.2",
+  "v3_version_note": "dataset_v3（隔离层）版本，与 dataset_version 独立。v3.0 = 2026-11-06 引入 solver_input/secret_truth 分离。v3.1 = 2026-11-09 补齐 codex 审查稿 U2 的两个缺口：（a）tracklet 命名空间分离，A 用 0..n_a-1、B 用 1000..1000+n_b-1，两侧不再共享编号（v3.0 实测 300/300 场景两侧都是 0..n-1；危害已实测为零——\"同号配对\"命中 16.81%、随机基线 15.94%——但那个错做法在语法上合法，读者只能靠这条测量才敢放心，加偏移后它连候选都不是）；（b）secret_truth 新增 perm_digest（两个置换的 sha256）、anon_seed（uint64 种子）、tracklet_offset_b，使\"重导出是否用了同一批置换\"可在不重跑 RNG 的前提下校验。置换本身未变（实测 60/60 场景 v3.0/v3.1 的 perm_a/perm_b 逐位相同），变的只有编号与新增字段。校验器新增 V8（命名空间不相交）与 A9（摘要）。v3.2 = 2026-11-09 修两处：（a）frame_time_s 在 3,050 个曝光偏移格上是错的——两台相机都写同一个 t，等于用一个名为\"帧时刻\"的字段断言同步，而真值最多差 101 sigma（1800 角秒格 dt=100ms 时目标移动 202 角秒）。什么都不给是诚实的，给一个断言同步的值是在求解器有权信任的字段里撒谎。现在 B 写 t+dt_s；偏移量本身仍在 FORBIDDEN——给的是两个可相减的时间戳，不是 dt_s。（b）U4 观测语义：新增 solver_input/_meta.json，载 fov_half_deg=10.0 与 window_s=1.0（全量 17,200 场景两者各只有一个取值）。只有在给齐六个逐行键加这两个常数之后，bearing_cov_*/ang_rate_*/quality_flags_* 才能精确重建（实测 18/18、20/20）；window_s 不可从时间戳推导，因为 K=1 的 500 个场景 frame_interval_s=0。boresight_* 不需要：quality_flags 用的是 epoch-0 视线的极小极大包围轴，是视线的纯函数。校验器新增 V9（A/B 时间差必须等于真值里的 reported_exposure_offset_s，且 A 侧帧间隔必须等于 frame_interval_s）与 V10（sidecar 存在且与 npz 一致）。实测 14,150 个非偏移场景逐字节未变、3,050 个偏移场景全部变化；置换与 v3.1 逐位相同。",
+  "frozen_at_local": "2026-11-09T16:00:02+0800",
+  "frozen_note": "划分一经冻结不得因结果不理想而重采样；任何改动必须新开 dataset_v3 并写明差异",
+  "generator_seed0": 20261102,
+  "rng_derivation": "np.random.default_rng([seed0, ci, s])，ci=网格内配置序号，s=格内场景序号",
+  "scenes": 17200,
+  "cells": 48,
+  "split_counts": {
+    "calibration": 2109,
+    "challenge": 5550,
+    "dev": 532,
+    "pressure": 150,
+    "test_id": 7859,
+    "test_ood": 1000
+  },
+  "family_counts": {
+    "continuous_motion": 300,
+    "correspondence_boundary": 1000,
+    "degraded_detection": 400,
+    "information_diversity": 3500,
+    "nominal": 3000,
+    "null_correspondence": 200,
+    "parallax_sweep": 4150,
+    "partial_overlap": 200,
+    "pose_drift": 1000,
+    "spatial_degeneracy": 400,
+    "timing_error": 3050
+  },
+  "verdict_counts": {
+    "ambiguous": 193,
+    "degraded_ambiguous": 38,
+    "degraded_infeasible": 8,
+    "degraded_unique": 234,
+    "lin_certified_unique": 740,
+    "null_h0_supported": 200,
+    "partial_ambiguous": 55,
+    "partial_unique": 145,
+    "phys_certified_unique": 12141,
+    "true_failed": 1953,
+    "underdetermined": 1373,
+    "underdetermined_coverage": 120
+  },
+  "source_sha256": {
+    "scenegen.py": "f1757d58a9caba9b122bb0f2995267cb2c09092c838ee11b6a3ab343de93703e",
+    "certifier.py": "40d24a7d97812962f40e6ecd167780c0b7fa76ba4ff1490bd4f6b166c9093949",
+    "exporter.py": "62498700e029b95380d069d912a49e433e8f0c8751f4b9ad3ecd2eb89329da23",
+    "core3.py": "003cce28bc30b3ca43bbca8a28120e24890154ce208d20a44cdf673b19fb93c2",
+    "parallel_export.py": "404e672a7ffaf96fd2f4075f822a908ec931163a8175a1f7f1abefafc4f5366f",
+    "make_splits.py": "4e8db841ff3db27284ffb35f40cb21bb8e625000b3f83bb81a45f26457fed13c",
+    "export_h0.py": "3eaed9bbbc8c3ea5a64725da07183ab80f7e28b50192f785aa4691eedc4292ba",
+    "export_v3_split.py": "dcde725c1374f37e8be6bbc5e623259ba4a193f2b3e388dbcdc59a04a87a825f",
+    "export_degraded.py": "6198b29add1c021dbe74d5d45b86203e232dbf963f2aec70f01c0d879752f705",
+    "export_m1.py": "a81cd445f2adb84193ace46e4212aaf61c19408221674dff1b64f665f845c094",
+    "degrade.py": "a7ab26c6721e37f4de6b96adf7a38f2eed033c1826636bbf8a35990b3af73a56",
+    "degraded_certify.py": "6effd923f07de89ea39aad3208774ae62116f1d4922c2b2352c7d0519751816f",
+    "add_target_labels.py": "770d5fbe1718323bea8416489f78c8ecbe117fb1fe70cc31d2d610433331eb5d",
+    "add_evidence_level.py": "35d8a303c95681db33acff10410858cb4f100bfa8dc00bcffdad0554b07bd83d",
+    "check_splits.py": "aefce87069afc860ac7654c25111d0eae93f0276cd6ecac5a19c96a8802d2f53",
+    "check_u0.py": "28d80cefac5b9889ea27bb8c644a8dd6a9ab19d7958b024f9e4236ce1c25ceee",
+    "validate_v3.py": "f4254d340fa00af87039ed69aab5a21cefef26150c9958b5de4ba2a47229057f",
+    "regress_bitexact.py": "2f3a91f20c41ae30138c010b222c0bcfb87a86c0107cc96412ad17cefdbb8d7a",
+    "run_gates.py": "5c6a26ae83c7418311ffaa82f0dfa4ca79eb1ef46a495b2cb867577291e0cfd0"
+  },
+  "dependency_versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.14"
+  },
+  "artifact_sha256": {
+    "manifest.csv": "4ca26f0d9b3780036e2552cd1b975cebe0ec9a1722edea559a252257a8bdbea0",
+    "progress.jsonl": "a4844fac5dfae53d1eed6918e5a36ce1f764ae48df650ad82aaedc9f1853d051",
+    "splits/split_manifest.csv": "4edf2722cf05f0d3305fae9a9f250f52c230a098a6467b10003bc56b5cd86641",
+    "splits/README.md": "9a6ec2953d40037adee303fb5e6c44a340d6323ff284db317df7618ea30bffe8",
+    "schema/sample.schema.json": "07f7b2a5890e4b7081f2d3ebef3f01d6bc775f2b6aa6bd8f9e3b8b5b868060f8",
+    "schema/label.schema.json": "1e8b123380bfb4c90b423d442cf16816f0456f9464ca70a73018753a0cce63bd",
+    "configs/scenario_catalog.yaml": "8e0f9ebc02aa6632a679eed8f724f0397ac84979f8f18c51de1bad4479e97d2e",
+    "configs/family_coverage.yaml": "ea064892dd4ef307d154b1b243dc808bddad3965fe396a2e338a19c863f95858",
+    "configs/file_hashes.csv": "f66209ab9ca8bddbfc3097064d81bca502ffe841f36f80a4e9ef0cd0c07107d4",
+    "dataset_v3/configs/file_hashes.csv": "47259c0ccd77a76be08f2149eccf3de1e2d601e88014a92c6390c5ddbf6d9e65",
+    "dataset_v3/scene_index.csv": "80f99057ac668a6b19756ff0e2f2a5db097ea6d94fa9d321699d4bb301581b89",
+    "dataset_v3/README.md": "a1a1feb587742c6a18fe13f6ce7291d029d1e8b630389d44b67174177d572aed",
+    "dataset_v3/solver_input/_meta.json": "63106d261410e043906f768b653863129c34e8650cd0ff794f71cf6def1e1664"
+  },
+  "label_repair_sha256": {
+    "recert2.py": "1a5190595f394bdf1cea4346af56b06a625207496e509d93d169985d1d84a8ad",
+    "repair_counters.py": "b4eb8d1bddaec38b9ee6faa1cc26aedcdb66eb4a29cbb348cf56bf251dd3bc1a",
+    "fix_notes.py": "524842aa673df4d145bcb4276a902d1ccfea26c69f74a7c79025d889b3075c21",
+    "validate.py": "b253310bae3d7544b07d2c9f64597feb369864cb7fd69dabcf2307a4dcdda8ec",
+    "recert_h0.py": "80f3a3c333c3eb2002208a705dbc02a2567709ddfc82dae0091f57de5205c616",
+    "sync_cert_fields.py": "a0667574ea7763a204cdab6cd423dd5e003167fdfc9a393b684e4206cd393694",
+    "add_target_labels.py": "770d5fbe1718323bea8416489f78c8ecbe117fb1fe70cc31d2d610433331eb5d"
+  },
+  "label_repair_note": "导出后有几轮标签修复，它们改的是判定而不是数据：recert2.py（32 个 true_failed 用递增种子预算救回）、repair_counters.py（这 32 行的竞争搜索计数因 audit 键名缺 cert_ 前缀而未同步，补回）、fix_notes.py（这 32 行的 cert_notes 仍是旧的 true-failed 文本，从已记录字段确定性重建）、recert_h0.py（v3：200 个零重叠场景的 true_failed 是认证器早退造成的，examined=0 不构成证据；此脚本穷举全部置换重新认证为 null_h0_supported）、sync_cert_fields.py（v3：把 recert_h0 写进 npz 的 cert_* 回写 manifest/journal）、add_target_labels.py（v3：加 H0 分支，把零重叠场景的全部目标标为 confirmed_unmatched）。validate.py 的 C5 也改成同样的递增预算，否则会把种子预算差异误报成数据错误。",
+  "seed_budget_ladder": [
+    [
+      32,
+      16
+    ],
+    [
+      64,
+      48
+    ],
+    [
+      128,
+      96
+    ],
+    [
+      256,
+      192
+    ]
+  ],
+  "gate_sha256_note": "S9 (2026-11-09): 五道具门禁脚本已并入 source_sha256。在此之前只有 validate.py 被钉住（它恰好在 srcs 里），check_splits / check_u0 / validate_v3 / regress_bitexact / run_gates 都不在，判据可以被悄悄放宽而不在 freeze 留痕 —— 与\"S6/S7 之后 v3 表还描述 16,500 对\"是同一种失效。不在冻结清单里的检查，等于可以随时停止检查。"
+}

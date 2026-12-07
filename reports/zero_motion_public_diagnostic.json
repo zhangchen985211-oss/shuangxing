@@ -1,0 +1,57 @@
+{
+  "schema_version": "public-zero-motion-diagnostic-v1",
+  "scene_id": "3afc35b3e490039c",
+  "input_hash": "702b32a3ea07c1e69534761b7ac7a34ac95d355f1b3b47b59f40bade4b89495d",
+  "K": 2,
+  "N_A": 6,
+  "N_B": 6,
+  "core_reasons": [],
+  "public_only": true,
+  "camera_variation": {
+    "A": {
+      "tracklet_count": 6,
+      "epoch_count": 2,
+      "max_epoch_diff": 3.831138639706141e-05,
+      "mean_epoch_diff": 1.0175176757019764e-05,
+      "per_tracklet_max_diff": [
+        2.8050172054142235e-05,
+        3.5901010374054826e-05,
+        1.2025147970251497e-05,
+        5.064665681605019e-06,
+        2.749738607122181e-06,
+        3.831138639706141e-05
+      ],
+      "all_epoch_duplicate_count": 0,
+      "time_range_s": 1.0
+    },
+    "B": {
+      "tracklet_count": 6,
+      "epoch_count": 2,
+      "max_epoch_diff": 2.7392922395097814e-05,
+      "mean_epoch_diff": 8.133141835297483e-06,
+      "per_tracklet_max_diff": [
+        2.7237168124490445e-05,
+        2.7392922395097814e-05,
+        1.840742102362811e-05,
+        3.8005911900540323e-06,
+        1.0744953391486864e-05,
+        1.001464589881252e-05
+      ],
+      "all_epoch_duplicate_count": 0,
+      "time_range_s": 1.0
+    }
+  },
+  "identity_column_design_singular_values": [
+    3.402391977998096,
+    0.5363150437369649,
+    0.2799065362555985,
+    0.233697979585136,
+    0.05039015135069652,
+    0.024360209736595088,
+    5.0579688097748415e-06,
+    3.465508323820915e-06,
+    2.385171989901256e-06
+  ],
+  "identity_column_design_rank_at_1e-12": 9,
+  "note": "The identity column tuple is only a deterministic public diagnostic; no evaluator truth or label was read."
+}

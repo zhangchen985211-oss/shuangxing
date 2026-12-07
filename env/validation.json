@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "python": "3.12.16",
+  "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "pyyaml": "6.0.3",
+    "tqdm": "4.70.1",
+    "pydantic": "2.14.3",
+    "jsonlines": "4.0.0",
+    "jsonschema": "4.26.0",
+    "psutil": "7.2.2",
+    "pytest": "9.2.0",
+    "opencv-python-headless": "5.0.0.93",
+    "pandas": "3.1.1",
+    "threadpoolctl": "3.8.0",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124"
+  },
+  "cuda_available": true,
+  "cuda_runtime": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "checks": [
+    "all_dependency_imports",
+    "scipy_assignment_optimization_rotation",
+    "opencv_five_point_solver",
+    "uint16_npz_png_roundtrip",
+    "matplotlib_headless",
+    "cuda_matrix_multiply",
+    "cuda_convolution",
+    "torchvision_cuda_nms",
+    "numpy_torch_bridge"
+  ],
+  "driver_expected_cuda_floor": "550.54.14 for CUDA 12.4",
+  "pip_check": "passed",
+  "frozen_files": [
+    "env/pip-freeze.txt",
+    "env/shuangxing.yml",
+    "env/conda-explicit.txt"
+  ]
+}

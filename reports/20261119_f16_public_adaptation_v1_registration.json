@@ -1,0 +1,251 @@
+{
+  "acceptance": "replayed conservative evidence, fixed same-scene control and unchanged cells, no improvement or accuracy target",
+  "cases": {
+    "061f0a8a68cf59d3": {
+      "base": {
+        "cell_schedule": "decreasing depth then cell ID over the final frontier",
+        "coverage_schedule": "refine R07, alternate rotation and sphere splits, retain every sibling",
+        "epochs_used": [
+          0,
+          1
+        ],
+        "epsilon_rad": 2.908882086657216e-05,
+        "ids_a": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "ids_b": [
+          1000,
+          1001,
+          1002,
+          1003,
+          1004
+        ],
+        "input_sha256": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+        "method": "f16-inspired-v3-all-epochs-v1",
+        "normalized_bearing_sha256": "8b4c082f35337e30129e740eeefa30dc7789c61117cf0e3811ed1a4e4863a0f1",
+        "policy": {
+          "cell_budget": 16,
+          "lambda_ang": 3,
+          "pose_budget": 14,
+          "replay_reserve_seconds": 12,
+          "split_budget": 24,
+          "wall_seconds": 60
+        },
+        "pose_schedule": "first two lexicographic ray anchors, then eight roots and deepest non-root centers",
+        "reader_normalization_adjustments": 6,
+        "scene_id": "061f0a8a68cf59d3",
+        "schema": "f16-v3-public-evidence-v1",
+        "sigma_rad": 9.69627362219072e-06,
+        "source_epochs": [
+          0,
+          1
+        ]
+      },
+      "fit_mapping_budget": 120,
+      "fit_policy": "lowest projected essential residual proposes four branches; only all-epoch point witnesses count",
+      "mapping_order": "lexicographic by public input index",
+      "method": "f16-inspired-v3-all-epochs-adaptation-v1",
+      "obstruction_budget": 120,
+      "obstruction_policy": "exact nine-row inverse, strict contradiction; every unproved mapping remains",
+      "pose_schedule": "retain two anchors and eight roots, then four fitted branches",
+      "schema": "f16-v3-public-adaptation-evidence-v1"
+    },
+    "3f07a7f2ce955a86": {
+      "base": {
+        "cell_schedule": "decreasing depth then cell ID over the final frontier",
+        "coverage_schedule": "refine R07, alternate rotation and sphere splits, retain every sibling",
+        "epochs_used": [
+          0,
+          1
+        ],
+        "epsilon_rad": 2.908882086657216e-05,
+        "ids_a": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ids_b": [
+          1000,
+          1001,
+          1002,
+          1003,
+          1004,
+          1005,
+          1006
+        ],
+        "input_sha256": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+        "method": "f16-inspired-v3-all-epochs-v1",
+        "normalized_bearing_sha256": "8e162e4a21dcfb47f1093a4549f2f5452c4563818a90c8fb305e730f82b243ba",
+        "policy": {
+          "cell_budget": 16,
+          "lambda_ang": 3,
+          "pose_budget": 14,
+          "replay_reserve_seconds": 12,
+          "split_budget": 24,
+          "wall_seconds": 60
+        },
+        "pose_schedule": "first two lexicographic ray anchors, then eight roots and deepest non-root centers",
+        "reader_normalization_adjustments": 2,
+        "scene_id": "3f07a7f2ce955a86",
+        "schema": "f16-v3-public-evidence-v1",
+        "sigma_rad": 9.69627362219072e-06,
+        "source_epochs": [
+          0,
+          1
+        ]
+      },
+      "fit_mapping_budget": 5040,
+      "fit_policy": "lowest projected essential residual proposes four branches; only all-epoch point witnesses count",
+      "mapping_order": "lexicographic by public input index",
+      "method": "f16-inspired-v3-all-epochs-adaptation-v1",
+      "obstruction_budget": 0,
+      "obstruction_policy": "exact nine-row inverse, strict contradiction; every unproved mapping remains",
+      "pose_schedule": "retain two anchors and eight roots, then four fitted branches",
+      "schema": "f16-v3-public-adaptation-evidence-v1"
+    },
+    "6a5cd909e1b1bc3f": {
+      "base": {
+        "cell_schedule": "decreasing depth then cell ID over the final frontier",
+        "coverage_schedule": "refine R07, alternate rotation and sphere splits, retain every sibling",
+        "epochs_used": [
+          0,
+          1,
+          2
+        ],
+        "epsilon_rad": 2.908882086657216e-05,
+        "ids_a": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "ids_b": [
+          1000,
+          1001,
+          1002,
+          1003,
+          1004,
+          1005
+        ],
+        "input_sha256": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379",
+        "method": "f16-inspired-v3-all-epochs-v1",
+        "normalized_bearing_sha256": "fb7302b3bb1905e66b971bd6ccebb04dbb8a8bf450d1200a101429a4ed7796e6",
+        "policy": {
+          "cell_budget": 16,
+          "lambda_ang": 3,
+          "pose_budget": 14,
+          "replay_reserve_seconds": 12,
+          "split_budget": 24,
+          "wall_seconds": 60
+        },
+        "pose_schedule": "first two lexicographic ray anchors, then eight roots and deepest non-root centers",
+        "reader_normalization_adjustments": 8,
+        "scene_id": "6a5cd909e1b1bc3f",
+        "schema": "f16-v3-public-evidence-v1",
+        "sigma_rad": 9.69627362219072e-06,
+        "source_epochs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "fit_mapping_budget": 720,
+      "fit_policy": "lowest projected essential residual proposes four branches; only all-epoch point witnesses count",
+      "mapping_order": "lexicographic by public input index",
+      "method": "f16-inspired-v3-all-epochs-adaptation-v1",
+      "obstruction_budget": 0,
+      "obstruction_policy": "exact nine-row inverse, strict contradiction; every unproved mapping remains",
+      "pose_schedule": "retain two anchors and eight roots, then four fitted branches",
+      "schema": "f16-v3-public-adaptation-evidence-v1"
+    }
+  },
+  "controls": {
+    "061f0a8a68cf59d3": "runs/20261119_f16_public_v1/061f0a8a68cf59d3_all_epochs/search/final.json",
+    "3f07a7f2ce955a86": "runs/20261119_f16_public_v1/3f07a7f2ce955a86_all_epochs/search/final.json",
+    "6a5cd909e1b1bc3f": "runs/20261119_f16_public_v1/6a5cd909e1b1bc3f_all_epochs/search/final.json"
+  },
+  "files": {
+    "configs/f16_artificial_adaptation_v1.json": "2604a7f3a5353aa839af948f167b580fa7e7ab2f6922a44700190f1d476483a4",
+    "configs/f16_public_pilot_v1.json": "e410c2fc4ec076e1cb43cc3c92ac4f0ab9602ccce5ec90e17e50e22e0bdeb569",
+    "dualstar_assoc/dualstar/baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+    "dualstar_assoc/dualstar/baselines/f16_adaptation.py": "14a688664535c32499ac3467d9670c89aa90c2c56d4b6e7f4fdca8802bdae9c7",
+    "dualstar_assoc/dualstar/baselines/f16_coverage.py": "72c505ab822483d771a7426fcf7c854ddd41a04c51018a2b660bff07221be22f",
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/baselines/f16_search.py": "613d6d745b5d4d43298c3a554cade6b7e18790d4b7cc0321c3995e5d3387f3a6",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/f16_adaptation_replay.py": "e13461258533c3e551458721f839054c1c1f617813aed44802e7485e9ebe86a5",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_coverage_replay.py": "cc81ca21c8745e5dcde7f16bd2c7e7dc169428cf5adba4e2558b45596a932aa4",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/f16_public_adaptation_replay.py": "d86e449bc8b41150f55bab682c89c60a71edd219b06aefd6fca14961f6396d77",
+    "dualstar_assoc/dualstar/evaluation/f16_public_replay.py": "0566903ae92ad587244bac2214f5f8ac588eca1261393ea88078c04147fb968b",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/evaluation/process_supervisor.py": "a1b2937bbb6ed9c03aa1c9433239d9271de221036141b1773e641042aff7ed91",
+    "dualstar_assoc/dualstar/f16_adaptation_contract.py": "28203cfd63dd3a6c5364dd6e634b321bf7c12e18419e939d590d25958b3525b7",
+    "dualstar_assoc/dualstar/f16_coverage_contract.py": "021d2f4757aa94929da9417ce04b1dc25cb3d1f9465666882a0250b01ba07fda",
+    "dualstar_assoc/dualstar/f16_public_adaptation_contract.py": "ae9f1d6558bfb94ec0505f43f03e6608043e5b15788910d6bab2dd0b2e668171",
+    "dualstar_assoc/dualstar/f16_public_contract.py": "a37cd6877795cb5ffa8a183815df71799587b2d94609b36ab6e183d678ce4fb7",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/io/v3_reader.py": "cc25517dc7af4e337d68111a6c1084c298416e920e36f402ea3c4b2b962ed8f6",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+    "dualstar_assoc/dualstar/verify/f16_coverage_session.py": "bb38ced98d11645e0f4bbfb5fe3c683faa2b9036ed617b953488ad100fba79cb",
+    "dualstar_assoc/dualstar/verify/f16_public_adaptation_session.py": "fee4fc8828e53080cc4ecc47305a77c44c6910a383a36ab471282026568287f3",
+    "dualstar_assoc/dualstar/verify/f16_public_session.py": "b622ada8b4be94c2f18729898008f2d39fbbd4ee5be97a4f282d55bf0087084a",
+    "dualstar_assoc/dualstar/verify/f16_search_session.py": "dc876880041bb410b31f6a42b5caa9e05e464b3d50920f623ada7687091e66e7",
+    "dualstar_assoc/tests/test_f16_public.py": "4875625bab766dd6c7cfbb7b9339e2c18e6af93a30a5905a0ee6f6d5bdcd2ca3",
+    "dualstar_assoc/tests/test_f16_public_adaptation.py": "2334748d279b0ea6e57bf99339d3d04eedfcb72b4a7ca750efb1a9209228a7d9",
+    "reports/20261118_tca_depth_v1_registration.json": "0f681060db95ff606e199b814ce0e5f7ade19815dac889bc64a05dfbdadec6ec",
+    "reports/20261119_f16_public_v1_registration.json": "3fcd3e99b5d1b9007228c43eead1e08d72082f11f532d667660a2af37d866af0",
+    "reports/f16_public_validation_20261119.json": "797ef33a781ab9513d0da88e8657672252d500237c48d9840160c680f8eea5f4",
+    "runs/20261119_f16_public_v1/061f0a8a68cf59d3_all_epochs/search/final.json": "b307a1ad445de87a6ebb61b58ddf1bf047e17442db352260f3a25078622382d8",
+    "runs/20261119_f16_public_v1/3f07a7f2ce955a86_all_epochs/search/final.json": "be349b4c0373d3f1bbffbf68816b04c37aef5fe53815841a9198face57555cfa",
+    "runs/20261119_f16_public_v1/6a5cd909e1b1bc3f_all_epochs/search/final.json": "5b1dde4e54e44ce5712c6eeb680a12cf60261b6bf9a19a56bcc6b433faf23b9c",
+    "runs/20261119_f16_public_v1/audit.json": "8c56044ba22d81335fb4c181fc9065ef9a31b76146272980b0df6ebadcbb4284",
+    "scripts/audit_f16_public.py": "6c32693035832bfaed163891b7f3ae97c4386e1eb88126e53e884d0dc082b229",
+    "scripts/audit_f16_public_adaptation.py": "829aeafff246a3deeeeba2a3652a6dc2d4ecb6c1f7d1b86b339ce91726c4fc65",
+    "scripts/f16_public_worker.py": "da832d4fd6045980042fb8af72bf61029f0262222ec94095a849d3dc11d8ffe8",
+    "scripts/f16_resource_worker.py": "43d5b862a1e9d2e0feaa5a07e665edf88d4feb059f02342b4f044c0c4e4c1e76",
+    "tasks/dev_opaque.csv": "057fd9052a4728c2c9f12030412f6f075a143ac8eb10b6914461bbc28e524a3c",
+    "tasks/tca_foundations_dev.csv": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5"
+  },
+  "inputs": {
+    "data/v3_public/solver_input/061f0a8a68cf59d3.jsonl": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+    "data/v3_public/solver_input/3f07a7f2ce955a86.jsonl": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+    "data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379"
+  },
+  "policy": {
+    "accuracy_scored": false,
+    "calibration_or_test_algorithm_runs": 0,
+    "declared_role": "previously_used_dev",
+    "formal_reference_admitted": false,
+    "independent_heldout_claim": false,
+    "tca_policy": "STOP_BEFORE_PILOT32",
+    "truth_read": false
+  },
+  "registered_at": "2026-11-19T16:44:11.642698+08:00",
+  "resources": {
+    "cgroup": "v2",
+    "clock": "shared launch-to-receipt monotonic deadline; later read-only replay excluded",
+    "file_isolation": "public allowlist; no filesystem namespace",
+    "memory_max_bytes": 2147483648,
+    "replay_reserve_seconds": 12,
+    "search_tail_ns": 1000000000,
+    "swap_max_bytes": 0,
+    "tasks_max": 1,
+    "wall_seconds": 60
+  },
+  "run_id": "20261119_f16_public_adaptation_v1"
+}

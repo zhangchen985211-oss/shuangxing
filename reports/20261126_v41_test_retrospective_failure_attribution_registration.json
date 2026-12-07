@@ -1,0 +1,74 @@
+{
+  "registration_id": "20261126_v41_test_retrospective_failure_attribution_v1",
+  "recorded_on_client_date": "2026-11-26",
+  "status": "scope_frozen_before_scalar_parse",
+  "purpose": "Retrospectively locate scene-level bottlenecks in the already frozen v4.1 test using existing score fields only, then select a new development experiment.",
+  "historical_status": "This is explicitly retrospective, not an untouched blind test. Prior out-of-scope score-row access and the immediately preceding structure-only command are separately recorded. This derivation does not repair that history.",
+  "source": {
+    "path": "data/.v4_1_role_runs/20261120_v4_1_sealed_v1_test/score/evaluation.json",
+    "sha256": "42cf04b0f074c7fa816cee356b7e3520d146cd4581e12b8af7097238aca534f9",
+    "bytes": 1600704
+  },
+  "preflight_registration": {
+    "path": "reports/20261126_v41_test_retrospective_schema_registration.json",
+    "sha256": "15db564563d231c2d1154eae85a0626bd2aeadadb576f5be26673d5da5fd1ddf"
+  },
+  "allowed_fields": [
+    "$.rows[*].n",
+    "$.rows[*].terminal",
+    "$.rows[*].reason_codes",
+    "$.rows[*].score.prediction_present",
+    "$.rows[*].score.admitted",
+    "$.rows[*].score.declared_edges",
+    "$.rows[*].score.scene_exact",
+    "$.rows[*].score.losses.front_end",
+    "$.rows[*].score.losses.admission",
+    "$.rows[*].score.losses.association_misses",
+    "$.rows[*].score.losses.extra_edges",
+    "$.rows[*].score.edges.TP",
+    "$.rows[*].score.edges.FP",
+    "$.rows[*].score.edges.FN",
+    "$.rows[*].score.edges.mapping_invalid",
+    "$.aggregate.all.families",
+    "$.aggregate.all.scene_exact",
+    "$.aggregate.all.admitted",
+    "$.aggregate.all.candidate_outputs",
+    "$.aggregate.all.attributed_losses.front_end",
+    "$.aggregate.all.attributed_losses.admission",
+    "$.aggregate.all.attributed_losses.association_misses",
+    "$.aggregate.all.attributed_losses.extra_edges",
+    "$.aggregate.all.attributed_losses.family_denominator",
+    "$.aggregate.all.edge_counts.TP",
+    "$.aggregate.all.edge_counts.FP",
+    "$.aggregate.all.edge_counts.FN",
+    "$.aggregate.all.edge_counts.family_denominator",
+    "$.aggregate.all.terminal_counts",
+    "$.aggregate.all.reason_counts"
+  ],
+  "derived_outputs": [
+    "Scene-exact counts grouped only by n stratum.",
+    "For each scene, stage-presence flags and a first-bottleneck category using the ordered loss fields front_end, admission, association_misses, then extra_edges. Preserve overlapping-stage counts separately.",
+    "Sums of registered scene loss counters and edge TP/FP/FN counters, reconciled to the matching aggregate fields and known 7/20 and 4/5/30 findings.",
+    "Counts of candidate/admitted/terminal outcomes and reason codes, with no opaque IDs or row-order pseudonyms in exported output."
+  ],
+  "limitations": [
+    "association_misses combines missing and incorrect correspondence outputs after admission. The registered score does not reveal whether a correct mapping entered an internal shortlist or how candidates were ranked.",
+    "Per-stage values count target/edge losses. Scene counts must be reported separately and cannot be inferred by treating edge counts as scene counts.",
+    "No causal mechanism, candidate-pool, or ranking claim may be derived without registered solver traces from eligible development data."
+  ],
+  "explicitly_forbidden": [
+    "opaque IDs or row indices in output",
+    "common identity lists, mapping vectors, per-edge details, labels, frame-level fields, per-track records, detections, raw images, or source truth",
+    "opening any other file under data/.v4_1_role_runs/",
+    "new scoring, solver runs, calibration, parameter selection on test, changing locks, receipts, or score artifacts"
+  ],
+  "planned_outputs": [
+    "reports/20261126_v41_test_retrospective_failure_attribution_v1.json",
+    "reports/v4_1正式test逐场失败归因与优化决策_20261126.md"
+  ],
+  "formal_test_rerun": false,
+  "solver_runs": 0,
+  "score_artifacts_modified": false,
+  "prediction_locks_modified": false,
+  "recorded_at_client_timezone": "Asia/Shanghai"
+}

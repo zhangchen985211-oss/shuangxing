@@ -1,0 +1,616 @@
+{
+  "checks": {
+    "M128_baseline_reconstruction_passed": true,
+    "aggregate_metrics_recomputed": true,
+    "all_frozen_score_inputs_match": true,
+    "all_scene_scores_recomputed": true,
+    "decision_recomputed": true,
+    "identity_source_is_exploratory": true,
+    "passed": true,
+    "prediction_replay_passed_before_score": true,
+    "retrospective_scope_disclosed": true,
+    "score_lock_digest_valid": true
+  },
+  "identity_source_sha256": "ecf1a10f82f56c51fbbc457c3b770b4461e8b997dfa209166bb84a9d099364eb",
+  "kind": "independent_v4_m128_full_cohort_subset16_score_verification_revision_7_v1",
+  "passed": true,
+  "prediction_lock_sha256": "1e2658975c9a184c51a6a3e25318d10776e09e838d54c7a742ed95b9933ea3b5",
+  "raw_truth_archive_read": false,
+  "recomputed_baseline": {
+    "FN": 44,
+    "FP": 8,
+    "TP": 180,
+    "families": 32,
+    "precision": 0.9574468085106383,
+    "recall": 0.8035714285714286,
+    "scene_exact": 24
+  },
+  "recomputed_scenes": {
+    "S1000": {
+      "baseline": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 2
+    },
+    "S1003": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S1062": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S1254": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S1495": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S1858": {
+      "baseline": {
+        "FN": 4,
+        "FP": 4,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 4,
+        "FP": 4,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S2116": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S2391": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S2689": {
+      "baseline": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 6,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 2
+    },
+    "S2691": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S2706": {
+      "baseline": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S3136": {
+      "baseline": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S3198": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S3249": {
+      "baseline": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S3814": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S4901": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S5112": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S5189": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S6095": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S6138": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S6767": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S7206": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S7414": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S7991": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S8051": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S8346": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S8656": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S8759": {
+      "baseline": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S8877": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S9308": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    },
+    "S9400": {
+      "baseline": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_rank_after": null,
+      "truth_rank_before": null
+    },
+    "S9978": {
+      "baseline": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "parent_match": true,
+      "row_match": true,
+      "subset16": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_rank_after": 1,
+      "truth_rank_before": 1
+    }
+  },
+  "recomputed_subset16": {
+    "FN": 40,
+    "FP": 4,
+    "TP": 184,
+    "families": 32,
+    "precision": 0.9787234042553191,
+    "recall": 0.8214285714285714,
+    "scene_exact": 26
+  },
+  "score_sha256": "92a4cb8313d8070e576dbded46a2997851eef8198f5fb82da70f517a16a28928"
+}

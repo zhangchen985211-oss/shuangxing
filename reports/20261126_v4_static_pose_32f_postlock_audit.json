@@ -1,0 +1,185 @@
+{
+  "batch": "20261126_v4_static_pose_expand_v1",
+  "changed_mapping_when_both_returned_candidate": [
+    {
+      "edges": [
+        {
+          "FN": 6,
+          "FP": 6,
+          "TP": 0
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 6
+        }
+      ],
+      "fates": [
+        "outside_shortlist",
+        "selected"
+      ],
+      "opaque_id": "S7805"
+    },
+    {
+      "edges": [
+        {
+          "FN": 2,
+          "FP": 2,
+          "TP": 6
+        },
+        {
+          "FN": 5,
+          "FP": 5,
+          "TP": 3
+        }
+      ],
+      "fates": [
+        "outside_shortlist",
+        "feasible_not_selected"
+      ],
+      "opaque_id": "S7316"
+    },
+    {
+      "edges": [
+        {
+          "FN": 3,
+          "FP": 3,
+          "TP": 5
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 8
+        }
+      ],
+      "fates": [
+        "outside_shortlist",
+        "selected"
+      ],
+      "opaque_id": "S6045"
+    },
+    {
+      "edges": [
+        {
+          "FN": 8,
+          "FP": 8,
+          "TP": 0
+        },
+        {
+          "FN": 7,
+          "FP": 7,
+          "TP": 1
+        }
+      ],
+      "fates": [
+        "outside_shortlist",
+        "outside_shortlist"
+      ],
+      "opaque_id": "S2990"
+    }
+  ],
+  "commit_s_paired_delta_median": 0.09689248632639647,
+  "families": 32,
+  "fate_transitions": [
+    {
+      "C": "feasible_not_selected",
+      "S": "feasible_not_selected",
+      "families": 3
+    },
+    {
+      "C": "no_complete_truth_bijection",
+      "S": "no_complete_truth_bijection",
+      "families": 2
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "feasible_not_selected",
+      "families": 2
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "outside_shortlist",
+      "families": 2
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "selected",
+      "families": 2
+    },
+    {
+      "C": "refused",
+      "S": "refused",
+      "families": 9
+    },
+    {
+      "C": "selected",
+      "S": "selected",
+      "families": 12
+    }
+  ],
+  "finite_local_truth_pose_not_selected": {
+    "C": [
+      {
+        "opaque_id": "S9322",
+        "truth_fit_J": 3919.644897455003,
+        "truth_rank": 2,
+        "winner_J": 1017.2606350622793
+      },
+      {
+        "opaque_id": "S1465",
+        "truth_fit_J": 1952.6684403518152,
+        "truth_rank": 28,
+        "winner_J": 201.9316318060192
+      },
+      {
+        "opaque_id": "S3945",
+        "truth_fit_J": 5711.528337388929,
+        "truth_rank": 1,
+        "winner_J": 802.1714531258485
+      }
+    ],
+    "S": [
+      {
+        "opaque_id": "S9322",
+        "truth_fit_J": 3919.644897455003,
+        "truth_rank": 2,
+        "winner_J": 1017.2606350622793
+      },
+      {
+        "opaque_id": "S6664",
+        "truth_fit_J": 25068.980687394847,
+        "truth_rank": 29,
+        "winner_J": 589.1194032113538
+      },
+      {
+        "opaque_id": "S1465",
+        "truth_fit_J": 1952.6684403518152,
+        "truth_rank": 28,
+        "winner_J": 201.9316318060192
+      },
+      {
+        "opaque_id": "S7316",
+        "truth_fit_J": 15258.589105184032,
+        "truth_rank": 29,
+        "winner_J": 14788.902058349408
+      },
+      {
+        "opaque_id": "S3945",
+        "truth_fit_J": 5711.528337388929,
+        "truth_rank": 1,
+        "winner_J": 802.1714531258485
+      }
+    ]
+  },
+  "formal_data_read": false,
+  "role": "post_lock_development_aggregate_only",
+  "same_candidate_mapping_when_both_returned_candidate": 19,
+  "solvers_invoked": false,
+  "truth_reopened": false,
+  "verified_sha256": {
+    "evaluation": "0e3a0cea3378ea62b8e9c57bd6c29563a76939722a9d42db850bcba679826f01",
+    "prediction_lock": "047ca7147f2647cdd02ff924b2bd9eadaf29a98c24affdd47b319cfd731ff024",
+    "scoring_replay": "15dc69f1b72924e71369bdd2705da148d3cac5ab135c870cf968681018caa050",
+    "summary": "9dfae8a448237df80dca44c30f55333c7b687bfd7095e2f8a998b2d8348ca23a"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]"
+  },
+  "inputs_sha256": {
+    "runs/20261121_quality_ambiguity_v1/public/broken_symmetry.jsonl": "523ae472047137baa61fe1e649390b17ba1c20a2d631286961cd07cf758ff1a0",
+    "runs/20261121_quality_ambiguity_v1/public/symmetric.jsonl": "4e2221c2438e57d5f968559b2aa2899c85cb1280c9a13af41fa7fcf50de72ca2"
+  },
+  "limits": {
+    "blas_openmp_threads": 1,
+    "sampled_rss_mib": 2048,
+    "wall_seconds": 60
+  },
+  "plan_sha256": "1145dad6b5d8f3333e97de6f1d0d1595bacb794cbda6c3652be2aa5e724f2da2",
+  "quality_thresholds_frozen": false,
+  "registered_at": "2026-11-21T21:14:09.129421+08:00",
+  "run_id": "20261121_quality_ambiguity_v1",
+  "scope": "One analytic symmetry counterexample and one paired control; no threshold fitting, solver, or held-out evaluation.",
+  "source_sha256": {
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/evaluation/__init__.py": "e94d17a3aa484311f14ba02002fc4e42bd6dc6185921f5e429532d27875b25c0",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/exact_candidate_replay.py": "ed56421f163d22f9dbe566afd6ff35ef72d16d3a1100cef782e11068061a1c46",
+    "dualstar_assoc/dualstar/evaluation/process_supervisor.py": "a1b2937bbb6ed9c03aa1c9433239d9271de221036141b1773e641042aff7ed91",
+    "dualstar_assoc/dualstar/evaluation/quality_replay.py": "dbf73fafa7f096e14da4f9837d60e44cb6821c833df6a6b118a29ee4a9752a7b",
+    "reports/audit_quality_ambiguity_20261121.py": "5872f91d9e74c13c3cb556ffb3f27879c319e16106dc678183fe09c54235498e",
+    "reports/run_quality_ambiguity_20261121_screen.sh": "49abbc90ecd7928481c7d29dd824250b30da89e601b27623d99fbf7618c06e1b",
+    "reports/test_quality_ambiguity_20261121.py": "2db4d47f8f4a1e6e037455be087ab773b5406e8787d2f09bc95f2ba5db14b0ca",
+    "reports/局部质量与映射歧义人工对照规格_20261121.md": "95afbdf013dd5cca48046395fab8b62f9d5645ea14bc904a7d7e2d092da87105"
+  },
+  "witnesses": {
+    "broken_symmetry": {
+      "identity": {
+        "mapping_columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "q_bar": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "t_bar": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "symmetric": {
+      "half_turn": {
+        "mapping_columns": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "q_bar": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "t_bar": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "identity": {
+        "mapping_columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "q_bar": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "t_bar": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

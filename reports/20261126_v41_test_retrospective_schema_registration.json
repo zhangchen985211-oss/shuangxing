@@ -1,0 +1,23 @@
+{
+  "allowed_observations": [
+    "JSON object key names",
+    "JSON node types",
+    "list lengths",
+    "nesting paths needed to locate per-family records and aggregate fields"
+  ],
+  "explicitly_not_allowed": [
+    "printing, retaining in output, or deriving any scalar value",
+    "family/scene IDs, labels, mapping vectors, per-edge or per-frame data",
+    "new scoring, solver runs, calibration, or test execution",
+    "modifying any score artifact, lock, or receipt",
+    "opening any other file under data/.v4_1_role_runs/"
+  ],
+  "next_step": "Use the structure-only result to create a second registration with exact per-family fields and derived categories before reading any scalar values.",
+  "purpose": "Discover only the JSON key/type structure needed to define a later narrow post-lock test failure-attribution scope.",
+  "recorded_on_client_date": "2026-11-26",
+  "registration_id": "20261126_v41_test_retrospective_schema_preflight_v1",
+  "source_bytes": 1600704,
+  "source_path": "data/.v4_1_role_runs/20261120_v4_1_sealed_v1_test/score/evaluation.json",
+  "source_sha256": "42cf04b0f074c7fa816cee356b7e3520d146cd4581e12b8af7097238aca534f9",
+  "status": "schema_only_scope_frozen_before_parse"
+}

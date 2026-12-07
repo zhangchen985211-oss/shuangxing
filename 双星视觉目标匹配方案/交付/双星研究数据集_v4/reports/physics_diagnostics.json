@@ -1,0 +1,413 @@
+{
+  "exact_regeneration_sequence": "S0274",
+  "exact_regeneration_passed": true,
+  "quadrature_5_vs_21_max_relative_L1": 2.4492513354381982e-11,
+  "quadrature_samples": [
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "A",
+      "time_s": 0.0,
+      "relative_L1": 4.367418345353901e-12,
+      "expected_e": 85019.71700962671
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "A",
+      "time_s": 30.0,
+      "relative_L1": 4.808730311895025e-12,
+      "expected_e": 86018.75335700401
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "A",
+      "time_s": 60.0,
+      "relative_L1": 3.1417452074393463e-12,
+      "expected_e": 86953.51970941189
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "A",
+      "time_s": 90.0,
+      "relative_L1": 6.841904742647014e-12,
+      "expected_e": 87821.38899588163
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "A",
+      "time_s": 120.0,
+      "relative_L1": 4.014206506411547e-12,
+      "expected_e": 88619.83231964787
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "B",
+      "time_s": 0.0,
+      "relative_L1": 4.0307438418400305e-12,
+      "expected_e": 85085.5704100097
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "B",
+      "time_s": 30.0,
+      "relative_L1": 5.216260203513839e-12,
+      "expected_e": 86086.00235359746
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "B",
+      "time_s": 60.0,
+      "relative_L1": 6.25454633290619e-12,
+      "expected_e": 87022.10450437688
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "B",
+      "time_s": 90.0,
+      "relative_L1": 6.1011764281482704e-12,
+      "expected_e": 87891.23962018863
+    },
+    {
+      "family": 0,
+      "profile": 5,
+      "camera": "B",
+      "time_s": 120.0,
+      "relative_L1": 8.128496820487723e-12,
+      "expected_e": 88690.8679388428
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "A",
+      "time_s": 0.0,
+      "relative_L1": 5.288247173292513e-12,
+      "expected_e": 608485.9222257936
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "A",
+      "time_s": 30.0,
+      "relative_L1": 3.578462890074238e-12,
+      "expected_e": 616987.4565239236
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "A",
+      "time_s": 60.0,
+      "relative_L1": 6.512249278812934e-12,
+      "expected_e": 625105.8614227265
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "A",
+      "time_s": 90.0,
+      "relative_L1": 3.1676848151422064e-12,
+      "expected_e": 632821.7352478285
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "A",
+      "time_s": 120.0,
+      "relative_L1": 4.862411376510119e-12,
+      "expected_e": 640115.8507974439
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "B",
+      "time_s": 0.0,
+      "relative_L1": 3.661525213511504e-12,
+      "expected_e": 608832.9584628837
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "B",
+      "time_s": 30.0,
+      "relative_L1": 3.1691641293595865e-12,
+      "expected_e": 617338.7613338334
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "B",
+      "time_s": 60.0,
+      "relative_L1": 6.2364052090030396e-12,
+      "expected_e": 625461.1383679055
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "B",
+      "time_s": 90.0,
+      "relative_L1": 2.7960437569694062e-12,
+      "expected_e": 633180.6717127285
+    },
+    {
+      "family": 10,
+      "profile": 7,
+      "camera": "B",
+      "time_s": 120.0,
+      "relative_L1": 5.031958563495383e-12,
+      "expected_e": 640478.1164609331
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "A",
+      "time_s": 0.0,
+      "relative_L1": 2.396717122783738e-11,
+      "expected_e": 153093.5567427625
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "A",
+      "time_s": 30.0,
+      "relative_L1": 1.096321464213314e-11,
+      "expected_e": 155076.71790878053
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "A",
+      "time_s": 60.0,
+      "relative_L1": 1.23822631710634e-11,
+      "expected_e": 156993.71991232908
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "A",
+      "time_s": 90.0,
+      "relative_L1": 1.721064466669266e-11,
+      "expected_e": 158841.5155095689
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "A",
+      "time_s": 120.0,
+      "relative_L1": 1.5275175075429008e-11,
+      "expected_e": 160616.91342871834
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "B",
+      "time_s": 0.0,
+      "relative_L1": 2.4492513354381982e-11,
+      "expected_e": 168925.90151895426
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "B",
+      "time_s": 30.0,
+      "relative_L1": 2.2042984047258088e-11,
+      "expected_e": 121772.76805171267
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "B",
+      "time_s": 60.0,
+      "relative_L1": 3.792503992292856e-12,
+      "expected_e": 9664.205042435618
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "B",
+      "time_s": 90.0,
+      "relative_L1": 1.8552259536168972e-11,
+      "expected_e": 103806.92302750843
+    },
+    {
+      "family": 2,
+      "profile": 2,
+      "camera": "B",
+      "time_s": 120.0,
+      "relative_L1": 2.0286971433386856e-11,
+      "expected_e": 177093.4070540063
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 0.0,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 1537.0474816025176,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 3074.094963205035,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 4611.142444807552,
+      "relative_L1": 2.815052155687516e-12,
+      "expected_e": 534.4733214376351
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 6148.18992641007,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 0.0,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 1537.0474816025176,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 3074.094963205035,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 4611.142444807552,
+      "relative_L1": 2.867299566641273e-12,
+      "expected_e": 515.6354815744487
+    },
+    {
+      "family": 0,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 6148.18992641007,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 0.0,
+      "relative_L1": 5.49121655835071e-12,
+      "expected_e": 60020.52161170672
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 1423.3654027016685,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 2846.730805403337,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 4270.096208105006,
+      "relative_L1": 2.679808381361617e-12,
+      "expected_e": 9024.10535186677
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "A",
+      "time_s": 5693.461610806674,
+      "relative_L1": 2.999499772539314e-12,
+      "expected_e": 61704.65034755308
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 0.0,
+      "relative_L1": 5.4462443889717895e-12,
+      "expected_e": 60410.85204773847
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 1423.3654027016685,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 2846.730805403337,
+      "relative_L1": 0.0,
+      "expected_e": 0.0
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 4270.096208105006,
+      "relative_L1": 2.420643794318524e-12,
+      "expected_e": 9027.639435306497
+    },
+    {
+      "family": 1,
+      "profile": 6,
+      "camera": "B",
+      "time_s": 5693.461610806674,
+      "relative_L1": 3.106865523404739e-12,
+      "expected_e": 62144.78772618214
+    }
+  ],
+  "background_sample_pixels": 1048576,
+  "background_mean_dn": 101.02909278869629,
+  "background_variance_dn2": 10.097916121852904,
+  "expected_mean_dn": 101.025,
+  "expected_variance_dn2": 10.108333333333334,
+  "limitations": "Quadrature tested on 50 selected exposures, not every event boundary. Noise test covers unsaturated background."
+}

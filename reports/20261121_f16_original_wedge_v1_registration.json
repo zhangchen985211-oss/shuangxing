@@ -1,0 +1,56 @@
+{
+  "case_count": 115,
+  "comparison": "closed wedge-triangle intersection, with high-precision analytic decision and exact rational current proposal oracle",
+  "decision_tolerance": "1e-70",
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "mpmath": "1.3.0",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]"
+  },
+  "formula": "generalized two-cap support form with p=-u and q=R^T v_B, reducing to paper equations (2)-(4) when eps_A=eps_B",
+  "input_sha256": {
+    "runs/20261121_f16_original_wedge_v1/public/cases.jsonl": "6aee71ee87e88b103c39a07eaa08fdc0f7c0f44282bcd85bfc71687bd47957a9"
+  },
+  "limits": {
+    "blas_openmp_threads": 1,
+    "sampled_rss_mib": 2048,
+    "wall_seconds": 120
+  },
+  "mpmath_dps": 120,
+  "parent_sha256": {
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "reports/20261121_f16_wedge_proposal_v2_registration.json": "26f13dea1461ace2423b752dd9833c502801747daa6ac8401ccf13b3d4d098ea",
+    "reports/audit_f16_wedge_proposal_20261121_v2.py": "28d0e5d13f852e7223ed7249916a592fde03cb780b983638c4719b968e14804c",
+    "runs/20261121_f16_wedge_proposal_v2/analysis.json": "da8a12cec3836042cf32751701e7bfc0bd847acf60f3da19967a3889fb506430",
+    "runs/20261121_f16_wedge_proposal_v2/public/cases.jsonl": "6aee71ee87e88b103c39a07eaa08fdc0f7c0f44282bcd85bfc71687bd47957a9",
+    "技术实施方案_从零实现_完整版_20261117.md": "1145dad6b5d8f3333e97de6f1d0d1595bacb794cbda6c3652be2aa5e724f2da2",
+    "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581"
+  },
+  "registered_at": "2026-11-21T22:50:31.685612+08:00",
+  "run_id": "20261121_f16_original_wedge_v1",
+  "scope": "Fixed-pose, one-edge artificial analytic comparison of the paper's wedge formula and the current conservative local proposal. No dataset, association solver, pose search, training, Dev, calibration, test data, or formal reference admission.",
+  "source_sha256": {
+    "docs/f16_spec.md": "6483b9590b0c125496272b487a5fcc13aeacd660af322effc5005a924c9318e4",
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/baselines/__init__.py": "f52a434434c62b565705fc35bf307097cc847e219b3585fabcd61472d24dabdc",
+    "dualstar_assoc/dualstar/baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/evaluation/__init__.py": "e94d17a3aa484311f14ba02002fc4e42bd6dc6185921f5e429532d27875b25c0",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/process_supervisor.py": "a1b2937bbb6ed9c03aa1c9433239d9271de221036141b1773e641042aff7ed91",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/pyproject.toml": "805cc6bb825dd95a4d26d93955e17dd4da1f05d5b99e9a31938e76633fbae543",
+    "dualstar_assoc/tests/test_f16_local.py": "b8354acf7f5085679944359f397d54ca4503814237a7f92507018defb459b6f8",
+    "reports/F16原文楔形解析预检规格_20261121.md": "0bb47427c79b5cc1d5459f64b2a5f08e968846fef1920f8a9e3eb59c80668fc2",
+    "reports/audit_f16_original_wedge_20261121.py": "ea1a1244f28248a19d33dc8273aff02034d4d0cf6a0ca7d7216a50336c35f765",
+    "reports/audit_f16_wedge_boundary_20261121.py": "04b6b9e694bfce1c20cdec3a2e777d0590180615bd20dc147c3dedaf78608a06",
+    "reports/audit_f16_wedge_proposal_20261121_v2.py": "28d0e5d13f852e7223ed7249916a592fde03cb780b983638c4719b968e14804c",
+    "reports/f16_exact_wedge_cell_20261121.py": "c129f890ef691af51fb00e20357584cbe8b201f79cb5c325cf79bbe8666394f6",
+    "reports/run_f16_original_wedge_20261121_screen.sh": "99bfade42991420ad2dfb081a8869413a4ef1aa706a0fbc0d0cae957ad42d5dc",
+    "reports/test_f16_original_wedge_20261121.py": "ae78f454b958674bb04a64bfbb77561e8839256e1606a78bb03afae168c942cf",
+    "reports/test_f16_wedge_proposal_20261121.py": "7d7a2fe555533c1dfc84882fc6a54a54345ff7539ae999aee95f03af5444a952",
+    "技术实施方案_从零实现_完整版_20261117.md": "1145dad6b5d8f3333e97de6f1d0d1595bacb794cbda6c3652be2aa5e724f2da2",
+    "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581"
+  }
+}

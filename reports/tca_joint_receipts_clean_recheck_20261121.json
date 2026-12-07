@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "receipt_recheck_only",
+  "clean_trees": true,
+  "dataset_root_read": false,
+  "python": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+  "runs": [
+    {
+      "status": "PASS",
+      "case_count": 10,
+      "audit_sha256": "03fb1a68a0b56fd311f4df102cf74f183d8812bfe20926c2540b2a08cce2af12",
+      "run_id": "20261121_tca_joint_coverage_v1",
+      "registration_sha256": "a6c20b7f15d33bf5afffbb07281db0ad15e026641541940dab8609bc703b4051",
+      "receipt_sha256": "84e033b15b8111bc78d95ae0d12289e8adcf1ddfd523c1ab23a8b52c271b1390",
+      "source_files": 366,
+      "registered_inputs": 5
+    },
+    {
+      "status": "PASS",
+      "audit_sha256": "6691ccee56adc13cd2b3e782b067765e0f8353aff6782fd8a27d3a151b7535ea",
+      "case_count": 6,
+      "pilot32_eligible": false,
+      "run_id": "20261121_tca_joint_dev_v1",
+      "registration_sha256": "a99b88fe71351705bce8a618583ba81f58618e7d8d46715c839e54d116b104a8",
+      "receipt_sha256": "d7164c5551619ed623d1a6ce2dfa01b92c5c57cf0741b9e7524f40d9a8c67cb7",
+      "source_files": 87,
+      "registered_inputs": 8
+    }
+  ]
+}

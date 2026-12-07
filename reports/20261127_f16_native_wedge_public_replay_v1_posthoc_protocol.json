@@ -1,0 +1,68 @@
+{
+  "run_id": "20261127_f16_native_wedge_public_replay_v1",
+  "method": "f16-native-epoch-wedge-public-replay-v1",
+  "phase": "post_execution_exploratory_protocol_record",
+  "recorded_at": "2026-11-27T02:09:17.465682+08:00",
+  "parent_run_id": "20261122_f16_native_epoch_isolated_v3",
+  "preregistration": false,
+  "preflight_outcome_was_observed": true,
+  "scope": "Post-hoc exploratory read-only replay of three already-used public v2 F16 artifacts. A pre-record exploratory invocation read these same observations and exposed the outcome before this protocol record. No new solver run, calibration, test scoring, or truth access.",
+  "roster": "tasks/tca_foundations_dev.csv",
+  "scene_ids": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "config": "configs/f16_public_pilot_v1.json",
+  "config_sha256": "e410c2fc4ec076e1cb43cc3c92ac4f0ab9602ccce5ec90e17e50e22e0bdeb569",
+  "inputs": {
+    "061f0a8a68cf59d3": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+    "3f07a7f2ce955a86": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+    "6a5cd909e1b1bc3f": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379"
+  },
+  "parent_artifacts": {
+    "061f0a8a68cf59d3": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+    "3f07a7f2ce955a86": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+    "6a5cd909e1b1bc3f": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55"
+  },
+  "sources": {
+    "configs/f16_public_pilot_v1.json": "e410c2fc4ec076e1cb43cc3c92ac4f0ab9602ccce5ec90e17e50e22e0bdeb569",
+    "tasks/tca_foundations_dev.csv": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5",
+    "reports/audit_f16_native_wedge_public_replay_20261127.py": "e1b65f5216380057d8e5c1ee5845c0b941cb5022d2b936b81c7e1a62a790885d",
+    "reports/run_f16_native_wedge_public_replay_20261127_screen.sh": "56d1a7f5521cd08299ea2594ea082125a45d1c64c8d13ffdd75dd3505229c084",
+    "reports/test_f16_native_wedge_integration_v2.py": "35307abda4e9ad6669324f1edbec2fd518d215f4cfe6e2b11a8c1cf34a97b5bc",
+    "reports/f16_native_wedge_integration_v2_replay.py": "526d9e068e2408c9a6a168716a6512a8fd09dbdf4038f10349d764a8e494ceeb",
+    "dualstar_assoc/tests/test_f16_native_search_v2.py": "f65db24bb24c58914294b0f1ea4d467134921ab4c5c0900a5aeeee7ca1a40daa",
+    "reports/f16_wedge_product_boundary_replay_20261122.py": "2bff3b26781b1f66bfa7520b388372003874041b98d9728565c79cb8b7c89dbf",
+    "reports/f16_wedge_bracket_20261121.py": "23216b4dd3f9c6b7082c7d4f57460c2b9e290c980f9be940c9eeca9f4e94a366",
+    "reports/f16_exact_wedge_cell_20261121.py": "c129f890ef691af51fb00e20357584cbe8b201f79cb5c325cf79bbe8666394f6",
+    "reports/f16_native_wedge_n5_comparison_20261122.py": "ca5ecb05395d7430e0dfb7d4eb2c1d13615526b5b34bb7763e9a9a594fe3eee8",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay.py": "26f51e4f1da24b848eb244d9e5b71a938e304a160c594a08b206a0f7f784d098",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay_v2.py": "31c47c0896eaedb2de68fc840c8dbe541af52ddfd4473d4dd1be5f76b72e9fd3",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/f16_native_contract.py": "dba6269c2356d7e5f7d8e6c11475663377117d192ef96794a1d339678ff5cbce",
+    "dualstar_assoc/dualstar/f16_public_contract.py": "a37cd6877795cb5ffa8a183815df71799587b2d94609b36ab6e183d678ce4fb7",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+    "docs/f16_spec.md": "6483b9590b0c125496272b487a5fcc13aeacd660af322effc5005a924c9318e4",
+    "reports/20261122_f16_native_epoch_isolated_v3_audit.json": "ef42867d530dc4b786ea49be939ec9ccc98b294010cf4fa64f9874e144c6546f"
+  },
+  "policy": {
+    "observations_read": true,
+    "truth_read": false,
+    "new_solver_runs": 0,
+    "calibration_or_test_algorithm_runs": 0,
+    "new_dev_parents": 0,
+    "formal_reference_admitted": false
+  },
+  "acceptance": {
+    "certificate": "recomputed rational wedge certificate only",
+    "queue": "replay saved events until completion or record the first divergence caused by an accepted edge; make no downstream counterfactual claim",
+    "no_op": "if no new wedge edge is accepted, the complete saved v2 trace and summary must reproduce exactly",
+    "resource_boundary": "no claim of new timed solver performance",
+    "evidence_status": "exploratory_posthoc_not_preregistered; no confirmatory or performance claim"
+  }
+}

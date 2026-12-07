@@ -1,0 +1,1560 @@
+{
+  "batch_id": "20261126_v4_uf_stratified_v1",
+  "formal_config_or_results_modified": false,
+  "formal_test_receipt_sha256_only": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+  "images_opened": 0,
+  "kind": "posthoc_specified_UF_development_mapping_cost_diagnostic_not_new_predictions",
+  "new_samples_or_endpoint_scores": false,
+  "outside_comparisons": {
+    "lower_J": 9
+  },
+  "outside_lower_J_scenes": [
+    "S8878",
+    "S2609",
+    "S6744",
+    "S5293",
+    "S1937",
+    "S6535",
+    "S6030",
+    "S1583",
+    "S1737"
+  ],
+  "prediction_lock_sha256": "694fc3296fed87e28583e61a21611a735b2898dd073ac6045bf8cec79d296e32",
+  "prior_attribution_sha256": "411d688f5762f61d0c31a97c76faffd138e1c7e0ca473755ac2df88244b063b5",
+  "prior_rank_audit_sha256": "245c49dc90697f14bb526dc126e77292253ba4854d543512341043d3afef64cb",
+  "prior_screen_sha256": "fb2c78331a2ceeb994f41308d5347663912198d86a8f07db7f69eaa6a25ec96c",
+  "reproduced_frozen_wrong_winners": 10,
+  "resources": {
+    "address_space_limit_bytes": 2147483648,
+    "peak_process_rss_kib": 105572,
+    "per_family_wall_s_limit": 60,
+    "thread_count": 1
+  },
+  "rows": [
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "d815c480542604381e3af037e28299bed68dd4dc3558edd0dfe98b557b8e652f",
+      "opaque_id": "S8878",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -95.42746537211133,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 2612.138056512045,
+        "reference": {
+          "J": 164.09363605440893,
+          "depth": {
+            "depth_condition_max": 9.493115531757018,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 4.7781840605212835,
+            "depth_min": 4.71306890648886,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00022824541703879878,
+            "parallax_sine_min": 0.2083668667862635,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.9778717925165076,
+                -0.0002333814554392306,
+                0.20920493047165187
+              ],
+              [
+                0.00023817151628745056,
+                0.9999999716345291,
+                2.2955542195682563e-06
+              ],
+              [
+                -0.20920492507319513,
+                4.75818977857023e-05,
+                0.9778718203635288
+              ]
+            ],
+            "t": [
+              -0.992159128971491,
+              7.614214142663782e-05,
+              0.12498102656366095
+            ]
+          },
+          "q": 23.441948007772705,
+          "source": "refined:frozen_incumbent:3:-1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 259.52110142652026,
+          "depth": {
+            "depth_condition_max": 233.0176658654801,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 109.29835463884662,
+            "depth_min": 14.1321743069441,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.007748648497038675,
+            "parallax_sine_min": 0.008582882155995671,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.9992848542059825,
+                0.010390894513145968,
+                0.03635669767381684
+              ],
+              [
+                -0.010614688254366499,
+                0.9999258535319794,
+                0.0059679001001414845
+              ],
+              [
+                -0.036291990132689765,
+                -0.006349547193251601,
+                0.9993210568694376
+              ]
+            ],
+            "t": [
+              -0.9170870112230527,
+              -0.15044155870583092,
+              0.3692136932186134
+            ]
+          },
+          "q": 37.074443060931465,
+          "source": "refined:frozen_incumbent:3:-1"
+        }
+      },
+      "truth_rank": 35,
+      "truth_rank_J": 8077.06444023534,
+      "wall_s": 2.0204739402979612,
+      "winner_columns": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "winner_rank": 9
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "10420ba2b4e6a99ee87c2a2e001874d10853645fd104e28b6f3b5f61c78835e1",
+      "opaque_id": "S2609",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -112.21082843956503,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 31.97589443342956,
+        "reference": {
+          "J": 16.062197718268642,
+          "depth": {
+            "depth_condition_max": 18.242822085660997,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 9.146149779281988,
+            "depth_min": 8.999510710991022,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.0001492773162237621,
+            "parallax_sine_min": 0.10930372444038512,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "nfev": 30,
+          "pose": {
+            "R": [
+              [
+                0.9938983632457129,
+                0.00037586625411691575,
+                0.11029914896340819
+              ],
+              [
+                -0.00017031928352432107,
+                0.9999982315106691,
+                -0.001872956720146685
+              ],
+              [
+                -0.11029965788176657,
+                0.0018427425465590284,
+                0.9938966695643325
+              ]
+            ],
+            "t": [
+              -0.9984458018012136,
+              0.016893629510730607,
+              0.05310919080051773
+            ]
+          },
+          "q": 2.2945996740383774,
+          "source": "refined:own:0:-1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 128.27302615783367,
+          "depth": {
+            "depth_condition_max": 20.941054398711263,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 10.483703187059731,
+            "depth_min": 5.482900293003567,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.000600358762005441,
+            "parallax_sine_min": 0.09528888200664876,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            5,
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "nfev": 6,
+          "pose": {
+            "R": [
+              [
+                0.9903948264776358,
+                0.0015538920620385133,
+                -0.13825944128989032
+              ],
+              [
+                -0.0022109823149158553,
+                0.9999869796797566,
+                -0.004599133414163756
+              ],
+              [
+                0.13825049455078345,
+                0.004860647119230304,
+                0.9903853668476963
+              ]
+            ],
+            "t": [
+              0.9973131319059437,
+              0.033167294782080234,
+              0.06531804869097087
+            ]
+          },
+          "q": 18.324718022547668,
+          "source": "refined:own:3:-1"
+        }
+      },
+      "truth_rank": 47,
+      "truth_rank_J": 17760.58655365632,
+      "wall_s": 1.4771754816174507,
+      "winner_columns": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "winner_rank": 1
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "06fbf4a0893bcebf3e4439b46153887650772258dcb3e91538e5d529c181495b",
+      "opaque_id": "S6744",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -51.47623664163601,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 28.396353749055873,
+        "reference": {
+          "J": 26.753279584301847,
+          "depth": {
+            "depth_condition_max": 355.77680444670216,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 177.88584138883766,
+            "depth_min": 132.49474506105742,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.004437618284734058,
+            "parallax_sine_min": 0.005621457538787786,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.9999753363034718,
+                3.346051709529657e-05,
+                0.007023223273685072
+              ],
+              [
+                -3.274099224738766e-05,
+                0.999999994204293,
+                -0.00010256432692041349
+              ],
+              [
+                -0.007023226664835926,
+                0.00010233185000622519,
+                0.9999753316034384
+              ]
+            ],
+            "t": [
+              -0.9997184848848076,
+              0.012575032409254098,
+              0.020120127721538227
+            ]
+          },
+          "q": 3.8218970834716925,
+          "source": "refined:own:base"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 78.22951622593786,
+          "depth": {
+            "depth_condition_max": 1.2433894491824236,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 0.8092837891572511,
+            "depth_min": 0.7708247277872167,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.0006567639905017914,
+            "parallax_sine_min": 0.976732906153631,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "nfev": 7,
+          "pose": {
+            "R": [
+              [
+                0.31464661977607683,
+                -0.2726111685013411,
+                -0.9092198059170413
+              ],
+              [
+                -0.28783137697748945,
+                0.8853692592342978,
+                -0.36506762829666634
+              ],
+              [
+                0.9045167787778904,
+                0.376569283945523,
+                0.20011239666253744
+              ]
+            ],
+            "t": [
+              0.7194073845357353,
+              0.2888504752463565,
+              0.6316790466885908
+            ]
+          },
+          "q": 11.17564517513398,
+          "source": "refined:own:2:+1"
+        }
+      },
+      "truth_rank": 122,
+      "truth_rank_J": 15141.547926341078,
+      "wall_s": 1.8286387622356415,
+      "winner_columns": [
+        0,
+        2,
+        5,
+        3,
+        4,
+        1
+      ],
+      "winner_rank": 3
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "112909a0e590e52bbadc9ef179dd0f99c0efe3185d3da28824eb38d499d462a7",
+      "opaque_id": "S5293",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -7090.272360564311,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 318.81957968575193,
+        "reference": {
+          "J": 39.00644021603666,
+          "depth": {
+            "depth_condition_max": 13.19791283476464,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 6.619166591126784,
+            "depth_min": 6.074158044872198,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00562275075894556,
+            "parallax_sine_min": 0.15067408885280312,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "nfev": 79,
+          "pose": {
+            "R": [
+              [
+                0.9878574645462288,
+                -0.0011635454910655769,
+                -0.1553585398431219
+              ],
+              [
+                0.0011059533310079513,
+                0.9999992839454529,
+                -0.00045713872246189066
+              ],
+              [
+                0.15535896049963224,
+                0.000279768604677036,
+                0.9878580440134107
+              ]
+            ],
+            "t": [
+              0.9973042518960842,
+              0.0028798198281152422,
+              0.07332077323480114
+            ]
+          },
+          "q": 5.572348602290951,
+          "source": "refined:frozen_incumbent:4:-1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 7129.278800780348,
+          "depth": {
+            "depth_condition_max": 19.946011923486868,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 9.61662827870019,
+            "depth_min": 5.108580889479171,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.009625133886694144,
+            "parallax_sine_min": 0.1000192674166015,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            4,
+            1,
+            3,
+            2,
+            0,
+            5
+          ],
+          "nfev": 31,
+          "pose": {
+            "R": [
+              [
+                0.9885628818588876,
+                0.06749673799497231,
+                -0.13486148067883935
+              ],
+              [
+                -0.0714564544577672,
+                0.9971369964328236,
+                -0.024734297266187647
+              ],
+              [
+                0.13280588739651547,
+                0.034088131438451394,
+                0.990555700386333
+              ]
+            ],
+            "t": [
+              0.9104830426698597,
+              0.1676679557704561,
+              0.37803185794108773
+            ]
+          },
+          "q": 1018.4684001114783,
+          "source": "refined:own:base"
+        }
+      },
+      "truth_rank": 357,
+      "truth_rank_J": 1068921.7027397973,
+      "wall_s": 2.418441155925393,
+      "winner_columns": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        5
+      ],
+      "winner_rank": 13
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "faf087e029083a7b16268f25d11ffe269c32756ed58a75ecd7e75b558a4f7ee5",
+      "opaque_id": "S1937",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -39468.077548745525,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 8847.37791516486,
+        "reference": {
+          "J": 2220.839350497087,
+          "depth": {
+            "depth_condition_max": 3.02285732586634,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 1.6076443341629512,
+            "depth_min": 1.5404041998893967,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00020437263892395782,
+            "parallax_sine_min": 0.5963615693895826,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.7961234273754079,
+                0.00432190845390914,
+                0.6051188391476087
+              ],
+              [
+                0.002064952229408327,
+                0.9999492703527298,
+                -0.009858635470123849
+              ],
+              [
+                -0.6051307498023245,
+                0.009098232155674579,
+                0.7960741157802569
+              ]
+            ],
+            "t": [
+              -0.9493876532433431,
+              0.015362006486909014,
+              0.31373092392334223
+            ]
+          },
+          "q": 317.2627643567267,
+          "source": "refined:frozen_incumbent:0:-1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 41688.91689924261,
+          "depth": {
+            "depth_condition_max": 4.010279155958881,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 0.6043287445180997,
+            "depth_min": 0.4301065461772766,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.0005682203098549981,
+            "parallax_sine_min": 0.4695234273700265,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "nfev": 33,
+          "pose": {
+            "R": [
+              [
+                -0.8269748310067676,
+                0.2721149211682916,
+                -0.4920021326771897
+              ],
+              [
+                0.2618714612028718,
+                0.9607818088343424,
+                0.09122309806448237
+              ],
+              [
+                0.49752986512248826,
+                -0.053402111293315645,
+                -0.8658015060166018
+              ]
+            ],
+            "t": [
+              0.2695007194259899,
+              -0.04949563611171941,
+              0.9617273752133554
+            ]
+          },
+          "q": 5955.559557034659,
+          "source": "refined:frozen_incumbent:0:+1"
+        }
+      },
+      "truth_rank": 284,
+      "truth_rank_J": 1123385.7170251668,
+      "wall_s": 1.9891378283500671,
+      "winner_columns": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "winner_rank": 1
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "33b062b5c6b3f9af2a543c3f7f5573a57bc68c59c3768bd7c292e75d99f7b840",
+      "opaque_id": "S6535",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "standard": {
+        "J_reference_minus_winner": -18654.962179063048,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 28.95996589514852,
+        "reference": {
+          "J": 28.959965895147775,
+          "depth": {
+            "depth_condition_max": 231.34645315998262,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 115.64426614630064,
+            "depth_min": 43.081953808509304,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.001733218202270861,
+            "parallax_sine_min": 0.008644881324081696,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "nfev": 2,
+          "pose": {
+            "R": [
+              [
+                0.9998329115457676,
+                0.00018345384453928617,
+                0.018278822024409596
+              ],
+              [
+                -0.0001831372797068848,
+                0.9999999830500093,
+                -1.899257224416303e-05
+              ],
+              [
+                -0.018278825198844113,
+                1.5641865062827318e-05,
+                0.9998329281958472
+              ]
+            ],
+            "t": [
+              -0.9999410523514123,
+              0.0009947318812596987,
+              0.010812138125026183
+            ]
+          },
+          "q": 4.137137985021111,
+          "source": "refined:own:base"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 18683.922144958196,
+          "depth": {
+            "depth_condition_max": 124.65443343573685,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 0.8304843081084805,
+            "depth_min": 0.16953380118045044,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00029838706931876677,
+            "parallax_sine_min": 0.01604332266808406,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            5,
+            1,
+            4,
+            2,
+            3,
+            0
+          ],
+          "nfev": 2,
+          "pose": {
+            "R": [
+              [
+                0.26845069755881834,
+                0.9627325833194241,
+                0.03286633528843327
+              ],
+              [
+                0.9632882773075253,
+                -0.2684045110849245,
+                -0.005891793543811748
+              ],
+              [
+                0.0031492510354265463,
+                0.033241411588115215,
+                -0.9994423899222733
+              ]
+            ],
+            "t": [
+              -0.01684348159591434,
+              0.0013968021849575859,
+              0.9998571628344642
+            ]
+          },
+          "q": 2669.131734994028,
+          "source": "refined:own:base"
+        }
+      },
+      "truth_rank": 244,
+      "truth_rank_J": 318278.7272758416,
+      "wall_s": 0.5548848286271095,
+      "winner_columns": [
+        5,
+        1,
+        4,
+        2,
+        3,
+        0
+      ],
+      "winner_rank": 25
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "4a005553a0cfda83ec003d381dbc7f68a26e5d07728657e3c34aff0036245b3b",
+      "opaque_id": "S6030",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "standard": {
+        "J_reference_minus_winner": -120.1106389005227,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 5792.484609440191,
+        "reference": {
+          "J": 19.82271402891525,
+          "depth": {
+            "depth_condition_max": 290.5300411784708,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 143.17734309244003,
+            "depth_min": 119.25873568235912,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.006209604608041242,
+            "parallax_sine_min": 0.006883888143370115,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "nfev": 53,
+          "pose": {
+            "R": [
+              [
+                0.9999694416983724,
+                0.0009376534785707609,
+                0.00776121610313798
+              ],
+              [
+                -0.0009380028994336,
+                0.9999995592189708,
+                4.138145142565626e-05
+              ],
+              [
+                -0.007761173880679116,
+                -4.866023008664432e-05,
+                0.9999698804524946
+              ]
+            ],
+            "t": [
+              -0.9844599868341141,
+              -0.004707758504030152,
+              -0.1755459237135503
+            ]
+          },
+          "q": 1.8020649117195682,
+          "source": "refined:frozen_incumbent:2:-1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 139.93335292943794,
+          "depth": {
+            "depth_condition_max": 27.7346163898346,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 13.880734183927153,
+            "depth_min": 9.067783460808446,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.001884259232986588,
+            "parallax_sine_min": 0.07201842181497012,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            7,
+            4,
+            5,
+            6,
+            3
+          ],
+          "nfev": 15,
+          "pose": {
+            "R": [
+              [
+                0.9958694887895169,
+                0.0054170699996892785,
+                0.09063452240027242
+              ],
+              [
+                -0.004894206197734182,
+                0.9999700817836606,
+                -0.005990182240398145
+              ],
+              [
+                -0.09066426001353037,
+                0.005521855684241262,
+                0.9958662064082715
+              ]
+            ],
+            "t": [
+              -0.9972116863127086,
+              0.06612589534194889,
+              0.034586393951807376
+            ]
+          },
+          "q": 12.721213902676176,
+          "source": "refined:own:base"
+        }
+      },
+      "truth_rank": 695,
+      "truth_rank_J": 2031.2273419178778,
+      "wall_s": 1.0555987935513258,
+      "winner_columns": [
+        0,
+        1,
+        2,
+        7,
+        4,
+        5,
+        6,
+        3
+      ],
+      "winner_rank": 7
+    },
+    {
+      "fate": "feasible_not_selected",
+      "input_sha256": "9d1d6f198761e873c309cb59ced20c2bb2538164c78ff73e0bbab71c77a27c84",
+      "opaque_id": "S1091",
+      "paired_shared_centers": {
+        "J_reference_minus_winner": 11.075805134689087,
+        "comparison": "higher_J",
+        "reference": {
+          "J": 23.794051325186345,
+          "depth": {
+            "depth_condition_max": 10.85125411995398,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 5.450881970944447,
+            "depth_min": 5.375532152730347,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00014537286338383196,
+            "parallax_sine_min": 0.1827584012439018,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            2,
+            7,
+            1,
+            4,
+            5,
+            6,
+            3
+          ],
+          "nfev": 15,
+          "pose": {
+            "R": [
+              [
+                0.9828732459054654,
+                -0.0017052755207116808,
+                0.1842749969981101
+              ],
+              [
+                0.0009153440035591663,
+                0.9999900252284901,
+                0.004371680326701942
+              ],
+              [
+                -0.18428061381656557,
+                -0.004128132619258497,
+                0.9828650028831365
+              ]
+            ],
+            "t": [
+              -0.9950265484406133,
+              -0.02359585205570151,
+              0.0967750157020162
+            ]
+          },
+          "q": 2.1630955750169405,
+          "source": "refined:diagnostic_common:0:base"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 12.718246190497258,
+          "depth": {
+            "depth_condition_max": 8.506568847974771,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 4.286158257585445,
+            "depth_min": 3.768743489099567,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00016612273816067434,
+            "parallax_sine_min": 0.2319075832491004,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            2,
+            7,
+            5,
+            4,
+            1,
+            6,
+            3
+          ],
+          "nfev": 14,
+          "pose": {
+            "R": [
+              [
+                0.968918434525946,
+                -0.002785396914217476,
+                0.24736472828562292
+              ],
+              [
+                0.0007242231157991185,
+                0.999964262587093,
+                0.008423125876395854
+              ],
+              [
+                -0.24737934985901378,
+                -0.00798217468371464,
+                0.9688858251366103
+              ]
+            ],
+            "t": [
+              -0.9909798743423576,
+              -0.03374271096136953,
+              0.12969316907756812
+            ]
+          },
+          "q": 1.1562041991361143,
+          "source": "refined:diagnostic_common:1:1:+1"
+        }
+      },
+      "reference_columns": [
+        0,
+        2,
+        7,
+        1,
+        4,
+        5,
+        6,
+        3
+      ],
+      "standard": {
+        "J_reference_minus_winner": 11.075805134689508,
+        "additional_seed_refinement_attempts": 0,
+        "comparison": "higher_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": null,
+        "reference": {
+          "J": 23.794051325187187,
+          "depth": {
+            "depth_condition_max": 10.85125411995398,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 5.450881970944447,
+            "depth_min": 5.375532152730347,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.00014537286338349204,
+            "parallax_sine_min": 0.1827584012439018,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            0,
+            2,
+            7,
+            1,
+            4,
+            5,
+            6,
+            3
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.9828732459054654,
+                -0.0017052755207116695,
+                0.1842749969981101
+              ],
+              [
+                0.0009153440035591663,
+                0.9999900252284901,
+                0.004371680326701881
+              ],
+              [
+                -0.18428061381656557,
+                -0.0041281326192584376,
+                0.9828650028831365
+              ]
+            ],
+            "t": [
+              -0.9950265484406133,
+              -0.02359585205570152,
+              0.0967750157020162
+            ]
+          },
+          "q": 2.163095575017017,
+          "source": "refined:own:2:+1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 12.718246190497679,
+          "depth": {
+            "depth_condition_max": 8.506570356039912,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 4.286159006740019,
+            "depth_min": 3.7687440688428384,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.0001661227662434357,
+            "parallax_sine_min": 0.23190754325680243,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            2,
+            7,
+            5,
+            4,
+            1,
+            6,
+            3
+          ],
+          "nfev": 6,
+          "pose": {
+            "R": [
+              [
+                0.9689184446911915,
+                -0.002785396171487831,
+                0.24736468847709464
+              ],
+              [
+                0.0007242230488266697,
+                0.9999642625990542,
+                0.00842312446217377
+              ],
+              [
+                -0.24737931004467162,
+                -0.007982173444468797,
+                0.9688858353123574
+              ]
+            ],
+            "t": [
+              -0.9909798769301545,
+              -0.03374271081689518,
+              0.12969314934191073
+            ]
+          },
+          "q": 1.1562041991361527,
+          "source": "refined:own:2:+1"
+        }
+      },
+      "truth_rank": 2,
+      "truth_rank_J": 101.92922669559523,
+      "wall_s": 1.1890436485409737,
+      "winner_columns": [
+        0,
+        2,
+        7,
+        5,
+        4,
+        1,
+        6,
+        3
+      ],
+      "winner_rank": 1
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "ed88e13e760d277781edc74fd4869eaabdf5baa5e84c7bbe0e05f9c42a2f09a6",
+      "opaque_id": "S1583",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5,
+        7,
+        6
+      ],
+      "standard": {
+        "J_reference_minus_winner": -1110033.9671015309,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 100.69070353713651,
+        "reference": {
+          "J": 100.6907035371363,
+          "depth": {
+            "depth_condition_max": 61.8371731142092,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 30.92305007385374,
+            "depth_min": 20.248237642533425,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.001144161612471122,
+            "parallax_sine_min": 0.03233454896244223,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5,
+            7,
+            6
+          ],
+          "nfev": 15,
+          "pose": {
+            "R": [
+              [
+                0.9992541740586676,
+                5.2952072395801665e-05,
+                -0.0386146710773041
+              ],
+              [
+                -5.1971963986325606e-05,
+                0.9999999983013582,
+                2.638557651968003e-05
+              ],
+              [
+                0.03861467240888256,
+                -2.435901717766143e-05,
+                0.9992541751133158
+              ]
+            ],
+            "t": [
+              0.9998323069765431,
+              -0.0006927742076266313,
+              0.018299671851186246
+            ]
+          },
+          "q": 9.153700321557846,
+          "source": "refined:own:base"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 1110134.657805068,
+          "depth": {
+            "depth_condition_max": 3.210639141148804,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 1.6957825143818936,
+            "depth_min": 1.3835678616624172,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.005682372418620753,
+            "parallax_sine_min": 0.567842466909257,
+            "positive_depth": true
+          },
+          "local_stop_success": false,
+          "mapping_columns": [
+            7,
+            1,
+            2,
+            4,
+            3,
+            6,
+            0,
+            5
+          ],
+          "nfev": 80,
+          "pose": {
+            "R": [
+              [
+                0.8366174528996796,
+                -0.04959354129689547,
+                0.5455380079932886
+              ],
+              [
+                -0.1312474721655722,
+                0.9487381685485525,
+                0.2875238922059964
+              ],
+              [
+                -0.5318320585991405,
+                -0.3121479908645437,
+                0.7872218831088407
+              ]
+            ],
+            "t": [
+              -0.8293123037543503,
+              -0.43797579675006815,
+              0.3470134065173784
+            ]
+          },
+          "q": 100921.33252773345,
+          "source": "refined:frozen_incumbent:3:-1"
+        }
+      },
+      "truth_rank": 133,
+      "truth_rank_J": 2134.2921796973346,
+      "wall_s": 1.5426092389971018,
+      "winner_columns": [
+        7,
+        1,
+        2,
+        4,
+        3,
+        6,
+        0,
+        5
+      ],
+      "winner_rank": 6
+    },
+    {
+      "fate": "outside_shortlist",
+      "input_sha256": "859d631cf5536e85a63ca0c8ab7a0ab68ff350fa492fa4d4f082f0de6028d330",
+      "opaque_id": "S1737",
+      "paired_shared_centers": null,
+      "reference_columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        4,
+        6
+      ],
+      "standard": {
+        "J_reference_minus_winner": -384053.5376278782,
+        "additional_seed_refinement_attempts": 4,
+        "comparison": "lower_J",
+        "frozen_winner_reproduced": true,
+        "outside_reference_baseline_J": 40.26068853639859,
+        "reference": {
+          "J": 40.2606885363889,
+          "depth": {
+            "depth_condition_max": 31.894651068305343,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 15.957223999219556,
+            "depth_min": 12.740162435397155,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.0004138093671771754,
+            "parallax_sine_min": 0.06264485783946737,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            4,
+            6
+          ],
+          "nfev": 9,
+          "pose": {
+            "R": [
+              [
+                0.9973234959616648,
+                -0.0006417130054764985,
+                0.07311246547082018
+              ],
+              [
+                0.0006404550589520695,
+                0.9999997940824413,
+                4.0649633642811625e-05
+              ],
+              [
+                -0.07311247650107834,
+                6.284413649025196e-06,
+                0.9973237015835863
+              ]
+            ],
+            "t": [
+              -0.998748718971163,
+              -0.0005145662123248206,
+              0.05000731521561518
+            ]
+          },
+          "q": 3.6600625942171727,
+          "source": "refined:own:4:+1"
+        },
+        "starts_reference_winner": [
+          22,
+          22
+        ],
+        "winner": {
+          "J": 384093.7983164146,
+          "depth": {
+            "depth_condition_max": 11.77324303663719,
+            "depth_ill_conditioned": false,
+            "depth_margin": 1e-09,
+            "depth_max": 0.600325075114124,
+            "depth_min": 0.4043944544954866,
+            "depth_rank_min": 2,
+            "depth_residual_max": 0.001643490983760386,
+            "parallax_sine_min": 0.16865992621165649,
+            "positive_depth": true
+          },
+          "local_stop_success": true,
+          "mapping_columns": [
+            6,
+            1,
+            2,
+            3,
+            0,
+            5,
+            4,
+            7
+          ],
+          "nfev": 2,
+          "pose": {
+            "R": [
+              [
+                0.552303457321327,
+                0.8286957616074091,
+                0.09068751691840224
+              ],
+              [
+                0.8289216240130093,
+                -0.534354617634149,
+                -0.16539070063549066
+              ],
+              [
+                -0.08859927919878775,
+                0.16651869957148738,
+                -0.9820497392792674
+              ]
+            ],
+            "t": [
+              -0.047572273721714915,
+              0.08614579449531645,
+              0.9951461103092938
+            ]
+          },
+          "q": 34917.61802876496,
+          "source": "refined:own:base"
+        }
+      },
+      "truth_rank": 244,
+      "truth_rank_J": 3828.9123770292736,
+      "wall_s": 1.342450998723507,
+      "winner_columns": [
+        6,
+        1,
+        2,
+        3,
+        0,
+        5,
+        4,
+        7
+      ],
+      "winner_rank": 28
+    }
+  ],
+  "runtime": {
+    "Pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.0.0.93",
+    "python": "3.12.16",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "scope": "9 outside + 1 inside from already scored UF complete truth bijections; oracle mapping not deployable",
+  "script_sha256": "4d1945a49d042c397a592cdfbcc97be50ec016717a0f0f3daf4f959d8704c9c2",
+  "spec_sha256": "eead500dc466f87b01c907a0390886e8967918174f2ff3b2ff4b7999d4a0fa03",
+  "truth_archives_opened": 0
+}

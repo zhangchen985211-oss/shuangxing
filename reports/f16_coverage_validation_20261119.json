@@ -1,0 +1,65 @@
+{
+  "status": "artificial_coverage_and_recovery_passed",
+  "scope": "One artificial fixture. Independent replay of the rotation-box and spherical-triangle product partition, cumulative logical budgets, process interruption recovery, and conservative local geometry checks.",
+  "registration": "reports/20261119_f16_coverage_v2_registration.json",
+  "registration_sha256": "c0d68952f7b39906a2ddfc0fc2dfeb81470d8375e79beffefd6f011513ef0258",
+  "audit": "runs/20261119_f16_coverage_v2/audit.json",
+  "audit_sha256": "bc097ca45b584fb9b7efd59ee7570e1cd7e1555272f70190d7952369d921b0a4",
+  "source_archive": "reports/reproducibility/20261119_f16_coverage_v2.tar.gz",
+  "source_archive_sha256": "fb8a238e769daab2107c7503ce2a09f09de8ec5fe2b00b0e4a4bacf973bd8fee",
+  "fixture": "configs/f16_artificial_coverage.json",
+  "fixture_sha256": "d020b6539056ca464de795ab84b99509d20911003136431274dcdd9b8780e8e3",
+  "reference": "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+  "reference_sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+  "coverage": {
+    "root_count": 8,
+    "operation_budget": 94,
+    "node_budget": 256,
+    "operations_completed": 94,
+    "rotation_splits": 72,
+    "sphere_splits": 22,
+    "sphere_midpoints": 21,
+    "node_count": 240,
+    "frontier_count": 146,
+    "max_depth": 4,
+    "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+    "checkpoint_sha256": "81372f1ba35492fcff6908b0d8995590de8abf0b266a95445132cc8db1f8f4b0",
+    "ledger_sha256": "d4710a23a38175665087ff61f0b63c2ec0d054dca2ce712c1677f0edd4bd50ff"
+  },
+  "byte_identical_paths": [
+    "continuous",
+    "pause_resume",
+    "after_reservation",
+    "after_split_commit",
+    "after_ledger_write"
+  ],
+  "boundary_findings": [
+    "Without a margin for the rational quaternion approximation, the local check falsely rejects an independently witnessed edge at a shared spherical boundary. The certified margin retains it in both cells.",
+    "A rounded vertex can turn a tangent into a strict separation. The rational enclosure rejects that evidence and still accepts a genuinely strict separator."
+  ],
+  "tests": {
+    "status": "passed",
+    "passed": 761,
+    "new_tests": 54,
+    "elapsed_seconds": 49.43,
+    "log": "runs/logs/20261119_f16_coverage_v2_full_tests.log",
+    "log_sha256": "5c1950120c978a070e40a46081a2d1fc62305e9a047f468b0dd7648ec508ad0c",
+    "command": "PYTHONPATH=dualstar_assoc OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q"
+  },
+  "not_accepted": [
+    "global pose search and global cardinality bounds",
+    "identity exclusion",
+    "end-to-end 60-second resource validation",
+    "native or tracklet-adaptation comparison"
+  ],
+  "superseded_run": {
+    "run_id": "20261119_f16_coverage_v1",
+    "reason": "Final review found the producer imported the evaluator. Version 2 moves mandatory replay to a verification entry point and passes a new producer import isolation test.",
+    "previous_validation": "reports/archive/f16_coverage_validation_20261119_v1_superseded.json"
+  },
+  "association_solver_runs": 0,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

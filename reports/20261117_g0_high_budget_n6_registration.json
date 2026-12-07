@@ -1,0 +1,84 @@
+{
+  "registered_at": "2026-11-17T23:13:36.992607+08:00",
+  "purpose": "Complete first-parent N6 exhaustive development diagnostics that remained incomplete at 60 seconds.",
+  "selection_source": "reports/20261117_g0_remaining_strata_registration.json",
+  "selection_rule": "The same pilot_rank=1 dev parents as the already completed ordinary-budget rows; no output-driven replacements.",
+  "experiments": [
+    {
+      "label": "n6_k3_s1_300",
+      "opaque_id": "6a5cd909e1b1bc3f",
+      "stratum": "N6_K3_s2_B100_R800_d480_static",
+      "selected_by": "pilot_rank=1",
+      "ordinary_run": "runs/20261117_g0_remaining_strata/layer_01",
+      "config": "configs/g0_dev_high_n6_k3_s1_300.yaml",
+      "config_hash": "cc30c69f833813647572ad949fcbf944cb908a77f1ce806964e830f34102e251",
+      "tasks": "tasks/g0_remaining_strata_layer_01_opaque.csv",
+      "task_sha256": "87787d07fadff740e66026e735a0039f9a291f82850502c48eb6d2dfadd2c66c",
+      "run": "runs/20261117_g0_high_budget_n6/n6_k3_s1_300"
+    },
+    {
+      "label": "n6_d60_s1_300",
+      "opaque_id": "f348935f19526168",
+      "stratum": "N6_K2_s2_B100_R800_d60_static",
+      "selected_by": "pilot_rank=1",
+      "ordinary_run": "runs/20261117_g0_remaining_strata/layer_04",
+      "config": "configs/g0_dev_high_n6_d60_s1_300.yaml",
+      "config_hash": "6d2ea55b7d3665020a52df16da2f26dc1076696906d21c11154a1d54f7b2efb5",
+      "tasks": "tasks/g0_remaining_strata_layer_04_opaque.csv",
+      "task_sha256": "b3b17fbbeb203867675a3fca7823221a3b2ac100a0d19130a5fca710b758d5f3",
+      "run": "runs/20261117_g0_high_budget_n6/n6_d60_s1_300"
+    },
+    {
+      "label": "n6_d120_s1_300",
+      "opaque_id": "511797713bd65401",
+      "stratum": "N6_K2_s2_B100_R800_d120_static",
+      "selected_by": "pilot_rank=1",
+      "ordinary_run": "runs/20261117_g0_remaining_strata/layer_05",
+      "config": "configs/g0_dev_high_n6_d120_s1_300.yaml",
+      "config_hash": "06d485c85e8d1d883e332044240fd3f2c6569bb24d8f5ec44396462a9a838a39",
+      "tasks": "tasks/g0_remaining_strata_layer_05_opaque.csv",
+      "task_sha256": "311fe5958335924906eb980d37c5975464f4fe4bd061bbfa0023b906df4c972f",
+      "run": "runs/20261117_g0_high_budget_n6/n6_d120_s1_300"
+    },
+    {
+      "label": "n6_d0_s1_300",
+      "opaque_id": "3afc35b3e490039c",
+      "stratum": "N6_K2_s2_B100_R800_d0_static",
+      "selected_by": "pilot_rank=1",
+      "ordinary_run": "runs/20261117_g0_remaining_strata/layer_06",
+      "config": "configs/g0_dev_high_n6_d0_s1_300.yaml",
+      "config_hash": "b0a90fae04832adbed3a1aa8925805adf62bfdea6b3c7176602b6d5ba6bb1112",
+      "tasks": "tasks/g0_remaining_strata_layer_06_opaque.csv",
+      "task_sha256": "170c2706701a6c6d11ed3fc6ca7f045046e3dfe802e7e6c2298c7cccd66019fe",
+      "run": "runs/20261117_g0_high_budget_n6/n6_d0_s1_300"
+    },
+    {
+      "label": "n6_b24_s1_300",
+      "opaque_id": "30e1531fb16f80a1",
+      "stratum": "N6_K2_s2_B24_R800_d480_static",
+      "selected_by": "pilot_rank=1",
+      "ordinary_run": "runs/20261117_g0_remaining_strata/layer_07",
+      "config": "configs/g0_dev_high_n6_b24_s1_300.yaml",
+      "config_hash": "70f98af589a73562768902835ec80031f13599ad4214d834ab6341eee9644950",
+      "tasks": "tasks/g0_remaining_strata_layer_07_opaque.csv",
+      "task_sha256": "15faa6db3dcf3551d686040d19e3a81708efb432ff29aa063c788a15ca53e5ff",
+      "run": "runs/20261117_g0_high_budget_n6/n6_b24_s1_300"
+    }
+  ],
+  "source_hash": "13eb312e8d3583693a1fc1bc60b13da4abf28cde320ab0798f5260c63ae9ea1e",
+  "fixed": {
+    "method": "g0-exhaustive",
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective": "objective_v1",
+    "five_point_subsets": 1,
+    "max_nfev": 200,
+    "wall_time_s": 300,
+    "verify_reserve_s": 10,
+    "workers": 1,
+    "blas_threads": 1,
+    "max_rss_mib": 2048,
+    "confirmation_policy": "candidate_only"
+  },
+  "scope": "N6 only, first-parent dev diagnostics. These high-budget runs are reported separately from ordinary 60-second runs; no calibration/test data are used."
+}

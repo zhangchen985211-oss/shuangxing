@@ -1,0 +1,1975 @@
+{
+  "J_and_R_same_candidate_mapping": [
+    "S6421",
+    "S7260",
+    "S3224",
+    "S9307",
+    "S7485",
+    "S4636",
+    "S3233",
+    "S2831",
+    "S3656",
+    "S1469",
+    "S4120"
+  ],
+  "L_rescues": [
+    "S7485",
+    "S4636",
+    "S4120"
+  ],
+  "evaluation_lock_sha256": "89c7ce40bd1774d4bb659c6b6873ac128e2d4052cda380e899eacb66a6ebc9a4",
+  "evaluation_sha256": "104e472e2e07a469f4e48743c44226b6e3420222ed3fd225289112d95d325131",
+  "formal_assets_accessed": false,
+  "method_rerun": false,
+  "prediction_lock_sha256": "08066293815b85140be40fe3a5c979d2b31f5d7d310e51b5f4f0fbbb39ff3132",
+  "registration_sha256": "a01b7d77ef72a0db600a6f014063d1332a3b0c17c5e40faaabacee85930120c5",
+  "scenes": {
+    "S1379": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_complete_tracks": [
+            4,
+            5
+          ],
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "commit_wall_s": 1.0705696903169155,
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 4,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 4
+          },
+          "mapping_scope": "not_admitted",
+          "phase_s": {
+            "frontend_admission": 0.4559965003281832,
+            "setup_read_pair_and_digest": 0.16642073541879654,
+            "solver": 5.047768354415894e-07
+          },
+          "scene_exact": false,
+          "terminal": "refused"
+        },
+        "J": {
+          "actual_n": null,
+          "admission_complete_tracks": [
+            4,
+            5
+          ],
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "commit_wall_s": 1.0230557918548584,
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 4,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 4
+          },
+          "mapping_scope": "not_admitted",
+          "phase_s": {
+            "frontend_admission": 0.44921740517020226,
+            "setup_read_pair_and_digest": 0.16500969417393208,
+            "solver": 2.1979212760925293e-07
+          },
+          "scene_exact": false,
+          "terminal": "refused"
+        },
+        "L": {
+          "actual_n": null,
+          "admission_complete_tracks": [
+            4,
+            5
+          ],
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "commit_wall_s": 1.071301819756627,
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 4,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 4
+          },
+          "mapping_scope": "not_admitted",
+          "phase_s": {
+            "frontend_admission": 0.45421595498919487,
+            "setup_read_pair_and_digest": 0.1659134328365326,
+            "solver": 5.550682544708252e-07
+          },
+          "scene_exact": false,
+          "terminal": "refused"
+        },
+        "R": {
+          "actual_n": null,
+          "admission_complete_tracks": [
+            4,
+            5
+          ],
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "commit_wall_s": 1.0707105863839388,
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 4,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 4
+          },
+          "mapping_scope": "not_admitted",
+          "phase_s": {
+            "frontend_admission": 0.4516997057944536,
+            "setup_read_pair_and_digest": 0.16865937039256096,
+            "solver": 4.2654573917388916e-07
+          },
+          "scene_exact": false,
+          "terminal": "refused"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S1469": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.03350917994976,
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9564995430409908,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 12910323.390459236,
+            "winner_J": 142591.7716738985,
+            "winner_source": "refined:five_point:(5, 6, 9, 12, 13)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5277626272290945,
+            "setup_read_pair_and_digest": 0.1653167326003313,
+            "solver": 3.880253653973341
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.996320687234402,
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9232516661286354,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 157.09105504125685,
+            "winner_J": 157.09105504125685,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5314021408557892,
+            "setup_read_pair_and_digest": 0.16561979986727238,
+            "solver": 3.852984543889761
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 29.113847257569432,
+          "fate": {
+            "feasible_mappings": 14,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 40320,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 26.073718523606658,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 12910323.390459236,
+            "winner_J": 12104.540904417236,
+            "winner_source": "refined:five_point:(1, 4, 5, 13, 14)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5295266006141901,
+            "setup_read_pair_and_digest": 0.16520586423575878,
+            "solver": 27.95685370825231
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 6.945320509374142,
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": 17,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.949102621525526,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 157.09105504125685,
+            "winner_J": 157.09105504125685,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.538798363879323,
+            "setup_read_pair_and_digest": 0.17032396607100964,
+            "solver": 5.7941810097545385
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S2831": {
+      "arms": {
+        "C": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.832282308489084,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.23336942493915558,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 2126.1633834878353,
+            "winner_source": "refined:five_point:(0, 1, 2, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.5063981581479311,
+            "setup_read_pair_and_digest": 0.16644712164998055,
+            "solver": 3.7090288903564215
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.096004694700241,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.23246370069682598,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 3021.143201876135,
+            "winner_source": "refined:five_point:(0, 1, 2, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.4998187143355608,
+            "setup_read_pair_and_digest": 0.16578468307852745,
+            "solver": 3.9600929133594036
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 7.143307123333216,
+          "fate": {
+            "feasible_mappings": 15,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 5040,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 2.8665555082261562,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 2126.1633834878353,
+            "winner_source": "refined:five_point:(0, 1, 2, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.5027421731501818,
+            "setup_read_pair_and_digest": 0.16520054824650288,
+            "solver": 5.9975695591419935
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 8.544829975813627,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": 18,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.2325128447264433,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 3011.9072572914574,
+            "winner_source": "incumbent:refined:five_point:(0, 1, 2, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.5039623808115721,
+            "setup_read_pair_and_digest": 0.17125490680336952,
+            "solver": 7.402113983407617
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S3224": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.828282482922077,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03297819010913372,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 71.13000348359023,
+            "winner_source": "refined:five_point:(0, 3, 4, 5, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.46910844929516315,
+            "setup_read_pair_and_digest": 0.16577728278934956,
+            "solver": 1.7531287837773561
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.936646154150367,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.039767200127243996,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 87.20192284116263,
+            "winner_source": "refined:five_point:(0, 3, 4, 5, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4734026286751032,
+            "setup_read_pair_and_digest": 0.16762772761285305,
+            "solver": 1.8371589165180922
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.6771166529506445,
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.3546267542988062,
+            "refinement_errors": 0,
+            "shortlist_position": 19,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 3704.4727048370987,
+            "winner_J": 71.13000348359023,
+            "winner_source": "refined:five_point:(0, 3, 4, 5, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.46828169003129005,
+            "setup_read_pair_and_digest": 0.16637367382645607,
+            "solver": 2.608008734881878
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.535349681973457,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": 18,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03261685185134411,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 87.20192284116263,
+            "winner_source": "refined:five_point:(0, 3, 4, 5, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4621031805872917,
+            "setup_read_pair_and_digest": 0.16526250168681145,
+            "solver": 3.4372765216976404
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S3233": {
+      "arms": {
+        "C": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.845361402258277,
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.23531577363610268,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 117.94169389318435,
+            "winner_J": 117.94169389318435,
+            "winner_source": "refined:five_point:(2, 3, 4, 7, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.5001320168375969,
+            "setup_read_pair_and_digest": 0.16645161993801594,
+            "solver": 2.6965417712926865
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.7387551218271255,
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.23193173855543137,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 268.85131186566923,
+            "winner_J": 268.85131186566923,
+            "winner_source": "refined:five_point:(2, 3, 4, 7, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.4956596866250038,
+            "setup_read_pair_and_digest": 0.16518243215978146,
+            "solver": 2.6356735825538635
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 6.337967284023762,
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 5040,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 2.841785728931427,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 117.94169389318435,
+            "winner_J": 117.94169389318435,
+            "winner_source": "refined:five_point:(2, 3, 4, 7, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.4976994916796684,
+            "setup_read_pair_and_digest": 0.16517280228435993,
+            "solver": 5.202511442825198
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 7,
+          "admission_complete_tracks": [
+            7,
+            7
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 6.191413221880794,
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": 21,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.23286495171487331,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 268.85131186566923,
+            "winner_J": 268.85131186566923,
+            "winner_source": "refined:five_point:(2, 3, 4, 7, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "mapping_scope": "admitted_subset_only",
+          "phase_s": {
+            "frontend_admission": 0.4963682536035776,
+            "setup_read_pair_and_digest": 0.16458679921925068,
+            "solver": 5.080503214150667
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S3656": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.035422656685114,
+          "fate": {
+            "feasible_mappings": 15,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9649715442210436,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 116.71810231567146,
+            "winner_J": 116.71810231567146,
+            "winner_source": "refined:five_point:(0, 5, 6, 7, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5325847435742617,
+            "setup_read_pair_and_digest": 0.16647091880440712,
+            "solver": 3.9073582123965025
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.094034759327769,
+          "fate": {
+            "feasible_mappings": 15,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.962289109826088,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 168.48464489925544,
+            "winner_J": 168.48464489925544,
+            "winner_source": "refined:five_point:(0, 5, 6, 7, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5260250344872475,
+            "setup_read_pair_and_digest": 0.16687466576695442,
+            "solver": 3.964735858142376
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 29.613275960087776,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 40320,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 26.199349174275994,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 116.71810231567146,
+            "winner_J": 116.71810231567146,
+            "winner_source": "refined:five_point:(0, 5, 6, 7, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5197837892919779,
+            "setup_read_pair_and_digest": 0.1671400833874941,
+            "solver": 28.47783138230443
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 7.051277751103044,
+          "fate": {
+            "feasible_mappings": 15,
+            "k2_incumbents_positive_on_three_epochs": 15,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9312033224850893,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 168.48464489925544,
+            "winner_J": 168.48464489925544,
+            "winner_source": "refined:five_point:(0, 5, 6, 7, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5211924221366644,
+            "setup_read_pair_and_digest": 0.17131531611084938,
+            "solver": 5.873105578124523
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S4120": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 6.6361720357090235,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0424796734005213,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 176380.4092309455,
+            "winner_source": "refined:five_point:(2, 3, 4, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 8,
+            "extra_edges": 8,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5446958746761084,
+            "setup_read_pair_and_digest": 0.1669186484068632,
+            "solver": 5.44864571467042
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.945797462016344,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9484655242413282,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 258816.10061780014,
+            "winner_source": "refined:five_point:(2, 3, 4, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 8,
+            "extra_edges": 8,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.535797880962491,
+            "setup_read_pair_and_digest": 0.16672207601368427,
+            "solver": 4.764977427199483
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 30.517383851110935,
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 40320,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 26.094007479026914,
+            "refinement_errors": 0,
+            "shortlist_position": 17,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 18.328759541612737,
+            "winner_J": 18.328759541612737,
+            "winner_source": "refined:five_point:(4, 6, 10, 11, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.5337378308176994,
+            "setup_read_pair_and_digest": 0.16589325107634068,
+            "solver": 29.381399573758245
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 8,
+          "admission_complete_tracks": [
+            8,
+            8
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 9.550755552947521,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": 20,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.075107965618372,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 258816.10061780014,
+            "winner_source": "refined:five_point:(2, 3, 4, 10, 12)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 8,
+            "extra_edges": 8,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.541111646220088,
+            "setup_read_pair_and_digest": 0.16861725598573685,
+            "solver": 8.3940649330616
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S4636": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.934544451534748,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03910314105451107,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 2023.6109214458515,
+            "winner_source": "refined:five_point:(0, 1, 2, 3, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4565101992338896,
+            "setup_read_pair_and_digest": 0.16693097725510597,
+            "solver": 1.8551426324993372
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.8339184392243624,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03288403898477554,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 2326.644752358381,
+            "winner_source": "refined:five_point:(0, 1, 2, 3, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4693630672991276,
+            "setup_read_pair_and_digest": 0.1650396753102541,
+            "solver": 1.7617991250008345
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.9286931976675987,
+          "fate": {
+            "feasible_mappings": 27,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.35256490111351013,
+            "refinement_errors": 0,
+            "shortlist_position": 17,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 16.6926451341862,
+            "winner_J": 16.6926451341862,
+            "winner_source": "refined:five_point:(3, 7, 8, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4709022920578718,
+            "setup_read_pair_and_digest": 0.16522209346294403,
+            "solver": 2.8400673046708107
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.685928238555789,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": 22,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03871886990964413,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 2326.644752358381,
+            "winner_source": "refined:five_point:(0, 1, 2, 3, 6)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.45482175052165985,
+            "setup_read_pair_and_digest": 0.16800081729888916,
+            "solver": 3.5971033219248056
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S6421": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.884107757359743,
+          "fate": {
+            "feasible_mappings": 13,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03933431766927242,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 45.903337856831236,
+            "winner_J": 45.903337856831236,
+            "winner_source": "refined:five_point:(1, 4, 8, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4532573018223047,
+            "setup_read_pair_and_digest": 0.16657206043601036,
+            "solver": 1.8133258614689112
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 2.985505625605583,
+          "fate": {
+            "feasible_mappings": 13,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03967517055571079,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 68.55239146403733,
+            "winner_J": 68.55239146403733,
+            "winner_source": "refined:five_point:(1, 4, 8, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.45940413512289524,
+            "setup_read_pair_and_digest": 0.16625609621405602,
+            "solver": 1.909852024167776
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.378324681892991,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.35395520366728306,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 45.903337856831236,
+            "winner_J": 45.903337856831236,
+            "winner_source": "refined:five_point:(1, 4, 8, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4549398999661207,
+            "setup_read_pair_and_digest": 0.1666091289371252,
+            "solver": 2.304198106750846
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.738678609952331,
+          "fate": {
+            "feasible_mappings": 13,
+            "k2_incumbents_positive_on_three_epochs": 13,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.032792774960398674,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 68.55239146403733,
+            "winner_J": 68.55239146403733,
+            "winner_source": "refined:five_point:(1, 4, 8, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.45735915564000607,
+            "setup_read_pair_and_digest": 0.1652563400566578,
+            "solver": 3.6611944381147623
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S7260": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.179551178589463,
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.037827471271157265,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 45.543413758354745,
+            "winner_source": "refined:five_point:(2, 6, 9, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.45836951211094856,
+            "setup_read_pair_and_digest": 0.1650801207870245,
+            "solver": 3.123641386628151
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.386376881971955,
+          "fate": {
+            "feasible_mappings": 26,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03814396634697914,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 64.59664566282949,
+            "winner_source": "refined:five_point:(2, 6, 9, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.46218886226415634,
+            "setup_read_pair_and_digest": 0.1662539578974247,
+            "solver": 3.2935127709060907
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.228737961500883,
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.3520383797585964,
+            "refinement_errors": 0,
+            "shortlist_position": 21,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 2813.6437275799344,
+            "winner_J": 45.543413758354745,
+            "winner_source": "refined:five_point:(2, 6, 9, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4648663382977247,
+            "setup_read_pair_and_digest": 0.16457957960665226,
+            "solver": 3.132145555689931
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 7.491536282002926,
+          "fate": {
+            "feasible_mappings": 26,
+            "k2_incumbents_positive_on_three_epochs": 24,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03260209038853645,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 64.59664566282949,
+            "winner_source": "refined:five_point:(2, 6, 9, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4649083074182272,
+            "setup_read_pair_and_digest": 0.16492441296577454,
+            "solver": 6.381518602371216
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S7485": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.327980386093259,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04078054800629616,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 14095.457450921675,
+            "winner_source": "refined:five_point:(1, 6, 7, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 4,
+            "extra_edges": 4,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.47436477057635784,
+            "setup_read_pair_and_digest": 0.16474108025431633,
+            "solver": 2.2626966051757336
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.2881299573928118,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03882465325295925,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 19406.78320045447,
+            "winner_source": "refined:five_point:(1, 6, 7, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 4,
+            "extra_edges": 4,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.47089351899921894,
+            "setup_read_pair_and_digest": 0.16616339422762394,
+            "solver": 2.178141448646784
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 4.228371052071452,
+          "fate": {
+            "feasible_mappings": 23,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.3529503382742405,
+            "refinement_errors": 0,
+            "shortlist_position": 19,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 56.08114515974219,
+            "winner_J": 56.08114515974219,
+            "winner_source": "refined:five_point:(1, 2, 3, 8, 9)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4646148644387722,
+            "setup_read_pair_and_digest": 0.16494687274098396,
+            "solver": 3.1407511848956347
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.342928681522608,
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": 18,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.039057064801454544,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 19406.78320045447,
+            "winner_source": "refined:five_point:(1, 6, 7, 9, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 4,
+            "extra_edges": 4,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.458732670173049,
+            "setup_read_pair_and_digest": 0.16463160142302513,
+            "solver": 4.2744742557406425
+          },
+          "scene_exact": false,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S9307": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.2766671776771545,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03849943354725838,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 25.812941885263125,
+            "winner_J": 25.812941885263125,
+            "winner_source": "refined:five_point:(0, 1, 4, 5, 8)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4564688056707382,
+            "setup_read_pair_and_digest": 0.17121200636029243,
+            "solver": 2.2244237400591373
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "J": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.4875061586499214,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03889279626309872,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 93.14108676274002,
+            "winner_J": 93.14108676274002,
+            "winner_source": "refined:five_point:(0, 1, 4, 5, 8)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.4656386375427246,
+            "setup_read_pair_and_digest": 0.16606819070875645,
+            "solver": 2.4107163827866316
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "L": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 3.978752475231886,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": 720,
+            "loo_state": "COMPLETE",
+            "mappings_completed": 32,
+            "rank_wall_s": 0.36212125420570374,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 25.812941885263125,
+            "winner_J": 25.812941885263125,
+            "winner_source": "refined:five_point:(0, 1, 4, 5, 8)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.46178373135626316,
+            "setup_read_pair_and_digest": 0.16870886832475662,
+            "solver": 2.8914735019207
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        },
+        "R": {
+          "actual_n": 6,
+          "admission_complete_tracks": [
+            6,
+            6
+          ],
+          "admission_reasons": [],
+          "commit_wall_s": 5.744269160553813,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": 19,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03970075026154518,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 93.14108676274002,
+            "winner_J": 93.14108676274002,
+            "winner_source": "refined:five_point:(0, 1, 4, 5, 8)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "mapping_scope": "full_common_set",
+          "phase_s": {
+            "frontend_admission": 0.45940866135060787,
+            "setup_read_pair_and_digest": 0.16755889914929867,
+            "solver": 4.669025966897607
+          },
+          "scene_exact": true,
+          "terminal": "candidate"
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    }
+  },
+  "scope": "post_lock_fresh_development_diagnostics_only",
+  "score_replay_log_sha256": "3560ef120908fbf57d978d7cbbb38b217924353cddb55cc276c0aee988efeeda",
+  "timings": {
+    "C": {
+      "actual_n8_commit_wall": {
+        "count": 3,
+        "max_s": 6.6361720357090235,
+        "median_s": 5.035422656685114
+      },
+      "commit_wall": {
+        "count": 12,
+        "max_s": 6.6361720357090235,
+        "median_s": 3.586670894175768
+      },
+      "loo_states": {},
+      "refinement_errors": 0,
+      "worker_solver": {
+        "count": 11,
+        "max_s": 5.44864571467042,
+        "median_s": 2.6965417712926865
+      }
+    },
+    "J": {
+      "actual_n8_commit_wall": {
+        "count": 3,
+        "max_s": 5.945797462016344,
+        "median_s": 5.094034759327769
+      },
+      "commit_wall": {
+        "count": 12,
+        "max_s": 5.945797462016344,
+        "median_s": 3.6131306402385235
+      },
+      "loo_states": {},
+      "refinement_errors": 0,
+      "worker_solver": {
+        "count": 11,
+        "max_s": 4.764977427199483,
+        "median_s": 2.6356735825538635
+      }
+    },
+    "L": {
+      "actual_n8_commit_wall": {
+        "count": 3,
+        "max_s": 30.517383851110935,
+        "median_s": 29.613275960087776
+      },
+      "commit_wall": {
+        "count": 12,
+        "max_s": 30.517383851110935,
+        "median_s": 4.228554506786168
+      },
+      "loo_states": {
+        "COMPLETE": 11
+      },
+      "refinement_errors": 0,
+      "worker_solver": {
+        "count": 11,
+        "max_s": 29.381399573758245,
+        "median_s": 3.1407511848956347
+      }
+    },
+    "R": {
+      "actual_n8_commit_wall": {
+        "count": 3,
+        "max_s": 9.550755552947521,
+        "median_s": 7.051277751103044
+      },
+      "commit_wall": {
+        "count": 12,
+        "max_s": 9.550755552947521,
+        "median_s": 5.967841191217303
+      },
+      "loo_states": {},
+      "refinement_errors": 0,
+      "worker_solver": {
+        "count": 11,
+        "max_s": 8.3940649330616,
+        "median_s": 5.080503214150667
+      }
+    }
+  },
+  "truth_archives_reopened": false
+}

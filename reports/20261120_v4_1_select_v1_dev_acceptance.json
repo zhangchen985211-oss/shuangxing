@@ -1,0 +1,22 @@
+{
+  "candidate_id": "exact_f0_norm_r2_one_subset_v1",
+  "development_exact": 1,
+  "evaluation_sha256": "514d063df8a5aee6bb4412d6e68fdd0a6607e675aa45496c8fdb8dd0815d560d",
+  "focused_tests_passed": 53,
+  "formal_release_authorized_by_this_receipt_alone": false,
+  "full_dev_score_unchanged": true,
+  "no_formal_payload_opened": true,
+  "on_time_verified_commit_wall_s": {
+    "max": 5.523358765058219,
+    "median": 4.916970625985414,
+    "min": 4.310582486912608
+  },
+  "prediction_lock_sha256": "d1daad12eb80b98a788f64c9e4ebd491c6996a671c4e0f95105f8bbdca16c1f2",
+  "registration_sha256": "f9639e34454ac03da2c0a38a8cc9c80220ff26c39db91f3d5ae767583ea17e01",
+  "source_only_tests_passed": 1229,
+  "status": "G3_DEV_COLD_AND_LOCKED_SCORING_PASSED",
+  "terminal_counts": {
+    "candidate": 2
+  },
+  "tests_sha256": "ca99f8c55374b14413c49d91614f97101b0e3f17f8e0eb6b486683f7126d1f6a"
+}

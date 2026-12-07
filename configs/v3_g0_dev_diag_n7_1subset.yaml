@@ -1,0 +1,62 @@
+protocol_version: dualstar-from-scratch-v1.1
+dataset_version: v3.2
+method: g0-beam
+seed: 20261117
+input:
+  public_root: /home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public
+  solver_subdir: solver_input
+  tasks_csv: /home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/tasks/g0_smoke_n7_opaque.csv
+  allowed_scene_keys: [epoch, camera, tracklet, bearing, sigma_rad, frame_time_s]
+geometry:
+  n_supported: [5, 6, 7, 8]
+  k_supported: [2, 3]
+  time_tolerance_s: 1.0e-8
+  normalization_tolerance: 1.0e-8
+objective:
+  version: objective_v1
+  noise: isotropic_public
+  loss: quadratic
+  v_floor: 1.0e-24
+seeds:
+  five_point_subsets: 1
+  linear_seed: true
+  enumerate_all_returned_roots: true
+  seed_family: shared_mapping_fit_v1
+refine:
+  max_nfev: 200
+  ftol: 1.0e-10
+  xtol: 1.0e-10
+  gtol: 1.0e-10
+baseline:
+  beam_width: 128
+search:
+  chart_count: 24
+  bound: b1_with_b0
+  precision_mode: float64
+  split_rule: longest_normalized_side
+  min_halfwidth: 0.000244140625
+  max_nodes: 100000
+  max_new_mapping_refines: 64
+  initial_mapping_limit: 8
+  refine_depth_stride: 5
+  seed_time_fraction: 0.20
+  assignment_integer_scale_bits: 32
+  diagnostic_tau_q: 5.0
+  diagnostic_tau_gap: 1.0
+budget:
+  wall_time_s: 60.0
+  verify_reserve_s: 10.0
+  max_rss_mib: 2048
+  coefficient_cache_mib: 512
+  workers: 1
+confirmation:
+  policy: candidate_only
+  tau_q: null
+  tau_gap: null
+  min_motion_proxy: null
+  cheirality_margin: null
+  rank_threshold: null
+reproducibility:
+  blas_threads: 1
+  input_sha256_required: true
+  source_version_required: true

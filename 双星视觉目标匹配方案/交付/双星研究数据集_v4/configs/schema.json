@@ -1,0 +1,251 @@
+{
+  "version": "4.0.0-research",
+  "truth_npz_fields": {
+    "time_s": {
+      "dtype": "float64",
+      "example_shape": [
+        61
+      ],
+      "dimensions_and_units": "F，s",
+      "meaning": "与算法输入一致的中点时间"
+    },
+    "target_position_m": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6,
+        3
+      ],
+      "dimensions_and_units": "F×N×3，m",
+      "meaning": "目标在中点时刻的惯性位置"
+    },
+    "target_velocity_m_s": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6,
+        3
+      ],
+      "dimensions_and_units": "F×N×3，m/s",
+      "meaning": "目标惯性速度"
+    },
+    "observer_position_m": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        3
+      ],
+      "dimensions_and_units": "F×3，m",
+      "meaning": "该观测卫星惯性位置"
+    },
+    "observer_velocity_m_s": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        3
+      ],
+      "dimensions_and_units": "F×3，m/s",
+      "meaning": "该观测卫星惯性速度"
+    },
+    "R_eci_to_camera": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        3,
+        3
+      ],
+      "dimensions_and_units": "F×3×3",
+      "meaning": "惯性到相机旋转矩阵"
+    },
+    "uv_px": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6,
+        2
+      ],
+      "dimensions_and_units": "F×N×2，pixel",
+      "meaning": "理想针孔投影；可能在视场外或光轴后方"
+    },
+    "depth_m": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，m",
+      "meaning": "相机坐标 z；z≤0 不参与前方成像"
+    },
+    "range_m": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，m",
+      "meaning": "观测星到目标三维距离"
+    },
+    "phase_rad": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，rad",
+      "meaning": "目标处太阳方向与观测方向夹角"
+    },
+    "sunlit": {
+      "dtype": "bool",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，bool",
+      "meaning": "点太阳光线未被地球阻挡"
+    },
+    "earth_clear": {
+      "dtype": "bool",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，bool",
+      "meaning": "观测星至目标线段未穿过地球"
+    },
+    "center_in_fov": {
+      "dtype": "bool",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，bool",
+      "meaning": "深度为正且目标中心在连续传感器边界内"
+    },
+    "visible_geometry": {
+      "dtype": "bool",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，bool",
+      "meaning": "sunlit & earth_clear & center_in_fov"
+    },
+    "expected_e_pre_crop": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，e",
+      "meaning": "中点几何下按整段曝光换算的入射期望电子数；不是最终积分值"
+    },
+    "nearest_visible_px": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，pixel",
+      "meaning": "与其他几何可见目标的最近投影中心距；无有效邻居为 +Inf"
+    },
+    "expected_e_pre_crop_exposure": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，e",
+      "meaning": "5 节点积分的传感器裁剪前信号"
+    },
+    "expected_e_on_sensor": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        6
+      ],
+      "dimensions_and_units": "F×N，e",
+      "meaning": "该目标实际沉积到传感器的期望信号；不含背景和噪声"
+    },
+    "exposure_node_uv_px": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        5,
+        6,
+        2
+      ],
+      "dimensions_and_units": "F×Q×N×2",
+      "meaning": "各曝光节点目标投影"
+    },
+    "exposure_node_flux_e": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        5,
+        6
+      ],
+      "dimensions_and_units": "F×Q×N，e",
+      "meaning": "各节点按整段曝光换算的信号，须乘 exposure_weights 再求和"
+    },
+    "exposure_node_time_s": {
+      "dtype": "float64",
+      "example_shape": [
+        61,
+        5
+      ],
+      "dimensions_and_units": "F×Q，s",
+      "meaning": "曝光节点实际时间"
+    },
+    "exposure_weights": {
+      "dtype": "float64",
+      "example_shape": [
+        5
+      ],
+      "dimensions_and_units": "Q",
+      "meaning": "归一化 Gauss–Legendre 权重"
+    },
+    "sensor_saturation_counts": {
+      "dtype": "int64",
+      "example_shape": [
+        61,
+        4
+      ],
+      "dimensions_and_units": "F×4，int64",
+      "meaning": "期望量超过满阱像素数、Poisson 后达到满阱像素数、ADC 下截断数、ADC 上截断数"
+    },
+    "sensor_artifacts": {
+      "dtype": "float64",
+      "example_shape": [
+        0,
+        5
+      ],
+      "dimensions_and_units": "M×5",
+      "meaning": "列为 frame、v、u、额外期望电子数、类型；0=固定热像元，1=单帧脉冲"
+    },
+    "target_id": {
+      "dtype": "int32",
+      "example_shape": [
+        6
+      ],
+      "dimensions_and_units": "N，int",
+      "meaning": "场景内目标身份 1…N；跨场景不具有全局唯一性"
+    },
+    "local_truth_track_id": {
+      "dtype": "int64",
+      "example_shape": [
+        6
+      ],
+      "dimensions_and_units": "N，int",
+      "meaning": "独立乱序的真值局部身份；不是跟踪器输出"
+    }
+  },
+  "note": "example_shape is not a fixed-size constraint: F, N and artifact rows vary by sequence. See dimensions_and_units.",
+  "image_dtype": "uint16",
+  "image_order": [
+    "frame",
+    "v",
+    "u"
+  ],
+  "pixel_origin": 0,
+  "time_unit": "second since synthetic epoch"
+}

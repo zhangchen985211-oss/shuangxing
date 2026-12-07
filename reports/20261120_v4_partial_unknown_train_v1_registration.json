@@ -1,0 +1,301 @@
+{
+  "artifact_sha256": {
+    "configs/v4_candidate_g0_v1.json": "b451b85fefaf1998fce7fc224662f4119cd4511b4c704f6b06ffc507961c2827",
+    "configs/v4_partial_unknown_train_v1.json": "6fae271264d980e782832f260b8793debdf3db4190be420f63ea8eb72aa97e0d",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/eval_protocol.yaml": "74051974c51054d6d5884b22e142ac4a5bf4a7e6f93aeb33dbbdd5a5079a3829",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u5019\u9009\u5173\u8054\u4e0e\u8bc4\u5206\u5f00\u53d1\u534f\u8bae_v1.0.md": "f57f242ea16ec57833d9e396699eabf546672cc770d4ac14bb3429c404c807ac",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u90e8\u5206\u5339\u914d\u5f00\u53d1\u4e0e\u6b62\u635f\u95e8\u7981_v1.0.md": "7f03e4b0c50dd2a3a9b2a2d35c07da74e8467d97e81341e3039296aef242814a",
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/baselines/g0_v4.py": "7b4127f7c64569d385442be88ab1214ec7b38613a0de1ffef1bee7583709f2cc",
+    "dualstar_assoc/dualstar/baselines/g0_v4_rank.py": "7a448c9df0a2a0d3acc1ae75fea01c00bbf713c67aae253857f9bf9660f1a191",
+    "dualstar_assoc/dualstar/baselines/v4_partial_fixed.py": "edc839fbb7bc9759173671072c39f1e9fdf6da1bcb8ad854444d0bca91565c27",
+    "dualstar_assoc/dualstar/baselines/v4_partial_unknown.py": "ed8df65e0c168c21a9414b6c1d40451840150e1fe6215afa2245e215ae67a9f3",
+    "dualstar_assoc/dualstar/evaluation/v4_candidate_metrics.py": "6c83be9005b58655ed689a4e907fb6edf26ee964cb2535012e5ccacbaecabde6",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/f0_tracking.py": "cef99be24f8116b753a71f392e02d0f27aac41cfdf805519039f387253d58360",
+    "dualstar_assoc/dualstar/geometry/__init__.py": "d48a8b1450c26279372cc47337ec845b33302906f4b39d6f6bed84558016d812",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/geometry/objective_v2.py": "9124b7d2dc68ddf153ef6dd531bc6d79bc7fdaaa51d4cfeeb8e731f705d05c12",
+    "dualstar_assoc/dualstar/geometry/refinement.py": "1f4bdf75dd5098b823ec2f5f1d2865d2e8a5356dda004f557cb4965fecd3143f",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_candidate.py": "2eb17106cbd9c1c2222e44ce730bf9678d92aab853e9406f235117dbc8d31001",
+    "dualstar_assoc/dualstar/io/v4_partial_candidate.py": "7ce6e81e043c1d7a8accdff1ae33ad8f343da00076f87867cc1d7cda3e1c1859",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/dualstar/io/v4_tracklets.py": "748b10267b5e209e91edee06f7a19d589424a252e8665b2990a9b7292b7fe239",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+    "dualstar_assoc/dualstar/search/partial_assignment.py": "61a291e2be208993ffeddc618ccc0ab5a65933633057193a51ab152edc3acb4a",
+    "dualstar_assoc/tests/test_v4_candidate.py": "5afb26e3ac4eb09782c4b0ba8e49f2fea7394e5299036ec69ce9cac4ceebb66b",
+    "dualstar_assoc/tests/test_v4_candidate_metrics.py": "22f31b058309a54208b0d9e1334f2630dee7cd9979facb6c5f0c7ac15ed82898",
+    "dualstar_assoc/tests/test_v4_candidate_pipeline.py": "e975bb684b1531c2aae9e0826175d7e60663d8ffaf6762e2401a0a654f57a990",
+    "dualstar_assoc/tests/test_v4_partial_train_pipeline.py": "d8f832f405351aaebd4c5cce53ec1d4d45ced3cebafc134a80715b8390531cf9",
+    "dualstar_assoc/tests/test_v4_partial_unknown.py": "93122927cf5074677cb5ca3b9223a1ec85086743ee0b3ea76590372d19158963",
+    "dualstar_assoc/tests/test_v4_tracklets.py": "654263e9cff8c494daf8c0077866a511bb1c79a130806aad4b55374a766aa502",
+    "reports/20261119_v4_candidate_g0_v1_registration.json": "280acee92464816edb8d347cdd41e1e53b5e98540add178b502aa043f51f99ed",
+    "reports/20261119_v4_f0_tracking_v1_registration.json": "d9c884d642c147514276e6b097181285dd6b81df8662465226aa988d49a5fab9",
+    "reports/20261119_v4_rank_ablation_v1_registration.json": "a2d85c412735ad49eaa70a34ee4f1b2952037f2f852532e26736db982f29768c",
+    "reports/20261119_v4_tracklets_v1_registration.json": "fc7e33bc064a7cf63081d86b098d8ec949600554a3a8cc51443a07ea345253b8",
+    "reports/v4_candidate_synthetic_validation_20261119.json": "c1dda909b80511950a4af2e9afa1957121781eb21fa26e9d969b9927952455e0",
+    "reports/v4_f0_tracking_validation_20261119.json": "ee09b1cfb86065984018f30c39346ec3c19013b2bc9f7ecb60d4ee835e7f25ca",
+    "reports/v4_partial_train_synthetic_preflight_20261120.json": "3a7cf4151fceefb3869c1957d10ce63a47c71622b8e425ed4d26d2eeb276a5c9",
+    "reports/v4_partial_train_synthetic_replay_20261120.json": "5a4802297764f46f96e703c69bb8cede8b6be49c64e2e39fdea1b7622999a747",
+    "reports/v4_tracklets_validation_20261119.json": "e079f155520c7a2c3effd4cabd8db6575a094d6b4710db7a67573750d11af0af",
+    "runs/20261119_v4_candidate_g0_v1/predictions_frozen.json": "3d1c059f6e0b2d18d27f466666cec7295603880b51bd8735def0413a257da9cb",
+    "runs/20261119_v4_f0_tracking_v1/audit.json": "1ce5f6b29cb5344038d955417d13cccb442d77fd6a63cf66b1c56a541f053926",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0018/payload/result.json": "6333aa711f6f3bbcf2e11ba87f01c0e2cdea4b5ca9c89544cf55fcd242474550",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0054/payload/result.json": "affe71275d6a0e3fcb2974b01c69fc0d88b9c619c6793d6b48983ca87520cbd0",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0193/payload/result.json": "b6688a4216f6499c512276bda036312e13452155ebcc714a52481fa9e72b9fca",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0272/payload/result.json": "a6ede645e19b95400939f5f1e1f6534b7dc25eebf6157e1fe43665f17fb472c9",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0284/payload/result.json": "e1d8730d1602f48327be85c6bc92364c1a03d72f9f0712bc6b20576e1ede973b",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0330/payload/result.json": "b8b0f54b979a7ddcd3492e820b8fbbe69cc5a27edc97127ea24809e8755e4295",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0360/payload/result.json": "d14a6a81c65cdea8cbdc08421cd10c5f28479bd9928a259e6615c1b652e5182c",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0366/payload/result.json": "3a21edf89caa799c87e9ecc93d90d63ec794202a43ae876a0fc68148897ecbca",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0368/payload/result.json": "2563db0f34770078b816c631401b088c1f6021b5be15856dcb476e3ae9d6857f",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0369/payload/result.json": "70542d1b984921f21b4784889d60c444e1280564578d8a5cc82fbc52cbb0807b",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0372/payload/result.json": "c039b99de87d1b77f3dd58094fee67beaaad23890c02f17a48c6af68415f38b0",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0385/payload/result.json": "7f2f6d0c6e225a061287fef098b0e5cf016144c0e56ea679aeaa183b16929285",
+    "runs/20261119_v4_rank_ablation_v1/norm_r2/predictions_frozen.json": "b013f7115e1e618d7ea2a1b64be44c0c4646813ed5140943a6a629e3da890bb2",
+    "runs/20261119_v4_rank_ablation_v1/predictions_frozen.json": "06e881d7c1d7c75e5dfa1edfc29c77f70a0287cd05682cfc057f7a8ebfd58394",
+    "runs/20261119_v4_tracklets_v1/audit.json": "c0d5b87bc9ea56dd303bdd84ad17bde34a4e23f7dd4445a82fa712d7e088fc0f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0018/payload/result.json": "ee536373a07a47a12147f6297e31598a7b2054db2d07a8dc5dd3c76b226d18d4",
+    "runs/20261119_v4_tracklets_v1/scenes/S0054/payload/result.json": "72bf78bccc37bfb76bf209cd0a5f37982ede2954ef0aeda60b1ecb4559b6ede0",
+    "runs/20261119_v4_tracklets_v1/scenes/S0193/payload/result.json": "df9bd98b8e4eff492748527a39a2d17eb47dcd8b0214f0d9df6fa87bdaeb26bb",
+    "runs/20261119_v4_tracklets_v1/scenes/S0272/payload/result.json": "c3c30c27116f4d254103e9ec153f9b52bdbf97010c6205dbda0b052d0f2ef484",
+    "runs/20261119_v4_tracklets_v1/scenes/S0284/payload/result.json": "5135d7829efa85a84c82aa2d7614febb6a24a8f85b59a338d82b9064a39387dc",
+    "runs/20261119_v4_tracklets_v1/scenes/S0330/payload/result.json": "7b72079f2fcf5479fd5d89d716a578f3b874e7963dc5b7c2bd8077e919882f22",
+    "runs/20261119_v4_tracklets_v1/scenes/S0360/payload/result.json": "6bdd8f9d10d13d045e820ed01b946fbf0717b5f5e3a3e8b35b30284dd4c1d97f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0366/payload/result.json": "d50e928191a5c7e19b0e9383057bf01b077d0fd5838ea7fd1f25d54e2de9f745",
+    "runs/20261119_v4_tracklets_v1/scenes/S0368/payload/result.json": "ff31a74feeea73fea4c47b24d2d5002ccc2621e60b06e58d1577fa6b4f6d2369",
+    "runs/20261119_v4_tracklets_v1/scenes/S0369/payload/result.json": "749e3ac9ca16102f6a761a1db43b73eef726e5bdcbacd66db91475383d7fb0dd",
+    "runs/20261119_v4_tracklets_v1/scenes/S0372/payload/result.json": "7b518e405350b0b8b9f9cc0b4433e66ffba8139676feeae2b699807a9cb5196f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0385/payload/result.json": "db91b04ddaaa4251804d549f4c70bba0c96d71e960cc86c06657a215f94cdf18",
+    "runs/20261120_v4_partial_unknown_synthetic_v1/audit.json": "f4784e7d1eeb10586ead5229916e563df9c9d9a535f70ccb0dfcfa0b840f7a9a",
+    "runs/logs/20261119_v4_candidate_focused_tests.log": "e38683330f5d72d230be0e95a46f1addf96d55154f6754f01afb6a4021ed40e1",
+    "runs/logs/20261119_v4_candidate_full_tests.log": "4f1fd83ead09a3f2d5bcbc092242b7ee539337d53bcb349c1299080da5d27bee",
+    "runs/logs/20261119_v4_candidate_legacy_hash_check.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/logs/20261120_v4_partial_train_v1_focused_tests.log": "13974ae317902d4a5d05b9bce9ca0616fd377ed40bf032fae3fd79170873cfaf",
+    "runs/logs/20261120_v4_partial_train_v1_full_tests.log": "e7f6fb30d1ec97683d6e44ad4eac2a9fb06bc27a166343dac3b95c0f82209189",
+    "scripts/audit_v4_partial_train_preflight.py": "5a3584d59f929ef92cc6f7a8641d6656a462585de5925e678cbdd23d85444ed5",
+    "scripts/evaluate_v4_candidate_train.py": "74bd7360151f16dea846a63b438e3949e3fcc6f4314a822d8035025bd8b6a699",
+    "scripts/evaluate_v4_partial_train.py": "93c31136651e9f3674fc79af4be71dfb634d1ac4c523f271996f9f25d0b9de47",
+    "scripts/evaluate_v4_rank_train.py": "22d0a99a2176c94e3fb75c965686f9aa766c812748e350ef4b3d6dbee12ec8e5",
+    "scripts/run_v4_candidate_train.py": "c0468c6372a55b3ffd607e8707ef1eafd424bbfea5fea660d141c0495fe64413",
+    "scripts/run_v4_partial_train.py": "52e958e4bfbbf9cf5e357ddb3576aec9c36b65f0b3c1aa8decd8caf7659a350c",
+    "scripts/run_v4_rank_train.py": "7bd49b60a5f557137876f7f9f62eaf24b92e1ce2fd5c97b2eb8f7747f064a9a8",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+    "scripts/v4_candidate_worker.py": "441c498ce057bd69f6ea03e57ec4a7ae86f0194a96df6a9f3771290ad9babd0e",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+    "scripts/v4_partial_train_verify.py": "7450c7f057428de9062e221cf5dba6e3aa320274c3bf637042c8207adcfd0911",
+    "scripts/v4_partial_train_worker.py": "635003446137896a0f1d268e71f3691f5c62056f05d7515d3bb886a0206b2eed",
+    "scripts/v4_rank_train_worker.py": "b31a918afd0bf210a680a83247faf389de41020e6f193e7b19ec69296b359a90",
+    "scripts/v4_tracklets_worker.py": "44a278865c49c555e7ee1fea3343f1b1353ef54a8bc551dcf3b9e49338b49a20"
+  },
+  "comparison": {
+    "allow_retuning_retry_more_seeds_or_single_frame": false,
+    "common_ids": 86,
+    "comparison_scope": "joint_admission_objective_search_effect_train_development_only",
+    "historical": "G0",
+    "max_rounds": 1,
+    "original_admitted": "trial_TP_ge_control_TP_and_trial_exact_ge_control_exact_and_trial_FP_le_control_FP",
+    "original_admitted_scenes": 7,
+    "original_refused": "trial_TP_gt_control_TP_and_trial_TP_gt_trial_FP",
+    "original_refused_scenes": 5,
+    "primary": "norm_r2_single_five_point_subset",
+    "primary_score": {
+      "FN": 46,
+      "FP": 7,
+      "TP": 40,
+      "scene_exact": 4
+    },
+    "require_all_worker_and_public_replays_valid_no_timeouts_and_resource_failures": true,
+    "scenes": 12
+  },
+  "configuration": {
+    "address_space_bytes": 2147483648,
+    "admission": {
+      "basis_atol": 1e-10,
+      "center_s": 60.0,
+      "covariance_provenance_rtol": 1e-08,
+      "covariance_symmetry_rtol": 1.7763568394002505e-15,
+      "duration_s": 32.0,
+      "f0_threshold": 5.0,
+      "k": 2,
+      "maximum_complete_tracks_per_side": 8,
+      "minimum_complete_tracks_per_side": 3,
+      "missing_observation_policy": "exclude_incomplete_tracks_without_imputation",
+      "public_graph_policy": "cartesian_complete_original_two_epoch_tracks_if_scene_admitted",
+      "sync_tolerance_s": 0.05,
+      "target_tolerance_s": 1.0,
+      "version": "v4-partial-public-admission-v1"
+    },
+    "solver": {
+      "confirmation_policy": "candidate_only",
+      "max_branches_per_root": 4,
+      "max_complete_tracks_per_side": 8,
+      "max_roots_per_seed": 10,
+      "max_seeds": 512,
+      "method": "v4-partial-unknown-train-v1",
+      "min_bearing_span": 1e-06,
+      "min_design_ratio": 1e-08,
+      "min_parallax_sine": 0.0001,
+      "min_pose_jacobian": 1e-06,
+      "min_pose_jacobian_ratio": 1e-06,
+      "objective": "objective_v2_two_epoch_edges_plus_unmatched_penalties",
+      "penalty_per_complete_track": 4.5,
+      "penalty_rule": "constant_both_sides_from_gate_B1_not_calibrated",
+      "refinement": "none",
+      "reused_core": "v4-partial-unknown-synthetic-v1",
+      "rival_gap": 1e-06,
+      "seed_edges": 3,
+      "seed_order": "sha256_ascii_tuple_then_lexicographic",
+      "seed_rng": 20261120,
+      "solver_wall_s": 20.0,
+      "variance_floor": 1e-24
+    }
+  },
+  "eval_protocol_sha256": "74051974c51054d6d5884b22e142ac4a5bf4a7e6f93aeb33dbbdd5a5079a3829",
+  "evaluation_only_inputs": {
+    "labels": {
+      "path": "runs/20261119_v4_candidate_g0_v1/evaluation.json",
+      "sha256": "3c418c24d9c865e1b2708d91365d537b48d45a7487c7eaf17e5f509e762c94c9"
+    },
+    "norm_r2": {
+      "path": "runs/20261119_v4_rank_ablation_v1/evaluation.json",
+      "sha256": "6ec91b2dbb49b3ad88552ab93c229a620bb8cedaa9be3bb66fa221f393e2ca15"
+    }
+  },
+  "inputs": {
+    "S0018": {
+      "public_admission_sha256": "cbed650dc7d3ca6c9878336c5cbbf81896a6084bd4124743aa2c0642170a2c40",
+      "selected_raw_view_sha256": "9adbf29f1a689c0dd5ab806e1c6c4547851cbffa5d05c0a288aca531f73e12bc",
+      "tracking_sha256": "6333aa711f6f3bbcf2e11ba87f01c0e2cdea4b5ca9c89544cf55fcd242474550"
+    },
+    "S0054": {
+      "public_admission_sha256": "ee25598fa06f54ad057fb1dfa77a3c6bb831d6931642a6a0102024ace7863270",
+      "selected_raw_view_sha256": "a18bdbee68ff9f5eb09ceddd488d9e91dd71d7cbbb576f7a9a898d029443907a",
+      "tracking_sha256": "affe71275d6a0e3fcb2974b01c69fc0d88b9c619c6793d6b48983ca87520cbd0"
+    },
+    "S0193": {
+      "public_admission_sha256": "d31e78c180d528df4776d3f0bc9ef6c78f1f023ad5ccf3f38bd11e76095a75a5",
+      "selected_raw_view_sha256": "eb13a522444746640bffb491d446e52a190431bfb79b7833f0c29f78d1f4da4b",
+      "tracking_sha256": "b6688a4216f6499c512276bda036312e13452155ebcc714a52481fa9e72b9fca"
+    },
+    "S0272": {
+      "public_admission_sha256": "f1b07c0b71685b11d5bd6d6cc6f1400c8922e7ff1cc2c87a7244a6a3141e6bad",
+      "selected_raw_view_sha256": "a32a49ee25e460950cfff82183b27219107bfb3c07e8b878c31dc593fcc3fc7e",
+      "tracking_sha256": "a6ede645e19b95400939f5f1e1f6534b7dc25eebf6157e1fe43665f17fb472c9"
+    },
+    "S0284": {
+      "public_admission_sha256": "2e2bcc20242e46cf5deb640ffbcf3ddda8ffa04a7196864c51e1935738f0b1c6",
+      "selected_raw_view_sha256": "5b396414b638421022e01d1d67d2edc7c807376c8aa77affcab9f23a81ce633d",
+      "tracking_sha256": "e1d8730d1602f48327be85c6bc92364c1a03d72f9f0712bc6b20576e1ede973b"
+    },
+    "S0330": {
+      "public_admission_sha256": "cceb83210066478cb19efcca044ca27a9d970d990e64236cfaa5f1f97f41135d",
+      "selected_raw_view_sha256": "8eea22cf23c664d091a85466140616b2912891205a751e7d0513fcc6d336cdae",
+      "tracking_sha256": "b8b0f54b979a7ddcd3492e820b8fbbe69cc5a27edc97127ea24809e8755e4295"
+    },
+    "S0360": {
+      "public_admission_sha256": "88c2b8a8e486dcc8f04187315ca20a566376c51d74bf44790f3356ccff875280",
+      "selected_raw_view_sha256": "47ce630f5168886b49324167d615813c3e7d0ad6973542348b4114cbdcd89cf2",
+      "tracking_sha256": "d14a6a81c65cdea8cbdc08421cd10c5f28479bd9928a259e6615c1b652e5182c"
+    },
+    "S0366": {
+      "public_admission_sha256": "6a77a2f7482ea6f39d9a3e41bd0d9d5dfd68a4894f4b26f1b0bb97f3cac05d19",
+      "selected_raw_view_sha256": "f72959d5c5bc8cb47d041e0586e22107b2f24262bc698dc68d81db31a9f5128f",
+      "tracking_sha256": "3a21edf89caa799c87e9ecc93d90d63ec794202a43ae876a0fc68148897ecbca"
+    },
+    "S0368": {
+      "public_admission_sha256": "8477e4a3916bc7b32ad7faced2b48cdf283a428a785d46149757f70b48e4d089",
+      "selected_raw_view_sha256": "051e4eca21e1db9a240da1aa63c7250497141d853d3c016df12040d7cfd3fdab",
+      "tracking_sha256": "2563db0f34770078b816c631401b088c1f6021b5be15856dcb476e3ae9d6857f"
+    },
+    "S0369": {
+      "public_admission_sha256": "36d249e6bc7af61d35b1e88f48e199711ddd2e7fcd1237e8e9406e2861a3830d",
+      "selected_raw_view_sha256": "f0d4fd8f44d399bf940b23c8e148f1e5ac5d53c0b387e8d81e39e36eddb6392a",
+      "tracking_sha256": "70542d1b984921f21b4784889d60c444e1280564578d8a5cc82fbc52cbb0807b"
+    },
+    "S0372": {
+      "public_admission_sha256": "9c80c4b2d08e31e540ad06ad2f038bad2b4626f92deb32a3c5ff59e57f6510c3",
+      "selected_raw_view_sha256": "dc18bd5f9efe5e575cd4f55182453187ca31663ea5d95124f9536db47af07625",
+      "tracking_sha256": "c039b99de87d1b77f3dd58094fee67beaaad23890c02f17a48c6af68415f38b0"
+    },
+    "S0385": {
+      "public_admission_sha256": "27c0515b7423f7e8c4fd56c93c609a5282e1b0f34fcdd452a39a6cba740c7e41",
+      "selected_raw_view_sha256": "611991fef09f69fd0c3c5ea8c24ae64a448adb88c50baaa53704fa3dacbfe7ab",
+      "tracking_sha256": "7f2f6d0c6e225a061287fef098b0e5cf016144c0e56ea679aeaa183b16929285"
+    }
+  },
+  "kind": "v4_train_control_partial_unknown_single_round_v1",
+  "method": "v4-partial-unknown-train-v1",
+  "resource_policy": {
+    "as_bytes": 2147483648,
+    "frozen_norm_r2_solver_wall_s": 60.0,
+    "frozen_norm_r2_worker_timeout_s": 65,
+    "math_threads": 1,
+    "opencv_threads": 1,
+    "require_within_wall_limits_for_pass": true,
+    "solver_cooperative_wall_s": 20.0,
+    "worker_timeout_s": 25,
+    "workers": 1
+  },
+  "role": "train_control_development_only",
+  "roster": [
+    "S0018",
+    "S0054",
+    "S0193",
+    "S0272",
+    "S0284",
+    "S0330",
+    "S0360",
+    "S0366",
+    "S0368",
+    "S0369",
+    "S0372",
+    "S0385"
+  ],
+  "runtime_versions": {
+    "numpy": "2.5.5",
+    "opencv": "5.0.0",
+    "python": "3.12.16",
+    "scipy": "1.18.1"
+  },
+  "timing_scope": "frozen_public_view_reuse_not_cold_images_to_score",
+  "worker_allowlist": {
+    "files": [
+      "/config.json",
+      "/input/<opaque_id>/raw_view.json"
+    ],
+    "persistent_output": "/output",
+    "runtime_read_only": [
+      "/runtime",
+      "/usr",
+      "/lib",
+      "/lib64"
+    ],
+    "source_code": [
+      "scripts/v4_partial_train_worker.py",
+      "scripts/v4_candidate_artifacts.py",
+      "scripts/v4_f0_worker.py",
+      "dualstar_assoc/dualstar/__init__.py",
+      "dualstar_assoc/dualstar/f0.py",
+      "dualstar_assoc/dualstar/schema.py",
+      "dualstar_assoc/dualstar/io/__init__.py",
+      "dualstar_assoc/dualstar/io/v4_reader.py",
+      "dualstar_assoc/dualstar/io/v4_tracklets.py",
+      "dualstar_assoc/dualstar/io/v4_candidate.py",
+      "dualstar_assoc/dualstar/io/v4_partial_candidate.py",
+      "dualstar_assoc/dualstar/baselines/v4_partial_fixed.py",
+      "dualstar_assoc/dualstar/baselines/v4_partial_unknown.py",
+      "dualstar_assoc/dualstar/geometry/__init__.py",
+      "dualstar_assoc/dualstar/geometry/essential.py",
+      "dualstar_assoc/dualstar/geometry/objective.py",
+      "dualstar_assoc/dualstar/geometry/objective_v2.py",
+      "dualstar_assoc/dualstar/geometry/refinement.py",
+      "dualstar_assoc/dualstar/search/assignment.py",
+      "dualstar_assoc/dualstar/search/partial_assignment.py"
+    ],
+    "truth_labels_pose_design_n_control_stratum_available": false
+  }
+}

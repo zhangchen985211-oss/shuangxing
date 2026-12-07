@@ -1,0 +1,65 @@
+{
+  "cohorts": {
+    "v4_1_dev_only": {
+      "admitted": 2,
+      "correct_in_top32": 1,
+      "edges": {
+        "FN": 3,
+        "FP": 3,
+        "TP": 11
+      },
+      "families": 2,
+      "fates": {
+        "outside_beam": 1,
+        "selected": 1
+      },
+      "full_scene_outcomes": {
+        "all_common_correct": 1,
+        "outside_beam": 1
+      },
+      "oracle_outcomes": {
+        "lower_cost_feasible_witness": 1
+      },
+      "rank_denominator": 2,
+      "scene_exact": 1
+    },
+    "v4_train_control": {
+      "admitted": 7,
+      "correct_in_top32": 6,
+      "edges": {
+        "FN": 46,
+        "FP": 7,
+        "TP": 40
+      },
+      "families": 12,
+      "fates": {
+        "not_admitted": 5,
+        "outside_beam": 1,
+        "positive_depth_not_selected": 1,
+        "selected": 5
+      },
+      "full_scene_outcomes": {
+        "all_common_correct": 4,
+        "front_end_or_admission": 5,
+        "outside_beam": 1,
+        "positive_depth_not_selected": 1,
+        "selected_observed_subset_only": 1
+      },
+      "oracle_outcomes": {
+        "lower_cost_feasible_witness": 1
+      },
+      "rank_denominator": 7,
+      "scene_exact": 4
+    }
+  },
+  "diagnostic_sha256": "e5e077b44fa862a6f8151b09649ed077189141682b477bbf0222ec71076d5085",
+  "formal_inputs_opened": false,
+  "independent_replay_matched": true,
+  "rank_lock_sha256": "eac0fbefda3d31d25013f618fb5b5e7f8f7c0d0c299355ec94877dc28eba0e9f",
+  "raw_images_or_truth_archives_opened": false,
+  "registration_sha256": "45f5d20ab78a9dfbb94cc59e4e758b081fe7a4b27dc5d95d93582beebf63ab2c",
+  "screen": "3142003.shuangxing_v4_rank_fate_dev_v1_20261121",
+  "solver_or_frontend_production_rerun": false,
+  "status": "RANK_AND_REFINEMENT_FATES_CLASSIFIED_DEVELOPMENT_ONLY",
+  "training": false
+}

@@ -1,0 +1,1472 @@
+{
+  "batch_id": "20261126_v4_uf_stratified_v1",
+  "by_design_cell": {
+    "N6/0.3km": {
+      "A_only": {
+        "arms": {
+          "U": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 41.65886801481247,
+              "median": 40.634349402971566
+            },
+            "edges": {
+              "FN": 1,
+              "FP": 1,
+              "TP": 11
+            },
+            "exact": 1,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 46.438403215259314,
+              "median": 45.359961457550526
+            },
+            "edges": {
+              "FN": 1,
+              "FP": 1,
+              "TP": 11
+            },
+            "exact": 1,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "B_only": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 30.707328405231237,
+              "median": 15.906777927652001
+            },
+            "edges": {
+              "FN": 6,
+              "FP": 0,
+              "TP": 6
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 40.31487546674907,
+              "median": 38.24231462366879
+            },
+            "edges": {
+              "FN": 2,
+              "FP": 2,
+              "TP": 10
+            },
+            "exact": 1,
+            "fates": {
+              "outside_shortlist": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 16,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "both": {
+        "arms": {
+          "U": {
+            "admitted": 3,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 42.48023810237646,
+              "median": 29.913363848812878
+            },
+            "edges": {
+              "FN": 10,
+              "FP": 1,
+              "TP": 14
+            },
+            "exact": 0,
+            "fates": {
+              "no_complete_truth_bijection": 3,
+              "refused": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 42.02298360876739,
+              "median": 5.408521554432809
+            },
+            "edges": {
+              "FN": 18,
+              "FP": 0,
+              "TP": 6
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 3,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 76,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [
+          "S4815"
+        ],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 1,
+        "one_side_track_gain_and_count_refusal": [
+          "S6222"
+        ]
+      },
+      "none": {
+        "arms": {
+          "U": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 41.75765300355852,
+              "median": 30.029913411475718
+            },
+            "edges": {
+              "FN": 4,
+              "FP": 4,
+              "TP": 20
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          },
+          "UF": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 47.338644962757826,
+              "median": 36.307110441848636
+            },
+            "edges": {
+              "FN": 4,
+              "FP": 4,
+              "TP": 20
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "single": {
+        "arms": {
+          "U": {
+            "admitted": 3,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 41.65886801481247,
+              "median": 35.15857959818095
+            },
+            "edges": {
+              "FN": 7,
+              "FP": 1,
+              "TP": 17
+            },
+            "exact": 2,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "refused": 1,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          },
+          "UF": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 46.438403215259314,
+              "median": 42.298197583295405
+            },
+            "edges": {
+              "FN": 3,
+              "FP": 3,
+              "TP": 21
+            },
+            "exact": 2,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "outside_shortlist": 1,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 3,
+            "total_accepted_splits": 16,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      }
+    },
+    "N6/3.0km": {
+      "A_only": {
+        "arms": {
+          "U": {
+            "admitted": 0,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 1.2098515387624502,
+              "median": 1.1526319151744246
+            },
+            "edges": {
+              "FN": 12,
+              "FP": 0,
+              "TP": 0
+            },
+            "exact": 0,
+            "fates": {
+              "refused": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 39.45943112485111,
+              "median": 22.985648206435144
+            },
+            "edges": {
+              "FN": 6,
+              "FP": 0,
+              "TP": 6
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 24,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [
+          "S1828"
+        ],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 1,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "B_only": {
+        "arms": {
+          "U": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 37.85363178513944,
+              "median": 36.42409719992429
+            },
+            "edges": {
+              "FN": 2,
+              "FP": 2,
+              "TP": 10
+            },
+            "exact": 1,
+            "fates": {
+              "outside_shortlist": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 42.414528178051114,
+              "median": 41.512551692314446
+            },
+            "edges": {
+              "FN": 2,
+              "FP": 2,
+              "TP": 10
+            },
+            "exact": 1,
+            "fates": {
+              "outside_shortlist": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "both": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 34.994908198714256,
+              "median": 1.1687465626746416
+            },
+            "edges": {
+              "FN": 20,
+              "FP": 1,
+              "TP": 4
+            },
+            "exact": 0,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "refused": 3
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 39.70627142302692,
+              "median": 4.6865124283358455
+            },
+            "edges": {
+              "FN": 20,
+              "FP": 1,
+              "TP": 4
+            },
+            "exact": 0,
+            "fates": {
+              "no_complete_truth_bijection": 1,
+              "refused": 3
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 87,
+            "truth_mapping_in_shortlist": 0
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "none": {
+        "arms": {
+          "U": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 26.090204413980246,
+              "median": 22.207224501296878
+            },
+            "edges": {
+              "FN": 7,
+              "FP": 7,
+              "TP": 17
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          },
+          "UF": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 32.80253538303077,
+              "median": 28.086209930479527
+            },
+            "edges": {
+              "FN": 7,
+              "FP": 7,
+              "TP": 17
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "single": {
+        "arms": {
+          "U": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 37.85363178513944,
+              "median": 18.102207076735795
+            },
+            "edges": {
+              "FN": 14,
+              "FP": 2,
+              "TP": 10
+            },
+            "exact": 1,
+            "fates": {
+              "outside_shortlist": 1,
+              "refused": 2,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 3,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 42.414528178051114,
+              "median": 40.03500316571444
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 2,
+              "TP": 16
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 1,
+              "refused": 1,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 3,
+            "total_accepted_splits": 24,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [
+          "S1828"
+        ],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 1,
+        "one_side_track_gain_and_count_refusal": []
+      }
+    },
+    "N8/0.3km": {
+      "A_only": {
+        "arms": {
+          "U": {
+            "admitted": 0,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 1.166611148044467,
+              "median": 1.1646477468311787
+            },
+            "edges": {
+              "FN": 16,
+              "FP": 0,
+              "TP": 0
+            },
+            "exact": 0,
+            "fates": {
+              "refused": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 41.63261691108346,
+              "median": 24.857629912905395
+            },
+            "edges": {
+              "FN": 10,
+              "FP": 2,
+              "TP": 6
+            },
+            "exact": 0,
+            "fates": {
+              "feasible_not_selected": 1,
+              "refused": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 30,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "B_only": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 35.49321971461177,
+              "median": 18.35536972992122
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 43.83791950531304,
+              "median": 25.81073667295277
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 10,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "both": {
+        "arms": {
+          "U": {
+            "admitted": 3,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 40.671427300199866,
+              "median": 33.51069488283247
+            },
+            "edges": {
+              "FN": 14,
+              "FP": 3,
+              "TP": 18
+            },
+            "exact": 0,
+            "fates": {
+              "no_complete_truth_bijection": 3,
+              "refused": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 37.977365259081125,
+              "median": 8.0069022430107
+            },
+            "edges": {
+              "FN": 26,
+              "FP": 2,
+              "TP": 6
+            },
+            "exact": 0,
+            "fates": {
+              "outside_shortlist": 1,
+              "refused": 3
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 90,
+            "truth_mapping_in_shortlist": 0
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "none": {
+        "arms": {
+          "U": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 32.81091086380184,
+              "median": 27.596093479543924
+            },
+            "edges": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 32
+            },
+            "exact": 4,
+            "fates": {
+              "selected": 4
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 4
+          },
+          "UF": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 41.24612578749657,
+              "median": 36.28611781261861
+            },
+            "edges": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 32
+            },
+            "exact": 4,
+            "fates": {
+              "selected": 4
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 4
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "single": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 35.49321971461177,
+              "median": 1.1920654466375709
+            },
+            "edges": {
+              "FN": 24,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 3,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 43.83791950531304,
+              "median": 24.857629912905395
+            },
+            "edges": {
+              "FN": 18,
+              "FP": 2,
+              "TP": 14
+            },
+            "exact": 1,
+            "fates": {
+              "feasible_not_selected": 1,
+              "refused": 2,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 40,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      }
+    },
+    "N8/3.0km": {
+      "A_only": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 36.77661786414683,
+              "median": 19.001433439552784
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 44.79005062952638,
+              "median": 26.198998819105327
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 12,
+            "truth_mapping_in_shortlist": 1
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "B_only": {
+        "arms": {
+          "U": {
+            "admitted": 1,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 35.21503488533199,
+              "median": 18.22440361045301
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 8
+            },
+            "exact": 1,
+            "fates": {
+              "refused": 1,
+              "selected": 1
+            },
+            "full_truth_bijection_with_complete_shortlist": 1,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 1
+          },
+          "UF": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 2,
+              "max": 44.2351646553725,
+              "median": 43.46410638745874
+            },
+            "edges": {
+              "FN": 0,
+              "FP": 0,
+              "TP": 16
+            },
+            "exact": 2,
+            "fates": {
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 17,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [
+          "S6123"
+        ],
+        "exact_lost": [],
+        "families": 2,
+        "net_exact_gain": 1,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "both": {
+        "arms": {
+          "U": {
+            "admitted": 0,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 1.2801964785903692,
+              "median": 1.2375672180205584
+            },
+            "edges": {
+              "FN": 32,
+              "FP": 0,
+              "TP": 0
+            },
+            "exact": 0,
+            "fates": {
+              "refused": 4
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 0
+          },
+          "UF": {
+            "admitted": 0,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 7.178915303200483,
+              "median": 6.411150123924017
+            },
+            "edges": {
+              "FN": 32,
+              "FP": 0,
+              "TP": 0
+            },
+            "exact": 0,
+            "fates": {
+              "refused": 4
+            },
+            "full_truth_bijection_with_complete_shortlist": 0,
+            "total_accepted_splits": 118,
+            "truth_mapping_in_shortlist": 0
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "none": {
+        "arms": {
+          "U": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 36.56083528883755,
+              "median": 28.201047305949032
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 8,
+              "TP": 24
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          },
+          "UF": {
+            "admitted": 4,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 45.37844066694379,
+              "median": 37.003861140459776
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 8,
+              "TP": 24
+            },
+            "exact": 2,
+            "fates": {
+              "outside_shortlist": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 4,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          }
+        },
+        "exact_gained": [],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 0,
+        "one_side_track_gain_and_count_refusal": []
+      },
+      "single": {
+        "arms": {
+          "U": {
+            "admitted": 2,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 36.77661786414683,
+              "median": 18.22440361045301
+            },
+            "edges": {
+              "FN": 16,
+              "FP": 0,
+              "TP": 16
+            },
+            "exact": 2,
+            "fates": {
+              "refused": 2,
+              "selected": 2
+            },
+            "full_truth_bijection_with_complete_shortlist": 2,
+            "total_accepted_splits": 0,
+            "truth_mapping_in_shortlist": 2
+          },
+          "UF": {
+            "admitted": 3,
+            "commit_wall_s": {
+              "count": 4,
+              "max": 44.79005062952638,
+              "median": 43.46410638745874
+            },
+            "edges": {
+              "FN": 8,
+              "FP": 0,
+              "TP": 24
+            },
+            "exact": 3,
+            "fates": {
+              "refused": 1,
+              "selected": 3
+            },
+            "full_truth_bijection_with_complete_shortlist": 3,
+            "total_accepted_splits": 29,
+            "truth_mapping_in_shortlist": 3
+          }
+        },
+        "exact_gained": [
+          "S6123"
+        ],
+        "exact_lost": [],
+        "families": 4,
+        "net_exact_gain": 1,
+        "one_side_track_gain_and_count_refusal": []
+      }
+    }
+  },
+  "by_geometry_group": {
+    "A_only": {
+      "arms": {
+        "U": {
+          "admitted": 3,
+          "commit_wall_s": {
+            "count": 8,
+            "max": 41.65886801481247,
+            "median": 1.2180502768605947
+          },
+          "edges": {
+            "FN": 37,
+            "FP": 1,
+            "TP": 19
+          },
+          "exact": 2,
+          "fates": {
+            "no_complete_truth_bijection": 1,
+            "refused": 5,
+            "selected": 2
+          },
+          "full_truth_bijection_with_complete_shortlist": 2,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 2
+        },
+        "UF": {
+          "admitted": 5,
+          "commit_wall_s": {
+            "count": 8,
+            "max": 46.438403215259314,
+            "median": 40.546024017967284
+          },
+          "edges": {
+            "FN": 25,
+            "FP": 3,
+            "TP": 31
+          },
+          "exact": 3,
+          "fates": {
+            "feasible_not_selected": 1,
+            "no_complete_truth_bijection": 1,
+            "refused": 3,
+            "selected": 3
+          },
+          "full_truth_bijection_with_complete_shortlist": 4,
+          "total_accepted_splits": 66,
+          "truth_mapping_in_shortlist": 4
+        }
+      },
+      "exact_gained": [
+        "S1828"
+      ],
+      "exact_lost": [],
+      "families": 8,
+      "net_exact_gain": 1,
+      "one_side_track_gain_and_count_refusal": []
+    },
+    "B_only": {
+      "arms": {
+        "U": {
+          "admitted": 5,
+          "commit_wall_s": {
+            "count": 8,
+            "max": 37.85363178513944,
+            "median": 32.85094550997019
+          },
+          "edges": {
+            "FN": 24,
+            "FP": 2,
+            "TP": 32
+          },
+          "exact": 4,
+          "fates": {
+            "outside_shortlist": 1,
+            "refused": 3,
+            "selected": 4
+          },
+          "full_truth_bijection_with_complete_shortlist": 5,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 4
+        },
+        "UF": {
+          "admitted": 7,
+          "commit_wall_s": {
+            "count": 8,
+            "max": 44.2351646553725,
+            "median": 41.512551692314446
+          },
+          "edges": {
+            "FN": 12,
+            "FP": 4,
+            "TP": 44
+          },
+          "exact": 5,
+          "fates": {
+            "outside_shortlist": 2,
+            "refused": 1,
+            "selected": 5
+          },
+          "full_truth_bijection_with_complete_shortlist": 7,
+          "total_accepted_splits": 43,
+          "truth_mapping_in_shortlist": 5
+        }
+      },
+      "exact_gained": [
+        "S6123"
+      ],
+      "exact_lost": [],
+      "families": 8,
+      "net_exact_gain": 1,
+      "one_side_track_gain_and_count_refusal": []
+    },
+    "both": {
+      "arms": {
+        "U": {
+          "admitted": 7,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 42.48023810237646,
+            "median": 1.2725187251344323
+          },
+          "edges": {
+            "FN": 76,
+            "FP": 5,
+            "TP": 36
+          },
+          "exact": 0,
+          "fates": {
+            "no_complete_truth_bijection": 7,
+            "refused": 9
+          },
+          "full_truth_bijection_with_complete_shortlist": 0,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 0
+        },
+        "UF": {
+          "admitted": 3,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 42.02298360876739,
+            "median": 6.411150123924017
+          },
+          "edges": {
+            "FN": 96,
+            "FP": 3,
+            "TP": 16
+          },
+          "exact": 1,
+          "fates": {
+            "no_complete_truth_bijection": 1,
+            "outside_shortlist": 1,
+            "refused": 13,
+            "selected": 1
+          },
+          "full_truth_bijection_with_complete_shortlist": 2,
+          "total_accepted_splits": 371,
+          "truth_mapping_in_shortlist": 1
+        }
+      },
+      "exact_gained": [
+        "S4815"
+      ],
+      "exact_lost": [],
+      "families": 16,
+      "net_exact_gain": 1,
+      "one_side_track_gain_and_count_refusal": [
+        "S6222"
+      ]
+    },
+    "none": {
+      "arms": {
+        "U": {
+          "admitted": 16,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 41.75765300355852,
+            "median": 27.292938467115164
+          },
+          "edges": {
+            "FN": 19,
+            "FP": 19,
+            "TP": 93
+          },
+          "exact": 10,
+          "fates": {
+            "outside_shortlist": 6,
+            "selected": 10
+          },
+          "full_truth_bijection_with_complete_shortlist": 16,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 10
+        },
+        "UF": {
+          "admitted": 16,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 47.338644962757826,
+            "median": 34.66528663318604
+          },
+          "edges": {
+            "FN": 19,
+            "FP": 19,
+            "TP": 93
+          },
+          "exact": 10,
+          "fates": {
+            "outside_shortlist": 6,
+            "selected": 10
+          },
+          "full_truth_bijection_with_complete_shortlist": 16,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 10
+        }
+      },
+      "exact_gained": [],
+      "exact_lost": [],
+      "families": 16,
+      "net_exact_gain": 0,
+      "one_side_track_gain_and_count_refusal": []
+    },
+    "single": {
+      "arms": {
+        "U": {
+          "admitted": 8,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 41.65886801481247,
+            "median": 15.970550370402634
+          },
+          "edges": {
+            "FN": 61,
+            "FP": 3,
+            "TP": 51
+          },
+          "exact": 6,
+          "fates": {
+            "no_complete_truth_bijection": 1,
+            "outside_shortlist": 1,
+            "refused": 8,
+            "selected": 6
+          },
+          "full_truth_bijection_with_complete_shortlist": 7,
+          "total_accepted_splits": 0,
+          "truth_mapping_in_shortlist": 6
+        },
+        "UF": {
+          "admitted": 12,
+          "commit_wall_s": {
+            "count": 16,
+            "max": 46.438403215259314,
+            "median": 41.12159605883062
+          },
+          "edges": {
+            "FN": 37,
+            "FP": 7,
+            "TP": 75
+          },
+          "exact": 8,
+          "fates": {
+            "feasible_not_selected": 1,
+            "no_complete_truth_bijection": 1,
+            "outside_shortlist": 2,
+            "refused": 4,
+            "selected": 8
+          },
+          "full_truth_bijection_with_complete_shortlist": 11,
+          "total_accepted_splits": 109,
+          "truth_mapping_in_shortlist": 9
+        }
+      },
+      "exact_gained": [
+        "S1828",
+        "S6123"
+      ],
+      "exact_lost": [],
+      "families": 16,
+      "net_exact_gain": 2,
+      "one_side_track_gain_and_count_refusal": []
+    }
+  },
+  "decision": "STOP_STRATIFIED_UF",
+  "evaluation_sha256": "8800d2e626d59d0f9086a98f08100d13eb53436acda767cc11ff19a8a144f14c",
+  "families": 48,
+  "formal_results_modified": false,
+  "formal_test_receipt_sha256": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+  "full_pair_gate": {
+    "admission_gained": [
+      "S1091",
+      "S1828",
+      "S6123",
+      "S6744"
+    ],
+    "admission_lost": [
+      "S1217",
+      "S2200",
+      "S6222",
+      "S6762"
+    ],
+    "complete_paired_shortlist_denominator": 23,
+    "coverage_regressed": [],
+    "coverage_rescued": [],
+    "descriptive_only": false,
+    "families": 48,
+    "fp_difference": 2,
+    "gained": [
+      "S1828",
+      "S4815",
+      "S6123"
+    ],
+    "increased_scene_refinement_errors": [],
+    "lost": [],
+    "missing_shared_input_receipts": [],
+    "net_exact_gain": 3,
+    "new_process_or_runtime_failures": [],
+    "new_runtime_or_numeric_failures": [],
+    "resource_exceptions": {
+      "U": [],
+      "UF": []
+    },
+    "stop_reasons": [
+      "false_positive_increase"
+    ],
+    "true_mapping_in_pool": {
+      "U": 16,
+      "UF": 16
+    }
+  },
+  "generation_frames": 5856,
+  "generation_receipt_sha256": "5133fa3b8683f0d3b36cd13362ad8475af540f8c0b3b26816388121eda3fb9c2",
+  "known_exclusion_families": 332,
+  "overall_balanced_development": {
+    "arms": {
+      "U": {
+        "admitted": 31,
+        "commit_wall_s": {
+          "count": 48,
+          "max": 42.48023810237646,
+          "median": 25.801046818494797
+        },
+        "edges": {
+          "FN": 156,
+          "FP": 27,
+          "TP": 180
+        },
+        "exact": 16,
+        "fates": {
+          "no_complete_truth_bijection": 8,
+          "outside_shortlist": 7,
+          "refused": 17,
+          "selected": 16
+        },
+        "full_truth_bijection_with_complete_shortlist": 23,
+        "total_accepted_splits": 0,
+        "truth_mapping_in_shortlist": 16
+      },
+      "UF": {
+        "admitted": 31,
+        "commit_wall_s": {
+          "count": 48,
+          "max": 47.338644962757826,
+          "median": 34.32784078735858
+        },
+        "edges": {
+          "FN": 152,
+          "FP": 29,
+          "TP": 184
+        },
+        "exact": 19,
+        "fates": {
+          "feasible_not_selected": 1,
+          "no_complete_truth_bijection": 2,
+          "outside_shortlist": 9,
+          "refused": 17,
+          "selected": 19
+        },
+        "full_truth_bijection_with_complete_shortlist": 29,
+        "total_accepted_splits": 480,
+        "truth_mapping_in_shortlist": 20
+      }
+    },
+    "exact_gained": [
+      "S1828",
+      "S4815",
+      "S6123"
+    ],
+    "exact_lost": [],
+    "families": 48,
+    "net_exact_gain": 3,
+    "one_side_track_gain_and_count_refusal": [
+      "S6222"
+    ]
+  },
+  "pixels_reopened": false,
+  "prediction_lock_sha256": "694fc3296fed87e28583e61a21611a735b2898dd073ac6045bf8cec79d296e32",
+  "registration_sha256": "07716bfe7174657ac89c599aa4731bf01850be7f4ea7c3ecefe3df9dc3a82f9d",
+  "replay_equal": true,
+  "replay_sha256": "6dbacc26b7717bf16dd6068d3bdd76a1a3620cd89ee8d50bd3e23cacc3951cae",
+  "resource_exceptions": {
+    "U": [],
+    "UF": []
+  },
+  "scope": "predeclared_balanced_synthetic_development_only; not a natural-prevalence accuracy estimate",
+  "single_side_refusal_events": {
+    "S6222": {
+      "complete_track_counts": {
+        "U": [
+          5,
+          5
+        ],
+        "UF": [
+          5,
+          6
+        ]
+      },
+      "geometry_group": "both",
+      "track_gain_camera": "B",
+      "uf_admission_reasons": [
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "uf_split_counts_by_camera": {
+        "A": 0,
+        "B": 17
+      }
+    }
+  },
+  "solver_reinvoked": false,
+  "terminal_rows": 96,
+  "truth_files_per_scoring_pass": 96,
+  "unknown_history_excluded": false
+}

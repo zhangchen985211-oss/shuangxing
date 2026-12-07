@@ -1,0 +1,59 @@
+{
+  "registered_at": "2026-11-18T09:51:35.969935+08:00",
+  "purpose": "Candidate-only Epoch-vote-v1 diagnostics across representative N/K layers after the artificial integration example.",
+  "selection_source": "runs/20261117_phase1_verified/eval/pilot_selection.csv",
+  "selection_rule": "Preselected pilot-rank-1 scene from N5/K2, N7/K2 and N6/K3 strata; no output-based selection or replacements.",
+  "experiments": [
+    {
+      "label": "layer_01",
+      "opaque_id": "061f0a8a68cf59d3",
+      "stratum": "N5_K2_s2_B100_R800_d480_static",
+      "selected_by": "pilot_rank=1",
+      "config": "configs/epoch_vote_dev_layer_01.yaml",
+      "config_hash": "18ee64cc45d24b352346fb82bfabbc2fde485965a1465834e680dea04243e70e",
+      "tasks": "tasks/epoch_vote_dev_layer_01.csv",
+      "task_sha256": "d7af93907b73dd5e56b028532a53785e96c2be90665c53cb100ff1077106ab39",
+      "run": "runs/20261118_epoch_vote_dev/layer_01"
+    },
+    {
+      "label": "layer_02",
+      "opaque_id": "3f07a7f2ce955a86",
+      "stratum": "N7_K2_s2_B100_R800_d480_static",
+      "selected_by": "pilot_rank=1",
+      "config": "configs/epoch_vote_dev_layer_02.yaml",
+      "config_hash": "78762a068913e3c1c730c2ed7aae9f8b1e31bc08e6673ef74bbfcbf8fb4df06c",
+      "tasks": "tasks/epoch_vote_dev_layer_02.csv",
+      "task_sha256": "0c82b5c92c2126fcd4cab58ccf69d1159e93dfb3acab6b5fcc040f2d60c732ce",
+      "run": "runs/20261118_epoch_vote_dev/layer_02"
+    },
+    {
+      "label": "layer_03",
+      "opaque_id": "6a5cd909e1b1bc3f",
+      "stratum": "N6_K3_s2_B100_R800_d480_static",
+      "selected_by": "pilot_rank=1",
+      "config": "configs/epoch_vote_dev_layer_03.yaml",
+      "config_hash": "af404539461433542644b02c1fa4a1b04cb602cdb943d16044ddcb3d54677ca4",
+      "tasks": "tasks/epoch_vote_dev_layer_03.csv",
+      "task_sha256": "87787d07fadff740e66026e735a0039f9a291f82850502c48eb6d2dfadd2c66c",
+      "run": "runs/20261118_epoch_vote_dev/layer_03"
+    }
+  ],
+  "source_hash": "96984ee9a1e32c4258d5b588eafbdce72c575fe670e3fe8f4c339eb75f24d07f",
+  "fixed": {
+    "method": "epoch-vote-v1",
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective": "objective_v1",
+    "delta_vote": 1.0,
+    "five_point_subsets": 1,
+    "beam_width": 128,
+    "max_nfev": 200,
+    "wall_time_s": 300,
+    "verify_reserve_s": 10,
+    "workers": 1,
+    "blas_threads": 1,
+    "max_rss_mib": 2048,
+    "confirmation_policy": "candidate_only"
+  },
+  "limits": "Three development parent scenes only; per-scene outcomes are diagnostic, not independent accuracy or risk estimates. No calibration or test association runs."
+}

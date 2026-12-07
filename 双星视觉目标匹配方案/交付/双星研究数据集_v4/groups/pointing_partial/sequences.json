@@ -1,0 +1,402 @@
+[
+  {
+    "sequence_id": "S0121",
+    "family_id": 0,
+    "split": "test",
+    "data_path": "../../data/S0121",
+    "scene_png": "../../data/S0121/visualization/scene.png",
+    "viewer": "../../data/S0121/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0114",
+    "family_id": 1,
+    "split": "train",
+    "data_path": "../../data/S0114",
+    "scene_png": "../../data/S0114/visualization/scene.png",
+    "viewer": "../../data/S0114/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0362",
+    "family_id": 2,
+    "split": "train",
+    "data_path": "../../data/S0362",
+    "scene_png": "../../data/S0362/visualization/scene.png",
+    "viewer": "../../data/S0362/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0023",
+    "family_id": 3,
+    "split": "train",
+    "data_path": "../../data/S0023",
+    "scene_png": "../../data/S0023/visualization/scene.png",
+    "viewer": "../../data/S0023/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0306",
+    "family_id": 4,
+    "split": "train",
+    "data_path": "../../data/S0306",
+    "scene_png": "../../data/S0306/visualization/scene.png",
+    "viewer": "../../data/S0306/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0309",
+    "family_id": 5,
+    "split": "train",
+    "data_path": "../../data/S0309",
+    "scene_png": "../../data/S0309/visualization/scene.png",
+    "viewer": "../../data/S0309/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0348",
+    "family_id": 6,
+    "split": "train",
+    "data_path": "../../data/S0348",
+    "scene_png": "../../data/S0348/visualization/scene.png",
+    "viewer": "../../data/S0348/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0012",
+    "family_id": 7,
+    "split": "train",
+    "data_path": "../../data/S0012",
+    "scene_png": "../../data/S0012/visualization/scene.png",
+    "viewer": "../../data/S0012/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0169",
+    "family_id": 8,
+    "split": "test",
+    "data_path": "../../data/S0169",
+    "scene_png": "../../data/S0169/visualization/scene.png",
+    "viewer": "../../data/S0169/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0328",
+    "family_id": 9,
+    "split": "train",
+    "data_path": "../../data/S0328",
+    "scene_png": "../../data/S0328/visualization/scene.png",
+    "viewer": "../../data/S0328/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0296",
+    "family_id": 10,
+    "split": "validation",
+    "data_path": "../../data/S0296",
+    "scene_png": "../../data/S0296/visualization/scene.png",
+    "viewer": "../../data/S0296/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0092",
+    "family_id": 11,
+    "split": "train",
+    "data_path": "../../data/S0092",
+    "scene_png": "../../data/S0092/visualization/scene.png",
+    "viewer": "../../data/S0092/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0035",
+    "family_id": 12,
+    "split": "train",
+    "data_path": "../../data/S0035",
+    "scene_png": "../../data/S0035/visualization/scene.png",
+    "viewer": "../../data/S0035/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0112",
+    "family_id": 13,
+    "split": "test",
+    "data_path": "../../data/S0112",
+    "scene_png": "../../data/S0112/visualization/scene.png",
+    "viewer": "../../data/S0112/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0286",
+    "family_id": 14,
+    "split": "train",
+    "data_path": "../../data/S0286",
+    "scene_png": "../../data/S0286/visualization/scene.png",
+    "viewer": "../../data/S0286/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0289",
+    "family_id": 15,
+    "split": "test",
+    "data_path": "../../data/S0289",
+    "scene_png": "../../data/S0289/visualization/scene.png",
+    "viewer": "../../data/S0289/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0025",
+    "family_id": 16,
+    "split": "train",
+    "data_path": "../../data/S0025",
+    "scene_png": "../../data/S0025/visualization/scene.png",
+    "viewer": "../../data/S0025/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0067",
+    "family_id": 17,
+    "split": "train",
+    "data_path": "../../data/S0067",
+    "scene_png": "../../data/S0067/visualization/scene.png",
+    "viewer": "../../data/S0067/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0220",
+    "family_id": 18,
+    "split": "train",
+    "data_path": "../../data/S0220",
+    "scene_png": "../../data/S0220/visualization/scene.png",
+    "viewer": "../../data/S0220/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0073",
+    "family_id": 19,
+    "split": "train",
+    "data_path": "../../data/S0073",
+    "scene_png": "../../data/S0073/visualization/scene.png",
+    "viewer": "../../data/S0073/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0248",
+    "family_id": 20,
+    "split": "test",
+    "data_path": "../../data/S0248",
+    "scene_png": "../../data/S0248/visualization/scene.png",
+    "viewer": "../../data/S0248/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0074",
+    "family_id": 21,
+    "split": "validation",
+    "data_path": "../../data/S0074",
+    "scene_png": "../../data/S0074/visualization/scene.png",
+    "viewer": "../../data/S0074/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0174",
+    "family_id": 22,
+    "split": "train",
+    "data_path": "../../data/S0174",
+    "scene_png": "../../data/S0174/visualization/scene.png",
+    "viewer": "../../data/S0174/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0282",
+    "family_id": 23,
+    "split": "test",
+    "data_path": "../../data/S0282",
+    "scene_png": "../../data/S0282/visualization/scene.png",
+    "viewer": "../../data/S0282/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0245",
+    "family_id": 24,
+    "split": "train",
+    "data_path": "../../data/S0245",
+    "scene_png": "../../data/S0245/visualization/scene.png",
+    "viewer": "../../data/S0245/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0032",
+    "family_id": 25,
+    "split": "test",
+    "data_path": "../../data/S0032",
+    "scene_png": "../../data/S0032/visualization/scene.png",
+    "viewer": "../../data/S0032/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0040",
+    "family_id": 26,
+    "split": "train",
+    "data_path": "../../data/S0040",
+    "scene_png": "../../data/S0040/visualization/scene.png",
+    "viewer": "../../data/S0040/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0353",
+    "family_id": 27,
+    "split": "validation",
+    "data_path": "../../data/S0353",
+    "scene_png": "../../data/S0353/visualization/scene.png",
+    "viewer": "../../data/S0353/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0041",
+    "family_id": 28,
+    "split": "train",
+    "data_path": "../../data/S0041",
+    "scene_png": "../../data/S0041/visualization/scene.png",
+    "viewer": "../../data/S0041/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0370",
+    "family_id": 29,
+    "split": "train",
+    "data_path": "../../data/S0370",
+    "scene_png": "../../data/S0370/visualization/scene.png",
+    "viewer": "../../data/S0370/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0216",
+    "family_id": 30,
+    "split": "train",
+    "data_path": "../../data/S0216",
+    "scene_png": "../../data/S0216/visualization/scene.png",
+    "viewer": "../../data/S0216/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0357",
+    "family_id": 31,
+    "split": "test",
+    "data_path": "../../data/S0357",
+    "scene_png": "../../data/S0357/visualization/scene.png",
+    "viewer": "../../data/S0357/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0333",
+    "family_id": 32,
+    "split": "test",
+    "data_path": "../../data/S0333",
+    "scene_png": "../../data/S0333/visualization/scene.png",
+    "viewer": "../../data/S0333/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0036",
+    "family_id": 33,
+    "split": "train",
+    "data_path": "../../data/S0036",
+    "scene_png": "../../data/S0036/visualization/scene.png",
+    "viewer": "../../data/S0036/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0006",
+    "family_id": 34,
+    "split": "train",
+    "data_path": "../../data/S0006",
+    "scene_png": "../../data/S0006/visualization/scene.png",
+    "viewer": "../../data/S0006/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0235",
+    "family_id": 35,
+    "split": "train",
+    "data_path": "../../data/S0235",
+    "scene_png": "../../data/S0235/visualization/scene.png",
+    "viewer": "../../data/S0235/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0349",
+    "family_id": 36,
+    "split": "test",
+    "data_path": "../../data/S0349",
+    "scene_png": "../../data/S0349/visualization/scene.png",
+    "viewer": "../../data/S0349/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0226",
+    "family_id": 37,
+    "split": "train",
+    "data_path": "../../data/S0226",
+    "scene_png": "../../data/S0226/visualization/scene.png",
+    "viewer": "../../data/S0226/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0237",
+    "family_id": 38,
+    "split": "train",
+    "data_path": "../../data/S0237",
+    "scene_png": "../../data/S0237/visualization/scene.png",
+    "viewer": "../../data/S0237/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0095",
+    "family_id": 39,
+    "split": "train",
+    "data_path": "../../data/S0095",
+    "scene_png": "../../data/S0095/visualization/scene.png",
+    "viewer": "../../data/S0095/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0386",
+    "family_id": 40,
+    "split": "train",
+    "data_path": "../../data/S0386",
+    "scene_png": "../../data/S0386/visualization/scene.png",
+    "viewer": "../../data/S0386/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0389",
+    "family_id": 41,
+    "split": "train",
+    "data_path": "../../data/S0389",
+    "scene_png": "../../data/S0389/visualization/scene.png",
+    "viewer": "../../data/S0389/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0187",
+    "family_id": 42,
+    "split": "validation",
+    "data_path": "../../data/S0187",
+    "scene_png": "../../data/S0187/visualization/scene.png",
+    "viewer": "../../data/S0187/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0058",
+    "family_id": 43,
+    "split": "train",
+    "data_path": "../../data/S0058",
+    "scene_png": "../../data/S0058/visualization/scene.png",
+    "viewer": "../../data/S0058/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0077",
+    "family_id": 44,
+    "split": "train",
+    "data_path": "../../data/S0077",
+    "scene_png": "../../data/S0077/visualization/scene.png",
+    "viewer": "../../data/S0077/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0060",
+    "family_id": 45,
+    "split": "train",
+    "data_path": "../../data/S0060",
+    "scene_png": "../../data/S0060/visualization/scene.png",
+    "viewer": "../../data/S0060/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0044",
+    "family_id": 46,
+    "split": "train",
+    "data_path": "../../data/S0044",
+    "scene_png": "../../data/S0044/visualization/scene.png",
+    "viewer": "../../data/S0044/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0088",
+    "family_id": 47,
+    "split": "train",
+    "data_path": "../../data/S0088",
+    "scene_png": "../../data/S0088/visualization/scene.png",
+    "viewer": "../../data/S0088/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0082",
+    "family_id": 48,
+    "split": "validation",
+    "data_path": "../../data/S0082",
+    "scene_png": "../../data/S0082/visualization/scene.png",
+    "viewer": "../../data/S0082/visualization/viewer.html"
+  },
+  {
+    "sequence_id": "S0327",
+    "family_id": 49,
+    "split": "train",
+    "data_path": "../../data/S0327",
+    "scene_png": "../../data/S0327/visualization/scene.png",
+    "viewer": "../../data/S0327/visualization/viewer.html"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "address_space_bytes": 2147483648,
+  "admission": {
+    "basis_atol": 1e-10,
+    "center_s": 60.0,
+    "covariance_provenance_rtol": 1e-08,
+    "covariance_symmetry_rtol": 1.7763568394002505e-15,
+    "duration_s": 32.0,
+    "f0_threshold": 5.0,
+    "k": 2,
+    "maximum_complete_tracks_per_side": 8,
+    "minimum_complete_tracks_per_side": 3,
+    "missing_observation_policy": "exclude_incomplete_tracks_without_imputation",
+    "public_graph_policy": "cartesian_complete_original_two_epoch_tracks_if_scene_admitted",
+    "sync_tolerance_s": 0.05,
+    "target_tolerance_s": 1.0,
+    "version": "v4-partial-public-admission-v1"
+  },
+  "solver": {
+    "confirmation_policy": "candidate_only",
+    "max_branches_per_root": 4,
+    "max_complete_tracks_per_side": 8,
+    "max_roots_per_seed": 10,
+    "max_seeds": 512,
+    "method": "v4-partial-unknown-train-v1",
+    "min_bearing_span": 1e-06,
+    "min_design_ratio": 1e-08,
+    "min_parallax_sine": 0.0001,
+    "min_pose_jacobian": 1e-06,
+    "min_pose_jacobian_ratio": 1e-06,
+    "objective": "objective_v2_two_epoch_edges_plus_unmatched_penalties",
+    "penalty_per_complete_track": 4.5,
+    "penalty_rule": "constant_both_sides_from_gate_B1_not_calibrated",
+    "refinement": "none",
+    "reused_core": "v4-partial-unknown-synthetic-v1",
+    "rival_gap": 1e-06,
+    "seed_edges": 3,
+    "seed_order": "sha256_ascii_tuple_then_lexicographic",
+    "seed_rng": 20261120,
+    "solver_wall_s": 20.0,
+    "variance_floor": 1e-24
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "conclusion": "A threshold on full-fit edge residual is contradicted by the known-correct S8815 edge carrying 68.6% of J, versus 42.1% for the largest S4939 edge. Leave-one-edge-out values are unstable for S4939 and do not identify a unique suspect. Do not add either rule or tune a cutoff from these scenes. A future test would need a separately registered hypothesis and a new unopened cohort.",
+  "date": "2026-12-04",
+  "inputs": {
+    "evaluation_lock_sha256": "1f1d4eebd18772b3e2d3ff1fa6f4dec15a85b0c242b3549fbb334ee4042e3296",
+    "locked_source_hashes_verified": true,
+    "prediction_lock_sha256": "8c87611f578b0da43655c954ae804456af599cbd626088244dea4acdc8bec1af",
+    "public_input_and_prediction_hashes_verified": true,
+    "run_id": "20261204_v4_project_subset_q_gate_validation_v1",
+    "scenes": [
+      "S4939",
+      "S8815"
+    ],
+    "truth_archive_or_lineage_read_during_this_diagnostic": false
+  },
+  "kind": "v4_q_gate_edge_residual_diagnostic_postlock_exploratory_v1",
+  "method": {
+    "full_fit_edge_residual": "objective_v2 signed whitened residuals grouped by A/B track pair over the two selected epochs; pose and mapping are the frozen candidate.",
+    "leave_one_edge_out": "For each predicted edge, remove it, locally refit on remaining edges, then evaluate the omitted pair. Exploratory only; 3 local starts based on frozen pose, max_nfev=250.",
+    "limitation": "Leave-one-edge-out fit quality is not uniform; S4939 has nonconverged fits, so its held-out values are unstable."
+  },
+  "scenes": [
+    {
+      "J": 44.16408955833575,
+      "aggregate_score": {
+        "FN": 2,
+        "FP": 1,
+        "TP": 4
+      },
+      "batch": "20261124_v4_fresh_dev_cl_v1",
+      "full_fit_edges": [
+        {
+          "A": 2,
+          "B": 4,
+          "J_contribution": 18.609619607883793,
+          "edge_rms": 3.0503786328818094,
+          "share_J": 0.42137446495535164,
+          "white_by_epoch": [
+            3.3100888517061384,
+            -2.7663932116918106
+          ]
+        },
+        {
+          "A": 3,
+          "B": 0,
+          "J_contribution": 11.523220804077173,
+          "edge_rms": 2.4003354769778715,
+          "share_J": 0.26091833703163764,
+          "white_by_epoch": [
+            -1.8804186487381995,
+            2.8261717056036733
+          ]
+        },
+        {
+          "A": 4,
+          "B": 3,
+          "J_contribution": 9.832006004198725,
+          "edge_rms": 2.2172061253071087,
+          "share_J": 0.22262444675128756,
+          "white_by_epoch": [
+            2.5289777460681004,
+            -1.853719926011218
+          ]
+        },
+        {
+          "A": 1,
+          "B": 2,
+          "J_contribution": 3.733372770419381,
+          "edge_rms": 1.36626731835673,
+          "share_J": 0.08453412733637478,
+          "white_by_epoch": [
+            1.0909819496194693,
+            -1.5947197735100305
+          ]
+        },
+        {
+          "A": 0,
+          "B": 1,
+          "J_contribution": 0.465870371756685,
+          "edge_rms": 0.48263359381454424,
+          "share_J": 0.01054862392535744,
+          "white_by_epoch": [
+            0.6104076390971406,
+            0.30540609995306245
+          ]
+        }
+      ],
+      "full_fit_max_edge_J_share": 0.42137446495535164,
+      "full_fit_max_to_median_edge_J": 1.8927591785375861,
+      "id": "S4939",
+      "leave_one_edge_out": [
+        {
+          "A": 2,
+          "B": 4,
+          "fit_success": true,
+          "heldout_norm": 219.53653844999846,
+          "nfev": 63,
+          "training_J": 15.49602698965139
+        },
+        {
+          "A": 3,
+          "B": 0,
+          "fit_success": false,
+          "heldout_norm": 129.01577736725818,
+          "nfev": 250,
+          "training_J": 15.602349036670637
+        },
+        {
+          "A": 4,
+          "B": 3,
+          "fit_success": true,
+          "heldout_norm": 36.7762125611353,
+          "nfev": 124,
+          "training_J": 19.55078542042179
+        },
+        {
+          "A": 1,
+          "B": 2,
+          "fit_success": true,
+          "heldout_norm": 30.91567364620462,
+          "nfev": 123,
+          "training_J": 31.51319407838415
+        },
+        {
+          "A": 0,
+          "B": 1,
+          "fit_success": false,
+          "heldout_norm": 9.256846607869223,
+          "nfev": 250,
+          "training_J": 35.14757846991253
+        }
+      ],
+      "n_edges": 5,
+      "q": 8.832817911667071
+    },
+    {
+      "J": 56.592382515797496,
+      "aggregate_score": {
+        "FN": 1,
+        "FP": 0,
+        "TP": 7
+      },
+      "batch": "20261124_v4_fresh_dev_cl_v1",
+      "full_fit_edges": [
+        {
+          "A": 3,
+          "B": 1,
+          "J_contribution": 38.82745006234391,
+          "edge_rms": 4.406100887538999,
+          "share_J": 0.6860896879806606,
+          "white_by_epoch": [
+            3.5094872831131125,
+            -5.148878428552305
+          ]
+        },
+        {
+          "A": 2,
+          "B": 0,
+          "J_contribution": 8.97743257526254,
+          "edge_rms": 2.1186590777261145,
+          "share_J": 0.15863323253367087,
+          "white_by_epoch": [
+            -1.690745320899467,
+            2.473623422253092
+          ]
+        },
+        {
+          "A": 0,
+          "B": 2,
+          "J_contribution": 2.3670580379692474,
+          "edge_rms": 1.087901199091461,
+          "share_J": 0.04182644258365697,
+          "white_by_epoch": [
+            -0.5185460187043824,
+            1.4485054588972324
+          ]
+        },
+        {
+          "A": 5,
+          "B": 5,
+          "J_contribution": 2.292171496880025,
+          "edge_rms": 1.070553944666037,
+          "share_J": 0.04050318072825935,
+          "white_by_epoch": [
+            1.1618067889623265,
+            -0.9707607748570566
+          ]
+        },
+        {
+          "A": 1,
+          "B": 3,
+          "J_contribution": 2.0083466849841676,
+          "edge_rms": 1.00208449867873,
+          "share_J": 0.03548793310519555,
+          "white_by_epoch": [
+            1.2375522821561775,
+            -0.6905150497376612
+          ]
+        },
+        {
+          "A": 6,
+          "B": 7,
+          "J_contribution": 1.5199230830739023,
+          "edge_rms": 0.8717577309877734,
+          "share_J": 0.026857379306299625,
+          "white_by_epoch": [
+            -1.1370424702813207,
+            -0.47650551292766197
+          ]
+        },
+        {
+          "A": 4,
+          "B": 4,
+          "J_contribution": 0.6000005752837057,
+          "edge_rms": 0.5477228200849886,
+          "share_J": 0.010602143762303097,
+          "white_by_epoch": [
+            0.4932700555353241,
+            -0.597231301587487
+          ]
+        }
+      ],
+      "full_fit_max_edge_J_share": 0.6860896879806606,
+      "full_fit_max_to_median_edge_J": 16.939155780967372,
+      "id": "S8815",
+      "leave_one_edge_out": [
+        {
+          "A": 3,
+          "B": 1,
+          "fit_success": true,
+          "heldout_norm": 7.131576860782498,
+          "nfev": 18,
+          "training_J": 16.442997089318794
+        },
+        {
+          "A": 2,
+          "B": 0,
+          "fit_success": true,
+          "heldout_norm": 3.0496578559035417,
+          "nfev": 32,
+          "training_J": 47.54568239939396
+        },
+        {
+          "A": 6,
+          "B": 7,
+          "fit_success": true,
+          "heldout_norm": 2.0087914891527268,
+          "nfev": 71,
+          "training_J": 54.146394816355354
+        },
+        {
+          "A": 0,
+          "B": 2,
+          "fit_success": true,
+          "heldout_norm": 1.882863749697324,
+          "nfev": 24,
+          "training_J": 53.82155964582765
+        },
+        {
+          "A": 1,
+          "B": 3,
+          "fit_success": true,
+          "heldout_norm": 1.7137874312822803,
+          "nfev": 15,
+          "training_J": 54.34907116856193
+        },
+        {
+          "A": 5,
+          "B": 5,
+          "fit_success": true,
+          "heldout_norm": 1.6455372522536444,
+          "nfev": 24,
+          "training_J": 54.208878100448
+        },
+        {
+          "A": 4,
+          "B": 4,
+          "fit_success": true,
+          "heldout_norm": 0.7820762358899545,
+          "nfev": 18,
+          "training_J": 55.989627560884685
+        }
+      ],
+      "n_edges": 7,
+      "q": 6.288042501754988
+    }
+  ],
+  "scope": "Two locked development scenes only; diagnostic hypothesis generation, not independent validation."
+}

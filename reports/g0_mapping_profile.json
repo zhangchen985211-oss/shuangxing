@@ -1,0 +1,23 @@
+{
+  "scene_id": "061f0a8a68cf59d3",
+  "input_hash": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+  "mapping_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mapping_selection": "identity column tuple, no truth consulted",
+  "purpose": "developer cost profile only, not an association accuracy experiment",
+  "five_point_subsets": 16,
+  "max_nfev": 200,
+  "pose_seed_count": 252,
+  "five_point_root_count": 62,
+  "seed_elapsed_s": 0.08400908950716257,
+  "profiled_full_mapping_elapsed_s": 3.1973076295107603,
+  "fit_count": 252,
+  "nfev_total": 3212,
+  "completed": true,
+  "profile_overhead_included": true
+}

@@ -1,0 +1,63 @@
+{
+  "run_id": "20261119_v4_f0_tracking_v1",
+  "date": "2026-11-19",
+  "status": "TRAIN_ONLY_F0_MONOCULAR_TRACKING_VALIDATED",
+  "usage_status": "development",
+  "new_sequence_worker_invocations": 12,
+  "completed_sequence_workers": 12,
+  "sequence_denominator": 12,
+  "primary_duration_s": 32,
+  "primary_exposure_range_s": [44, 76],
+  "frames_per_camera_per_sequence": 17,
+  "processed_frames": 408,
+  "frames_identical_to_frozen_smoke": 72,
+  "valid_locations_by_threshold": {"4": 2753, "5": 2753, "6": 2753},
+  "thresholds_yield_identical_tracking_and_handoffs": true,
+  "counts_per_threshold_over_both_cameras": {
+    "tracks": 173,
+    "stable_tracks": 166,
+    "miss_events": 13,
+    "reconnect_events": 3,
+    "break_events": 11,
+    "breaks_by_reason": {"ambiguous_assignment": 6, "suspected_merge": 3, "miss_limit": 2}
+  },
+  "handoff_per_threshold_and_k": {"complete_public_tracks": 7, "inapplicable": 5},
+  "handoff_reasons_per_threshold_and_k_nonexclusive": {
+    "TRACK_COUNT_MISMATCH": 5,
+    "MISSING_OBSERVATION": 3,
+    "N_UNSUPPORTED": 2
+  },
+  "handoff_scope": "observed_cardinality_and_raw_pair_completeness_only_not_shared_identity_or_geometric_quality",
+  "worker_wall_seconds_range_rounded": [50.829, 50.979],
+  "tracking_seconds_range_rounded": [0.084, 0.143],
+  "worker_wall_scope": "isolated_launch_to_exit_only_excludes_host_audit_and_downstream_stages",
+  "diagnostic_timeout_seconds": 90,
+  "max_parallel_workers": 4,
+  "os_isolation": "bwrap_unshare_all_mount_and_namespace_receipts_verified",
+  "read_only_replay": {
+    "sequences_verified": 12,
+    "tracking_recomputed_from_stored_localizations": true,
+    "detector_rerun": false,
+    "registration_and_run_tree_sha256_unchanged": "cb429a287dc3d715a1b1c8db07fbdb11610194aa75026254dc0e6597c4b871b8"
+  },
+  "tests": {"focused_passed_before_registration": 20, "full_passed": 869, "full_elapsed_s": 59.93},
+  "scope": {
+    "tracking": true,
+    "tracklet_batch": false,
+    "cross_camera_association": false,
+    "threshold_selection": false,
+    "truth_scoring": false,
+    "validation_test_images": false,
+    "calibration": false,
+    "formal_test": false,
+    "new_v3_dev_solves": 0
+  },
+  "artifact_sha256": {
+    "reports/20261119_v4_f0_tracking_v1_registration.json": "d9c884d642c147514276e6b097181285dd6b81df8662465226aa988d49a5fab9",
+    "runs/20261119_v4_f0_tracking_v1/audit.json": "1ce5f6b29cb5344038d955417d13cccb442d77fd6a63cf66b1c56a541f053926",
+    "runs/20261119_v4_f0_tracking_v1/config.json": "af2b1af1d5940937f8b6564c6d39b5f63312ad01beb14f1557655c029c1dac5f",
+    "runs/20261119_v4_f0_tracking_v1/launch.json": "7a3253ecfd14f209e41c4842a5eb9bb054f42e4b77b89e42a1ee9db81ec33510",
+    "runs/logs/20261119_v4_f0_tracking_verify.log": "b0bd0dce4f1a37ed93cef5642fe5a4e2910cf5a96f7ad8e62b9720132f8223d0",
+    "runs/logs/20261119_v4_f0_tracking_full_tests.log": "2c87364bbcacfaa91e9156a9cae8d1c58936ee6520dac4a1bbbf4bc71a663e35"
+  }
+}

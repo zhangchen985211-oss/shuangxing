@@ -1,0 +1,28 @@
+{
+  "batch_id": "20261201_v4_c_ua_frontend_coverage_probe_v1",
+  "candidate_or_prediction_output": false,
+  "completed_worker_tasks": 0,
+  "decision": "STOP_V1_VALIDATOR_RUNTIME_RECEIPT_SCHEMA_MISMATCH_BEFORE_ROSTER_SCAN",
+  "frontend": "C",
+  "independent_public_smoke_crosscheck": {
+    "admission_digest_match": true,
+    "admitted_match": true,
+    "fixed_scene": "S8878",
+    "raw_batch_match": true,
+    "reference": "20261201_v4_c_ua_factorial_dispatch_receipt_smoke_v2/FC_SC",
+    "tracking_frames_match": true
+  },
+  "kind": "v4_c_ua_frontend_coverage_probe_failed_attempt_diagnostic_v1",
+  "payload_sha256": "bdb9e1cdfdd33883487625493ee726bcff0ca1d2aae63bfbaddd5ec916e298c0",
+  "preservation": "The v1 registration, frozen app snapshot, launch file, worker payload, logs and terminal are preserved; no in-place repair or rerun.",
+  "registered_task_count": 96,
+  "registration_sha256": "6b06c261d5c8e679ae08e9e4701352f68e46e190926e0e7c541702f02d9b47a4",
+  "root_cause": "Worker reported numpy/scipy/threadpoolctl/opencv but omitted Pillow; host registration required the full runtime package map including Pillow 13.0.0. This is a harness receipt mismatch, not an algorithm failure.",
+  "scene": "S8878",
+  "scoring_performed": false,
+  "solver_invoked": false,
+  "terminal_sha256": "950b6ee98f8ed4f4fa9457cb30942d6d718aec506f3dbac2e017e082520a572d",
+  "truth_opened": false,
+  "validated_worker_results": 0,
+  "worker_returncode": 0
+}

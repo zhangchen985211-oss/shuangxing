@@ -1,0 +1,136 @@
+{
+  "run_id": "20261122_f16_native_epoch_isolated_v3",
+  "status": "passed_native_v2_isolated_replay_no_interval_improvement",
+  "recorded_at": "2026-11-22T15:09:23.883292+08:00",
+  "registration_sha256": "2489a764323ab5a2ea06b353c5009908a980a71cff811b763c70d05aebf7ccde",
+  "run_report_sha256": "4255c61591fd776db3ec1267eefe0a5b41991e47a0262abc96dbf983b7e06b4e",
+  "registered_source_count": 92,
+  "source_hash_mismatches": 0,
+  "input_hash_mismatches": 0,
+  "independent_host_replay_cases": 3,
+  "fixed_dev_parents": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "new_dev_parents": 0,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "formal_reference_admitted": false,
+  "pilot32_eligible": false,
+  "v1_native_intervals": {
+    "061f0a8a68cf59d3": [
+      0,
+      5
+    ],
+    "3f07a7f2ce955a86": [
+      0,
+      7
+    ],
+    "6a5cd909e1b1bc3f": [
+      0,
+      6
+    ]
+  },
+  "cases": {
+    "061f0a8a68cf59d3": {
+      "input_sha256": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+      "search_sha256": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+      "interval": [
+        1,
+        5
+      ],
+      "state": "candidate_match",
+      "counts": {
+        "probe": 12,
+        "rotate": 3,
+        "sphere": 4,
+        "seed": 2
+      },
+      "frontier_cells": 44,
+      "unchecked_cells": 32,
+      "logical_stop": "pose_budget",
+      "elapsed_seconds": 0.779689627,
+      "receipts": {
+        "search": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_search",
+          "returncode": 0,
+          "elapsed_seconds": 0.524498635
+        },
+        "verify": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_verify",
+          "returncode": 0,
+          "elapsed_seconds": 0.2768226
+        }
+      }
+    },
+    "3f07a7f2ce955a86": {
+      "input_sha256": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+      "search_sha256": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+      "interval": [
+        1,
+        7
+      ],
+      "state": "candidate_match",
+      "counts": {
+        "probe": 12,
+        "rotate": 3,
+        "sphere": 4,
+        "seed": 2
+      },
+      "frontier_cells": 44,
+      "unchecked_cells": 32,
+      "logical_stop": "pose_budget",
+      "elapsed_seconds": 0.799821677,
+      "receipts": {
+        "search": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_search",
+          "returncode": 0,
+          "elapsed_seconds": 0.542868522
+        },
+        "verify": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_verify",
+          "returncode": 0,
+          "elapsed_seconds": 0.279658501
+        }
+      }
+    },
+    "6a5cd909e1b1bc3f": {
+      "input_sha256": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379",
+      "search_sha256": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55",
+      "interval": [
+        1,
+        6
+      ],
+      "state": "candidate_match",
+      "counts": {
+        "probe": 12,
+        "rotate": 3,
+        "sphere": 4,
+        "seed": 2
+      },
+      "frontier_cells": 44,
+      "unchecked_cells": 32,
+      "logical_stop": "pose_budget",
+      "elapsed_seconds": 0.774279791,
+      "receipts": {
+        "search": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_search",
+          "returncode": 0,
+          "elapsed_seconds": 0.518019461
+        },
+        "verify": {
+          "unit": "20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_verify",
+          "returncode": 0,
+          "elapsed_seconds": 0.278498994
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "lower_bound": "two independently replayed fixed-pose anchors restore the previously observed partial-match lower bound",
+    "global_upper": "unchanged at N; 32 of 44 product cells remain unchecked",
+    "scheduler": "outer coverage reaches rotation depth 2, splits one S2 root per active rotation, then balances cell probes",
+    "formal_status": "prototype only; no full matching witness, no identity competition search, no formal reference admission"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "run_id": "20261119_f16_coverage_v1",
+  "scope": "one artificial fixture, product partition and recovery only",
+  "contract": {
+    "schema": "f16-artificial-product-coverage-v1",
+    "input_sha256": "d020b6539056ca464de795ab84b99509d20911003136431274dcdd9b8780e8e3",
+    "sources": {
+      "baselines/f16_coverage.py": "6a98d0bdf948621cc3ffbabbfb593f1a6d086ef6984f59e02d63c794c41d0c1f",
+      "evaluation/f16_coverage_replay.py": "104c967957a825a4ef3517c9a313c5e4dbe7ad5a1acf855750a80e5e18a129d4",
+      "evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+      "evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+      "evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+      "evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+      "utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208"
+    },
+    "rotation": "r=pi*x; closed cube [-1,1]^3; bisect longest side, first axis on ties",
+    "sphere": "closed octahedron octants; four children using normalized unit endpoint sums",
+    "schedule": "breadth-first by root and path, rotation at even depth, sphere at odd depth",
+    "scope": "structure_and_recovery_only_no_pose_search_or_pruning",
+    "operation_budget": 94,
+    "node_budget": 256
+  },
+  "files": {
+    "configs/f16_artificial_coverage.json": "d020b6539056ca464de795ab84b99509d20911003136431274dcdd9b8780e8e3",
+    "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+    "dualstar_assoc/tests/test_f16_coverage.py": "66c321dbf90d3a37e79c13b78378719d91f41f4cfef05b38e7ac309585121922",
+    "scripts/audit_f16_coverage.py": "a92c887c6110ce2e94da6eedce7cbe767ae653859ea592f2059c8d5c0c77d497"
+  },
+  "pause_after": 31,
+  "crash_points": {
+    "after_reservation": 9,
+    "after_split_commit": 9,
+    "after_ledger_write": 94
+  },
+  "resource_scope": "logical split/node caps; process interruptions; no production wall time claim",
+  "registered_at": "2026-11-19T11:15:23.114256+08:00"
+}

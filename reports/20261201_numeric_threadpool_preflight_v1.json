@@ -1,0 +1,449 @@
+{
+  "case_expectations_met": true,
+  "cases": {
+    "candidate_one_thread": {
+      "args": [
+        "-I",
+        "-B",
+        "env/numeric_threadpool_preflight_20261201.py",
+        "--wheel",
+        "threadpoolctl-3.6.0-py3-none-any.whl"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stdout": {
+        "issues": [],
+        "mapped_libraries": [
+          {
+            "getters": {
+              "omp_get_max_threads": 1
+            },
+            "path": "/runtime/lib/libgomp.so.1.0.0"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads": 1
+            },
+            "path": "/runtime/lib/libopenblasp-r0.3.21.so"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads64_": 1
+            },
+            "path": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so"
+          }
+        ],
+        "mounts": {
+          "/": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/numeric_threadpool_preflight.py": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/runtime": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/threadpoolctl-3.6.0-py3-none-any.whl": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/tmp": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ]
+        },
+        "opencv_threads": 1,
+        "packages": {
+          "cv2": "4.6.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "sklearn": "1.3.0"
+        },
+        "profile": "numeric",
+        "python_version": "3.11.5",
+        "scanner_module": "/threadpoolctl-3.6.0-py3-none-any.whl/threadpoolctl.py",
+        "scanner_report": [
+          {
+            "architecture": "Prescott",
+            "filepath": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libopenblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.23.dev"
+          },
+          {
+            "architecture": "Prescott",
+            "filepath": "/runtime/lib/libopenblasp-r0.3.21.so",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libopenblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.21"
+          },
+          {
+            "filepath": "/runtime/lib/libgomp.so.1.0.0",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libgomp",
+            "user_api": "openmp",
+            "version": null
+          }
+        ],
+        "scanner_version": "3.6.0",
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "verified": true
+      }
+    },
+    "candidate_two_threads": {
+      "args": [
+        "-I",
+        "-B",
+        "env/numeric_threadpool_preflight_20261201.py",
+        "--wheel",
+        "threadpoolctl-3.6.0-py3-none-any.whl",
+        "--threads",
+        "2"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stdout": {
+        "issues": [
+          "expected one thread: /runtime/lib/libgomp.so.1.0.0: omp_get_max_threads=2",
+          "expected one thread: /runtime/lib/libopenblasp-r0.3.21.so: openblas_get_num_threads=2",
+          "expected one thread: /runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so: openblas_get_num_threads64_=2"
+        ],
+        "mapped_libraries": [
+          {
+            "getters": {
+              "omp_get_max_threads": 2
+            },
+            "path": "/runtime/lib/libgomp.so.1.0.0"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads": 2
+            },
+            "path": "/runtime/lib/libopenblasp-r0.3.21.so"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads64_": 2
+            },
+            "path": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so"
+          }
+        ],
+        "mounts": {
+          "/": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/numeric_threadpool_preflight.py": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/runtime": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/threadpoolctl-3.6.0-py3-none-any.whl": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/tmp": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ]
+        },
+        "opencv_threads": 1,
+        "packages": {
+          "cv2": "4.6.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "sklearn": "1.3.0"
+        },
+        "profile": "numeric",
+        "python_version": "3.11.5",
+        "scanner_module": "/threadpoolctl-3.6.0-py3-none-any.whl/threadpoolctl.py",
+        "scanner_report": [
+          {
+            "architecture": "Prescott",
+            "filepath": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+            "internal_api": "openblas",
+            "num_threads": 2,
+            "prefix": "libopenblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.23.dev"
+          },
+          {
+            "architecture": "Prescott",
+            "filepath": "/runtime/lib/libopenblasp-r0.3.21.so",
+            "internal_api": "openblas",
+            "num_threads": 2,
+            "prefix": "libopenblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.21"
+          },
+          {
+            "filepath": "/runtime/lib/libgomp.so.1.0.0",
+            "internal_api": "openmp",
+            "num_threads": 2,
+            "prefix": "libgomp",
+            "user_api": "openmp",
+            "version": null
+          }
+        ],
+        "scanner_version": "3.6.0",
+        "thread_environment": {
+          "MKL_NUM_THREADS": "2",
+          "NUMEXPR_NUM_THREADS": "2",
+          "OMP_NUM_THREADS": "2",
+          "OPENBLAS_NUM_THREADS": "2"
+        },
+        "verified": false
+      }
+    },
+    "legacy_numeric": {
+      "args": [
+        "-I",
+        "-B",
+        "env/numeric_threadpool_preflight_20261201.py"
+      ],
+      "exit_code": 1,
+      "stderr": "Exception ignored on calling ctypes callback function: <function _ThreadpoolInfo._find_modules_with_dl_iterate_phdr.<locals>.match_module_callback at 0x7d1b79d3b880>\nTraceback (most recent call last):\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 400, in match_module_callback\n    self._make_module_from_path(filepath)\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 515, in _make_module_from_path\n    module = module_class(filepath, prefix, user_api, internal_api)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 606, in __init__\n    self.version = self.get_version()\n                   ^^^^^^^^^^^^^^^^^^\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 646, in get_version\n    config = get_config().split()\n             ^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'split'\n",
+      "stderr_bytes": 958,
+      "stdout": {
+        "issues": [
+          "scanner emitted stderr",
+          "mapped library missing from scanner: /runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "scanner and direct getter differ: /runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so: openblas_get_num_threads64_=1"
+        ],
+        "mapped_libraries": [
+          {
+            "getters": {
+              "omp_get_max_threads": 1
+            },
+            "path": "/runtime/lib/libgomp.so.1.0.0"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads": 1
+            },
+            "path": "/runtime/lib/libopenblasp-r0.3.21.so"
+          },
+          {
+            "getters": {
+              "openblas_get_num_threads64_": 1
+            },
+            "path": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so"
+          }
+        ],
+        "mounts": {
+          "/": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/numeric_threadpool_preflight.py": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/runtime": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/tmp": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ]
+        },
+        "opencv_threads": 1,
+        "packages": {
+          "cv2": "4.6.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "sklearn": "1.3.0"
+        },
+        "profile": "numeric",
+        "python_version": "3.11.5",
+        "scanner_module": "/runtime/lib/python3.11/site-packages/threadpoolctl.py",
+        "scanner_report": [
+          {
+            "architecture": "Prescott",
+            "filepath": "/runtime/lib/libopenblasp-r0.3.21.so",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "prefix": "libopenblas",
+            "threading_layer": "pthreads",
+            "user_api": "blas",
+            "version": "0.3.21"
+          },
+          {
+            "filepath": "/runtime/lib/libgomp.so.1.0.0",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libgomp",
+            "user_api": "openmp",
+            "version": null
+          }
+        ],
+        "scanner_version": "2.2.0",
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "verified": false
+      }
+    },
+    "legacy_numpy_only": {
+      "args": [
+        "-I",
+        "-B",
+        "env/numeric_threadpool_preflight_20261201.py",
+        "--profile",
+        "numpy"
+      ],
+      "exit_code": 1,
+      "stderr": "Exception ignored on calling ctypes callback function: <function _ThreadpoolInfo._find_modules_with_dl_iterate_phdr.<locals>.match_module_callback at 0x76109cf3b880>\nTraceback (most recent call last):\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 400, in match_module_callback\n    self._make_module_from_path(filepath)\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 515, in _make_module_from_path\n    module = module_class(filepath, prefix, user_api, internal_api)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 606, in __init__\n    self.version = self.get_version()\n                   ^^^^^^^^^^^^^^^^^^\n  File \"/runtime/lib/python3.11/site-packages/threadpoolctl.py\", line 646, in get_version\n    config = get_config().split()\n             ^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'split'\n",
+      "stderr_bytes": 958,
+      "stdout": {
+        "issues": [
+          "scanner emitted stderr",
+          "mapped library missing from scanner: /runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "scanner and direct getter differ: /runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so: openblas_get_num_threads64_=1"
+        ],
+        "mapped_libraries": [
+          {
+            "getters": {
+              "openblas_get_num_threads64_": 1
+            },
+            "path": "/runtime/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so"
+          }
+        ],
+        "mounts": {
+          "/": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/numeric_threadpool_preflight.py": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/runtime": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ],
+          "/tmp": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime"
+          ]
+        },
+        "opencv_threads": null,
+        "packages": {
+          "numpy": "1.26.4"
+        },
+        "profile": "numpy",
+        "python_version": "3.11.5",
+        "scanner_module": "/runtime/lib/python3.11/site-packages/threadpoolctl.py",
+        "scanner_report": [],
+        "scanner_version": "2.2.0",
+        "thread_environment": {
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "verified": false
+      }
+    },
+    "mismatched_wheel": {
+      "args": [
+        "-I",
+        "-B",
+        "env/numeric_threadpool_preflight_20261201.py",
+        "--wheel",
+        "bad.wheel"
+      ],
+      "exit_code": 2,
+      "stderr": "usage: numeric_threadpool_preflight_20261201.py [-h] [--runtime RUNTIME]\n                                                [--wheel WHEEL]\n                                                [--profile {numeric,numpy}]\n                                                [--threads {1,2}]\nnumeric_threadpool_preflight_20261201.py: error: --wheel must match the pinned SHA-256\n",
+      "stderr_bytes": 366,
+      "stdout": null
+    }
+  },
+  "date": "2026-12-01",
+  "decision": "ISOLATED_PROBE_PASS_NOT_V4_RUNTIME_VALIDATION",
+  "frozen_smoke_audit": {
+    "byte_identical_replay": true,
+    "path": "runs/20261201_v4_c_ua_factorial_engineering_smoke_v4/smoke_audit_v3.json",
+    "prior_locked_hashes_unchanged": {
+      "predictions/predictions_frozen.json": "10dac9d842cbf9b1bed67287a54a5114e85fd81087aad58af28516969588e835",
+      "scoring/evaluation_replay.json": "98702975fc3d5d2d624bb0b8234e7263ff3f6c2ec063762ac265b9ceae95e15e",
+      "scoring/initial_evaluation.json": "913a28d650a29684cb5a5929c50d598566e5d6fc7a97569ed6e6e8deb1254737",
+      "scoring/summary.json": "aa3df5a3e92f3280331129e3cdb162fe213096c51f42a728c27e1dbbe13287a0"
+    },
+    "scanner_warnings_unchanged": 8,
+    "sha256": "b7250235340e98a70ea2a3e2739d5f65c2f87acd90766f8268a5f5f304501fa1",
+    "tasks_verified": 8
+  },
+  "installed_runtime_modified": false,
+  "kind": "isolated_cpu_threadpool_diagnostic_v1",
+  "persistent_output_in_probe_cwd": false,
+  "probe_path": "env/numeric_threadpool_preflight_20261201.py",
+  "probe_sha256": "f3b33c117666d675fbcf47e384e801c4946f93e5242f56157b7728edc1a992b2",
+  "python_prefix": "/home/ps/anaconda3",
+  "scope": "Standard numeric package imports only; no project dataset, solver, job, generation, prediction, or scoring in probe.",
+  "timezone": "Asia/Shanghai",
+  "wheel_filename": "threadpoolctl-3.6.0-py3-none-any.whl",
+  "wheel_sha256": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+}

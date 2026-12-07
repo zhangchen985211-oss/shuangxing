@@ -1,0 +1,98 @@
+{
+  "base_artifact_sha256": {
+    "reports/20261119_v4_f0_train_v1_registration.json": "0360967516282557fe0fa13ef75ceafcc2221459909226945a1d35767d63a78b",
+    "reports/20261119_v4_f0_train_v1_registration.public.sha256": "805656bdc9409c3413f966feadfa115036a8687e457cfa5040c6dc60fd85ac2f",
+    "runs/20261119_v4_f0_train_v1/audit.json": "584806b337843ad4347d1cd5d33f88b3f4c358cfae8518dca41b4378ea8bf86a"
+  },
+  "code_sha256": {
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/f0_tracking.py": "cef99be24f8116b753a71f392e02d0f27aac41cfdf805519039f387253d58360",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/tests/test_v4_f0.py": "9c8020b2a519d3721458fad00856f8a4b37d5c9e384bde046332d9c89f7b9a6b",
+    "dualstar_assoc/tests/test_v4_f0_tracking.py": "71727b74470f287a064ce45546f10c0b1b894666448c2e9197f1daefd75dbc42",
+    "scripts/run_v4_f0_tracking_train.py": "ff82fe5215fb00e6ef2597f4c51aa63bd1a8699c13467242d5f76e67442cc612",
+    "scripts/run_v4_f0_train.py": "95c6aee6e387cb642abd9dd432325080b0ebbbf4482e582437914a491d91eacb",
+    "scripts/v4_f0_track_worker.py": "6cf7b4d6ac50f92b6ec9cec5dbea4edeecb305f0835083a85c1f025aa2619f08",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603"
+  },
+  "configuration": {
+    "exposures": {
+      "center_s": 60.0,
+      "durations_s": [
+        8.0,
+        16.0,
+        32.0,
+        64.0
+      ],
+      "epochs": [
+        2,
+        3
+      ],
+      "f0": {
+        "background_window": 31,
+        "edge_margin_px": 4,
+        "filter_sigma_px": 0.9,
+        "fit_window": 7,
+        "mad_scale": 1.4826,
+        "max_jacobian_condition": 100000000.0,
+        "max_nfev": 80,
+        "max_width_px": 3.0,
+        "min_width_px": 0.35,
+        "nms_radius_px": 2,
+        "noise_floor_adu": 1.0,
+        "saturation_adu": 65535,
+        "thresholds": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      "primary_duration_s": 32.0,
+      "sync_tolerance_s": 0.05,
+      "target_tolerance_s": 1.0
+    },
+    "tracking": {
+      "acceleration_sigma_rad_s2": 3e-05,
+      "ambiguity_cost_delta": 0.25,
+      "birth_cost": 5.5,
+      "initial_velocity_sigma_rad_s": 0.0005,
+      "innovation_gate_d2": 9.21,
+      "max_missed_frames": 2,
+      "max_speed_rad_s": 0.002,
+      "max_step_rad": 0.02,
+      "miss_cost": 5.5,
+      "stable_consecutive_hits": 3
+    }
+  },
+  "declared_role": "train_only_development",
+  "isolation": "bwrap_required",
+  "kind": "v4_train_control_f0_monocular_tracking_v1",
+  "max_parallel_workers": 4,
+  "roster": {
+    "S0018": 6,
+    "S0054": 8,
+    "S0193": 6,
+    "S0272": 8,
+    "S0284": 8,
+    "S0330": 6,
+    "S0360": 8,
+    "S0366": 8,
+    "S0368": 6,
+    "S0369": 8,
+    "S0372": 6,
+    "S0385": 8
+  },
+  "scope": {
+    "calibration": false,
+    "cross_camera_association": false,
+    "formal_test": false,
+    "threshold_selection": false,
+    "tracking": true,
+    "tracklet_batch": false,
+    "truth_scoring": false,
+    "validation_test_images": false
+  },
+  "wall_timeout_seconds_per_sequence": 90
+}

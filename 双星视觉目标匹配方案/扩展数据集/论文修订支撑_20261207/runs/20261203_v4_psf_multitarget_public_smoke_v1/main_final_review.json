@@ -1,0 +1,42 @@
+{
+  "accepted_public_pairs": 186,
+  "all_output_sha256": {
+    "reports/v4_多目标PSF公开接入验证与时序切换审查_20261203.md": "0fbe62e4ee8757d96fe707f3b967abd8eb1bd8ef03b03f992c44356e068f065d",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/handoff_audit.json": "4503a4207d8e0cc510ec7f3da2cf60fe46e81e430e728669fdae62e1cf10bf86",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/handoff_audit_registration.json": "3770979c02e094d04c492e342141782ca5f5dc8026fc1522c6f25c4768478fde",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/handoff_audit_replay.json": "4503a4207d8e0cc510ec7f3da2cf60fe46e81e430e728669fdae62e1cf10bf86",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/independent_review.json": "23be984854b3595a8d072a48e468c5d3cb89b653f345ff8d237e4850a78a5fb3",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/initial_lock.json": "b3a1cf2b487fe457308eb97a8df075a45b69186637a2eabd701c5d4b874fa4e2",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/measurement_mode_switch_audit.json": "f0e0d421fe9a35b6483bb34a6bb447bd8591acac625cbad0f69cdf09c669d0af",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/registration.json": "28a2a038c3cd902b69d190053f72f6b0ab153ad1d6c2cc10caf51cf21ad48fcc",
+    "runs/20261203_v4_psf_multitarget_public_smoke_v1/replay_lock.json": "a9491e76b06131b6f79930355595d58191274a3a45fd04190b3c06b59b744d30"
+  },
+  "association_solver_runs": 0,
+  "baseline_score_artifact": "hash_only_integrity_check; not_parsed_or_used",
+  "byte_identical_counterfactual_replay": true,
+  "byte_identical_smoke_replay": true,
+  "checked_smoke_input_pins": 209,
+  "frames_checked": 1088,
+  "further_review_finding": "S5177_B_complete_endpoint_tracks_7_to_6; supported_to_fallback_transition_29_to_30; ambiguity_break_33",
+  "independent_covariance_and_geometry_review_passed": true,
+  "kind": "main_final_public_integration_and_dynamic_route_review_v1",
+  "modified_peaks_strictly_checked": 372,
+  "new_formal_scores": 0,
+  "next_steps": [
+    "new_abstract_temporal_fixture_with_accept_refuse_switches",
+    "source_aware_temporal_measurement_handling_with_correct_uncertainty",
+    "check_track_purity_endpoint_completeness_and_false_links_in_addition_to_admission",
+    "then_frozen_two_arm_full_predictions_on_fresh_project_cohort_and_lock_before_scoring"
+  ],
+  "previous_frozen_sources_and_artifacts_unchanged": true,
+  "prior_synthetic_source_pins_checked": 25,
+  "production_replaced": false,
+  "project_metrics_updated": false,
+  "project_truth_or_identity_labels_parsed": false,
+  "registered_admission_only_route_gate_passed": true,
+  "registered_engineering_gate_passed": true,
+  "route_decision": "retain_isolated_candidate; verify_temporal_measurement_mode_consistency_before_full_new_cohort_comparison",
+  "smoke_scenes_completed": 32,
+  "status": "PUBLIC_SMOKE_PASSED; TEMPORAL_MODE_SWITCH_ISSUE_IDENTIFIED; NEXT_TEMPORAL_VALIDATION",
+  "tests_passed": 53
+}

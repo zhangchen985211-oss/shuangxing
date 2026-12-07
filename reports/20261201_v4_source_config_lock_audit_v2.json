@@ -1,0 +1,61 @@
+{
+  "audit_script_sha256": "8c71dadd7adb27bc3bd2358c2c14d80a5f0985f6459c66e8ca9c3b5298b92d00",
+  "batch_id": "v4_c_ua_independent_replication_v4",
+  "counts": {
+    "generation_snapshot_pins_verified": 73,
+    "job_configs_verified": 2,
+    "live_source_pins_verified": 177
+  },
+  "decision": "PASS_SOURCE_SNAPSHOT_CONFIG_AND_RECEIPT_BINDINGS",
+  "generation_receipt_state": {
+    "release_authorized": false,
+    "scoring_authorized": false,
+    "solver_invoked": false,
+    "status": "FRESH_DEV_GENERATED_QA_VERIFIED_NOT_SCORED"
+  },
+  "hashes": {
+    "engineering_preflight_sha256": "62b2718d6977e52bc5e3893c3e906f831c67248d4b732f2471742fab329f940f",
+    "generation_receipt_sha256": "f2702fbbfc8cbdb989508ee6324293f200bc858afe3b77796507e0eb78ee2a88",
+    "generation_registration_sha256": "7d3b6d55a4e512b3e2f096d3178b5c24c736377fb3466664478b63275ed46924",
+    "generation_snapshot_map_sha256": "07e4a77f40390d48e61de9133e80da51fe36f639fa74f7a003616407dec03f41",
+    "live_source_map_sha256": "623ef88f3030e107553c0ea9ffbf8cb1c47dd075e2f7bdc01608049463ecbb20",
+    "presampling_registration_sha256": "c97ed95503ebcb615bb0a879a03c27b882a2d4f90ebee33c81714091317d1fc0",
+    "protocol_registration_sha256": "b3eeb7f6f9beb357446cf034aecc8a1305dedd4db0c7efa14642bfed20958bac",
+    "protocol_source_sha256": "3b3405e9bdef1624fa7a0a7321f629d18942c945241de085181391ace47bfa59",
+    "receipt_registration_sha256": "7d3b6d55a4e512b3e2f096d3178b5c24c736377fb3466664478b63275ed46924"
+  },
+  "job_configs": {
+    "C": {
+      "matches_registered_config": true,
+      "sha256": "d7a47f9a9c2a34ff9b52adb303fa0f0d8bd7c4475fa1759b79c282600457dfde"
+    },
+    "UA": {
+      "matches_registered_config": true,
+      "sha256": "dc90786df867902cc23138a1fc996ac4c4e96ee9d84928f81ff86f058803d4d0"
+    }
+  },
+  "kind": "v4_source_config_lock_readonly_audit_v2",
+  "resource_contract": {
+    "file_bytes": 67108864,
+    "memory_bytes": 2147483648,
+    "outer_s": 65.0,
+    "threads": 1,
+    "wall_s": 60.0
+  },
+  "runtime": {
+    "Pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.0.0.93",
+    "python": "3.12.16",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "scope": {
+    "dataset_arrays_opened": false,
+    "prediction_or_scoring_started": false,
+    "private_truth_values_read": false,
+    "solver_invoked": false,
+    "worker_or_generation_stage_invoked": false
+  },
+  "source_lock_excludes_dataset_and_truth_paths": true
+}

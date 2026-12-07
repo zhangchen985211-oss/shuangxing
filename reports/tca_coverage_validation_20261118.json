@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-11-18T11:20:39.579727+08:00",
+  "status": "passed",
+  "current_source_hash": "21a3184e26c33b5a1b2b822e113870997a6b8b0825a2e70ca9ab3aa2c9b30e5f",
+  "current_version": "v2",
+  "current_version_distinct_dev_parents": 3,
+  "current_version_artificial_scenes": 1,
+  "current_version_node_replays": 256,
+  "current_version_coverage_trees": 4,
+  "registered_first_node_count_per_scene": 40,
+  "registered_final_node_count_per_scene": 64,
+  "final_frontier_count_per_scene": 44,
+  "registered_min_halfwidth": 0.25,
+  "source_script_task_input_checkpoint_and_cell_ledger_hashes_verified": true,
+  "fresh_input_independent_dp_replays_verified": true,
+  "pruned_count": 0,
+  "proven_count": 0,
+  "candidate_mapping": null,
+  "interval_certified": false,
+  "formal_bound_validity_established": false,
+  "records": [
+    {
+      "run": "runs/20261118_tca_coverage/artif",
+      "audit_path": "runs/20261118_tca_coverage/artif/audit.json",
+      "audit_sha256": "3ec36214445b76dfa46eb06e9bb2c92244757cd517398de242adc7da4709d76b",
+      "source_hash": "826b3810bd569f7aa89c69e70b0206a8a11119fcef53e627e72868f45e688d94",
+      "version": "v1",
+      "scope": "artif",
+      "scene_count": 1,
+      "nodes_replayed": 64,
+      "coverage_trees_verified": 1
+    },
+    {
+      "run": "runs/20261118_tca_coverage/dev",
+      "audit_path": "runs/20261118_tca_coverage/dev/audit.json",
+      "audit_sha256": "97cadaab134692a5cf32805af2a12012c49a6f9c63e5ed9d3abd1a69642a07ce",
+      "source_hash": "826b3810bd569f7aa89c69e70b0206a8a11119fcef53e627e72868f45e688d94",
+      "version": "v1",
+      "scope": "dev",
+      "scene_count": 3,
+      "nodes_replayed": 192,
+      "coverage_trees_verified": 3
+    },
+    {
+      "run": "runs/20261118_tca_coverage_v2/artif",
+      "audit_path": "runs/20261118_tca_coverage_v2/artif/audit.json",
+      "audit_sha256": "9228f2f6cdf4642a07e28e7bd652c3ae22ec16e9dd26abd7d5bab9be819d516e",
+      "source_hash": "21a3184e26c33b5a1b2b822e113870997a6b8b0825a2e70ca9ab3aa2c9b30e5f",
+      "version": "v2",
+      "scope": "artif",
+      "scene_count": 1,
+      "nodes_replayed": 64,
+      "coverage_trees_verified": 1
+    },
+    {
+      "run": "runs/20261118_tca_coverage_v2/dev",
+      "audit_path": "runs/20261118_tca_coverage_v2/dev/audit.json",
+      "audit_sha256": "5a303e6e9b9899e1573fa31ab18969de3e822797c6bc3abd490ace05a035f557",
+      "source_hash": "21a3184e26c33b5a1b2b822e113870997a6b8b0825a2e70ca9ab3aa2c9b30e5f",
+      "version": "v2",
+      "scope": "dev",
+      "scene_count": 3,
+      "nodes_replayed": 192,
+      "coverage_trees_verified": 3
+    }
+  ],
+  "scope": "Numerical non-pruning coverage/checkpoint diagnostics only. Finite shallow tree is not a global-optimality result or a performance comparison."
+}

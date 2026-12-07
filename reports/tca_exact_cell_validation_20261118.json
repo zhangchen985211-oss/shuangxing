@@ -1,0 +1,106 @@
+{
+  "recorded_at": "2026-11-18T17:29:02.122960+08:00",
+  "status": "four_registered_local_cell_replays_passed",
+  "registration": "reports/20261118_tca_exact_cell_v1_registration.json",
+  "registration_sha256": "3b2531f15d8a55a2a1a93569c952ad53f2ba79a1336fde8bc078c697b3bee99b",
+  "audit": "runs/20261118_tca_exact_cell_v1/audit.json",
+  "audit_sha256": "e96e32b2e4a7104f917c0c79b58049b5ec27e8f64f0bb637b18786f2d62df232",
+  "source_files": {
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "scripts/audit_tca_exact_bounds.py": "e01748a747bebf8f27e8cb34912e379217e71654d9b88f57bed00c105c31acb9"
+  },
+  "source_hash": "2a716b36a7332401934720d864a6132e20d46960c6eab77d74e620a917dee4af",
+  "configuration": {
+    "sqrt_bits": 192,
+    "scale_bits": 32,
+    "v_floor_binary64": 1e-24,
+    "v_floor_exact": {
+      "numerator": "5444517870735015",
+      "denominator": "5444517870735015415413993718908291383296"
+    },
+    "bounded_inputs": 4,
+    "cells_per_input": 1,
+    "precision_mode": "exact binary64 rational arithmetic with integer dyadic sqrt enclosures"
+  },
+  "results": [
+    {
+      "scene_id": "artificial_permuted",
+      "cell_id": "r1_t0_+1d00d10d20d31d41d00",
+      "input_sha256": "42ccab81758b6c10ed8fffb6d2460bad54830c7be8c883cd35e8b4fc4572abb6",
+      "n": 5,
+      "k": 2,
+      "numeric_competition_integer": 3435049729299561,
+      "safe_competition_integer": 3435049729299556,
+      "numeric_minus_safe_units": 5,
+      "competing_mapping_unchanged": true,
+      "bernstein_coefficient_enclosures": 5400,
+      "elapsed_seconds": 1.1953350994735956
+    },
+    {
+      "scene_id": "061f0a8a68cf59d3",
+      "cell_id": "r0_t0_-1d00d10d20d31d41d00",
+      "input_sha256": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+      "n": 5,
+      "k": 2,
+      "numeric_competition_integer": 1095133104878273184,
+      "safe_competition_integer": 1095133104878272144,
+      "numeric_minus_safe_units": 1040,
+      "competing_mapping_unchanged": true,
+      "bernstein_coefficient_enclosures": 5400,
+      "elapsed_seconds": 1.1812836145982146
+    },
+    {
+      "scene_id": "3f07a7f2ce955a86",
+      "cell_id": "r0_t0_+1d00d11d20d31d41d00",
+      "input_sha256": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+      "n": 7,
+      "k": 2,
+      "numeric_competition_integer": 112024526863203974,
+      "safe_competition_integer": 112024526863203930,
+      "numeric_minus_safe_units": 44,
+      "competing_mapping_unchanged": true,
+      "bernstein_coefficient_enclosures": 10584,
+      "elapsed_seconds": 2.4058098485693336
+    },
+    {
+      "scene_id": "6a5cd909e1b1bc3f",
+      "cell_id": "r0_t0_+1d00d11d21d31d41d00",
+      "input_sha256": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379",
+      "n": 6,
+      "k": 3,
+      "numeric_competition_integer": 124656519701917371,
+      "safe_competition_integer": 124656519701917196,
+      "numeric_minus_safe_units": 175,
+      "competing_mapping_unchanged": true,
+      "bernstein_coefficient_enclosures": 11664,
+      "elapsed_seconds": 2.4925572713837028
+    }
+  ],
+  "bernstein_coefficient_enclosures": 33048,
+  "tests": {
+    "passed": 430,
+    "new_tests": 56,
+    "log": "runs/logs/20261118_exact_cell_full_tests.log",
+    "log_sha256": "ff8dfef9b6e1073bc750fa9a9d550c42ed9ed83f81251d66ab32b944c701077f",
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -q",
+    "cwd": "dualstar_assoc",
+    "elapsed_seconds": 20.69,
+    "status": "passed"
+  },
+  "dataset_use": "Same artificial input and three previously registered dev parents; no truth/calibration/test.",
+  "association_solver_runs": 0,
+  "cell_replays": 4,
+  "truth_read": false,
+  "interval_certified": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false,
+  "next": "Exact candidate pose normalization/J/positive-depth replay, then independent full-cover reconstruction; no numeric pruning.",
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_cell_v1/manifest.json",
+  "limits": [
+    "Four selected local cells, not an identity-accuracy or coverage estimate.",
+    "No exact candidate upper/depth proof or complete exact coverage.",
+    "Full-tree slow verifier timing, production isolation, calibration and 32-scene gate remain pending."
+  ]
+}

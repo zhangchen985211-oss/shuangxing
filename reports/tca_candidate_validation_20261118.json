@@ -1,0 +1,119 @@
+{
+  "recorded_at": "2026-11-18T14:12:15.430584+08:00",
+  "status": "numerical_consistency_passed",
+  "source_hash": "4cbc9b353222c5f2b9f5bf1e39d577d21a98f764d5efb09cdef5c943ebcfde94",
+  "script_sha256": "f08ffc67f5092cfcf12509cb1dad3f372be021fc63775e41db7e31e78cd41ebf",
+  "assignment_verifier_sha256": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+  "records": [
+    {
+      "scope": "artificial",
+      "run": "runs/20261118_tca_candidate_v2/artificial",
+      "audit_sha256": "f3363e6dc024b6da8d10f3cb83e5c570aedc3b8c36abe04ecec9a6ff4b174810",
+      "elapsed_s": 1.9327486716210842
+    },
+    {
+      "scope": "dev",
+      "run": "runs/20261118_tca_candidate_v2/dev",
+      "audit_sha256": "ee6cc9de47fa6893808f6cb288ee7f55d5cda4f4b249a8158c6e42bf65d7cf36",
+      "elapsed_s": 8.845526459626853
+    }
+  ],
+  "scenes": [
+    {
+      "scope": "artificial",
+      "scene_id": "artificial_permuted",
+      "center_proposals": 8,
+      "candidate_fits": 8,
+      "feasible_upper_bounds": 5,
+      "incumbent_J": 1.0329761156428507e-25,
+      "incumbent_q": 2.0659522312857014e-26,
+      "competition_cells": 32,
+      "minimum_competing_lower_numerical_only": 0.0,
+      "positive_competing_lower_cells": 0,
+      "replay_failures": 0
+    },
+    {
+      "scope": "dev",
+      "scene_id": "061f0a8a68cf59d3",
+      "center_proposals": 11,
+      "candidate_fits": 8,
+      "feasible_upper_bounds": 7,
+      "incumbent_J": 27600.798481302594,
+      "incumbent_q": 5520.159696260519,
+      "competition_cells": 32,
+      "minimum_competing_lower_numerical_only": 0.0,
+      "positive_competing_lower_cells": 0,
+      "replay_failures": 0
+    },
+    {
+      "scope": "dev",
+      "scene_id": "3f07a7f2ce955a86",
+      "center_proposals": 11,
+      "candidate_fits": 8,
+      "feasible_upper_bounds": 7,
+      "incumbent_J": 1488176.5709993804,
+      "incumbent_q": 165352.9523332645,
+      "competition_cells": 32,
+      "minimum_competing_lower_numerical_only": 0.0,
+      "positive_competing_lower_cells": 0,
+      "replay_failures": 0
+    },
+    {
+      "scope": "dev",
+      "scene_id": "6a5cd909e1b1bc3f",
+      "center_proposals": 9,
+      "candidate_fits": 8,
+      "feasible_upper_bounds": 8,
+      "incumbent_J": 45810.89460621052,
+      "incumbent_q": 3523.9149697085013,
+      "competition_cells": 32,
+      "minimum_competing_lower_numerical_only": 0.0,
+      "positive_competing_lower_cells": 0,
+      "replay_failures": 0
+    }
+  ],
+  "scene_count": 4,
+  "candidate_fits": 32,
+  "feasible_upper_bounds": 27,
+  "frontier_cells_replayed": 128,
+  "positive_competing_lower_cells": 0,
+  "source_script_verifier_task_manifest_public_input_and_artifact_hashes_verified": true,
+  "coverage_trees_and_checkpoint_contents_verified": true,
+  "ordinary_and_competition_assignments_independent_dp_verified": true,
+  "identity_accuracy_evaluated": false,
+  "truth_read": false,
+  "interval_certified": false,
+  "formal_bound_validity_established": false,
+  "confirmed_match": false,
+  "pruned_count": 0,
+  "proven_count": 0,
+  "tests": {
+    "passed": 346,
+    "command": "/home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+    "log": "runs/logs/20261118_tca_candidate_v2_final_tests.log",
+    "log_sha256": "861c2c726da3994e08917490ccbbd6168d863b22ca41e91311e7a9c0f974c77f",
+    "elapsed_s": 15.7
+  },
+  "initial_smoke_failure": {
+    "kind": "numpy_bool_not_json_serializable",
+    "fix": "Normalize NumPy scalar diagnostics before strict JSON serialization; final artificial and dev runs completed.",
+    "initial_run_artifacts_retained": false
+  },
+  "execution": {
+    "requested_screen_session": "shuangxing",
+    "screen_connected": false,
+    "mode": "workspace sandbox",
+    "active_long_running_jobs": false
+  },
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_candidates/manifest.json",
+  "snapshot_tests": {
+    "passed": 346,
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+    "cwd": "reports/reproducibility/20261118_tca_candidates",
+    "log": "runs/logs/20261118_tca_candidate_v2_snapshot_tests.log",
+    "log_sha256": "724bed58f9584a5f3fdfed31c31444952f85891ea925cd032d07e1d43531cbbb",
+    "elapsed_s": 15.97
+  },
+  "final_verification_at": "2026-11-18T14:20:56.295858+08:00",
+  "snapshot_manifest_sha256": "d695876ea49615eb86bef76ad5b568ba7898bf322d6f15037f7d2e209a35a872"
+}

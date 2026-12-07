@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dualstar-assoc"
+version = "0.1.0"
+description = "From-scratch dual-star anonymous track association research implementation"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.12",
+  "PyYAML>=6",
+  "pydantic>=2",
+  "jsonschema>=4",
+  "psutil>=5",
+  "opencv-python-headless>=4.10",
+  "threadpoolctl>=3",
+]
+
+[project.scripts]
+dualstar = "dualstar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

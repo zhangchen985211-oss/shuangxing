@@ -1,0 +1,119 @@
+{
+  "protocol_version": "dualstar-eval-v1.1",
+  "status": "design_attachment_only",
+  "solver_must_not_read": [
+    "secret_truth",
+    "scene_index",
+    "dataset_v2/configs/split_manifest.csv",
+    "consumption_manifest.csv",
+    "docs/审查附件/下界深度诊断.json"
+  ],
+  "s_core_v1": {
+    "config_ids": [
+      "N5_K2_s2_B100_R800_d480_static",
+      "N6_K2_s2_B100_R800_d0_static",
+      "N6_K2_s2_B100_R800_d60_static",
+      "N6_K2_s2_B100_R800_d120_static",
+      "N6_K2_s2_B100_R800_d1800_static",
+      "N6_K2_s2_B100_R800_d240_static",
+      "N6_K2_s2_B100_R800_d480_static",
+      "N6_K2_s2_B200_R800_d480_static",
+      "N6_K2_s2_B24_R800_d1800_static",
+      "N6_K2_s2_B24_R800_d240_static",
+      "N6_K2_s2_B24_R800_d480_static",
+      "N6_K2_s2_B50_R800_d240_static",
+      "N6_K2_s2_B50_R800_d480_static",
+      "N6_K3_s2_B100_R800_d480_static",
+      "N7_K2_s2_B100_R800_d480_static",
+      "N7_K3_s2_B100_R800_d480_static",
+      "N8_K2_s2_B100_R800_d480_static",
+      "N8_K2_s2_B24_R800_d480_static",
+      "N8_K2_s2_B50_R800_d480_static",
+      "N8_K3_s2_B100_R800_d480_static"
+    ],
+    "counts_by_split": {
+      "dev": 503,
+      "test_id": 7486,
+      "calibration": 2011
+    },
+    "total": 10000
+  },
+  "s_all_total": 17200,
+  "calibration_select_check": {
+    "hash_rule": "int(SHA256(\"cal-v1/\"+parent_scene_id).hexdigest(),16)&1",
+    "bit0": "select",
+    "bit1": "check",
+    "nominal_counts": {
+      "select": 1053,
+      "check": 958
+    },
+    "minimum_confirmed_for_zero_error_1pct_one_sided_95": 299,
+    "minimum_check_coverage_if_958_units": 0.31210855949895616
+  },
+  "excluded_strata_counts": {
+    "test_ood_noise_s1_s5": 1000,
+    "k1": 500,
+    "pressure_low_parallax": 150,
+    "pose_drift_smooth_free": 1000,
+    "timing": 3050,
+    "partial_overlap": 200,
+    "spatial_degeneracy": 400,
+    "null_correspondence": 200,
+    "degraded_detection": 400,
+    "continuous_motion": 300
+  },
+  "v4_current_status": {
+    "control_n6_n8_families": 20,
+    "train": 12,
+    "validation": 2,
+    "test": 6,
+    "train_n6": 5,
+    "train_n8": 7,
+    "validation_families": [
+      [
+        10,
+        6
+      ],
+      [
+        21,
+        8
+      ]
+    ],
+    "current_role": "exploratory_family_check",
+    "one_percent_claim": "unavailable"
+  },
+  "fresh_data_gate": {
+    "v2_v3_generator_present_in_current_tree": false,
+    "v4_1_required_for_confirmatory_image_claim": true
+  },
+  "provenance": {
+    "review_date": "2026-11-17",
+    "source_document_before_revision_sha256": "441ac02914d764d118df73cadd7ad2b237a05dd88de366f4c7807ada1faf2338",
+    "input_sha256": {
+      "dataset_v2/configs/split_manifest.csv": "4edf2722cf05f0d3305fae9a9f250f52c230a098a6467b10003bc56b5cd86641",
+      "dataset_v2/splits/split_manifest.csv": "4edf2722cf05f0d3305fae9a9f250f52c230a098a6467b10003bc56b5cd86641",
+      "dataset_v3/scene_index.csv": "80f99057ac668a6b19756ff0e2f2a5db097ea6d94fa9d321699d4bb301581b89",
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/configs/manifest.json": "053b44eed6a730ad7e6c04c8ea17d298c3ed22f42424b66107e0eb1e68185349",
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/configs/splits.json": "f932ce28a57375a3477459fb3f51b143a307ada8c311a42364c410a8e481a37a",
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/design.py": "a862df586b8d30b16f002de88130f9961d290efd9b48ab4487b61ebb81b9ed32",
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/generate.py": "ef127ca047f02879f6872abd588df95b915182e297c0dfdcedf4774feeab3750"
+    },
+    "nominal_counts_do_not_verify_historical_usage": true,
+    "generated_datasets_or_solver_results": false,
+    "final_plan_sha256": "524284378638f767e36989463a18ffd544263492dbb8bb69f7758a8f9d532484"
+  },
+  "v4_1_proposed_plan": {
+    "status": "not_generated",
+    "new_independent_families": 60,
+    "n6": 30,
+    "n8": 30,
+    "family_counts": {
+      "select": 20,
+      "check": 20,
+      "test": 20
+    },
+    "per_role_n6": 10,
+    "per_role_n8": 10,
+    "does_not_support_one_percent_claim": true
+  }
+}

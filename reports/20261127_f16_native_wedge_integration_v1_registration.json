@@ -1,0 +1,64 @@
+{
+  "run_id": "20261127_f16_native_wedge_integration_v1",
+  "method": "f16-native-epoch-wedge-integration-prototype-v1",
+  "schema": "f16-artificial-native-wedge-integration-registration-v1",
+  "recorded_at": "2026-11-27T01:32:57.968259+08:00",
+  "scope": "Artificial native F16 state integration only. No observations, truth, calibration, test, training, Dev, or formal reference admission.",
+  "fixture": "configs/f16_wedge_product_boundary_20261122.json",
+  "fixture_sha256": "f34f695edda5e35618b2f6f7591c92f41d6008b2630dcecd0bcf04f918f43880",
+  "sources": {
+    "configs/f16_wedge_product_boundary_20261122.json": "f34f695edda5e35618b2f6f7591c92f41d6008b2630dcecd0bcf04f918f43880",
+    "reports/f16_native_wedge_integration_v1_replay.py": "d686f8010163227daa6608e82c45d27cabf547fa02ed14a6943313823b86f467",
+    "reports/f16_native_wedge_integration_v1_produce.py": "017c2a8c187a7bc8d0f8b6dc6ace92b2875d01d3b2840ead7e4639253c8bb399",
+    "reports/test_f16_native_wedge_integration_v1.py": "1c5fe3fb2817bd9c797b2c7a76dc28973300c5052ea2564d7061c9c2297bfbae",
+    "reports/audit_f16_native_wedge_integration_v1.py": "931333809f7fbed5fcc57a9bbbd3145ff2f48270286b5b03496ca233fe3431a1",
+    "reports/run_f16_native_wedge_integration_v1_screen.sh": "8f77a7338ef97c07722c0ab6646dfc8957b0b4f6a996e7d9dde0747f30b97f84",
+    "reports/f16_wedge_product_boundary_replay_20261122.py": "2bff3b26781b1f66bfa7520b388372003874041b98d9728565c79cb8b7c89dbf",
+    "reports/f16_wedge_bracket_20261121.py": "23216b4dd3f9c6b7082c7d4f57460c2b9e290c980f9be940c9eeca9f4e94a366",
+    "reports/f16_exact_wedge_cell_20261121.py": "c129f890ef691af51fb00e20357584cbe8b201f79cb5c325cf79bbe8666394f6",
+    "reports/f16_native_wedge_n5_comparison_20261122.py": "ca5ecb05395d7430e0dfb7d4eb2c1d13615526b5b34bb7763e9a9a594fe3eee8",
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/baselines/f16_search.py": "613d6d745b5d4d43298c3a554cade6b7e18790d4b7cc0321c3995e5d3387f3a6",
+    "dualstar_assoc/dualstar/baselines/f16_native_v2.py": "c1f0edec2171a66c433d77df647240edfacb28fcd76c6d23d95a9cffec8d2b98",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay.py": "26f51e4f1da24b848eb244d9e5b71a938e304a160c594a08b206a0f7f784d098",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay_v2.py": "31c47c0896eaedb2de68fc840c8dbe541af52ddfd4473d4dd1be5f76b72e9fd3",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/f16_native_contract.py": "dba6269c2356d7e5f7d8e6c11475663377117d192ef96794a1d339678ff5cbce",
+    "dualstar_assoc/dualstar/f16_public_contract.py": "a37cd6877795cb5ffa8a183815df71799587b2d94609b36ab6e183d678ce4fb7",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+    "docs/f16_spec.md": "6483b9590b0c125496272b487a5fcc13aeacd660af322effc5005a924c9318e4"
+  },
+  "schedule": {
+    "arm_count": 2,
+    "seed_count_per_arm": 2,
+    "rotation_splits_per_arm": 11,
+    "sphere_splits_per_arm": 1,
+    "probe_count_per_arm": 2,
+    "descendant_count_per_arm": 8
+  },
+  "resources": {
+    "environment": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "threads": 1,
+    "network": "not used"
+  },
+  "policy": {
+    "project_observations_read": false,
+    "truth_read": false,
+    "calibration_or_test_algorithm_runs": 0,
+    "formal_reference_admitted": false,
+    "new_dev_parents": 0
+  },
+  "acceptance": {
+    "wedge_certificate": "strict negative rational mixture on widened support-dot upper intervals",
+    "integration_stage": "after center probe and before sphere/rotation child inheritance",
+    "finite_witness_conflict": "rejected by replay",
+    "inheritance": "only the eight descendants of the split parent inherit the deleted edge",
+    "global_bound": "frontier retained and summary interval recomputed after local deletion",
+    "independent_replay": "separate Python process imports no numerical proposer"
+  },
+  "evidence_sha256": "5b44b8b7356c27206ab3655573161ac5302de103172e6aeb338c03f9799a2351"
+}

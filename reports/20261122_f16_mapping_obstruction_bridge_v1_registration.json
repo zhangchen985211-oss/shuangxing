@@ -1,0 +1,34 @@
+{
+  "run_id": "20261122_f16_mapping_obstruction_bridge_v1",
+  "method": "f16-artificial-mapping-obstruction-bridge-n5-v1",
+  "schema": "f16-mapping-obstruction-bridge-registration-v1",
+  "scope": "replay old global full-mapping obstructions and apply survivors to the current ambiguous N5 frontier",
+  "files": {
+    "configs/f16_artificial_adaptation_v1.json": "2604a7f3a5353aa839af948f167b580fa7e7ab2f6922a44700190f1d476483a4",
+    "dualstar_assoc/dualstar/evaluation/f16_adaptation_replay.py": "e13461258533c3e551458721f839054c1c1f617813aed44802e7485e9ebe86a5",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/f16_adaptation_contract.py": "28203cfd63dd3a6c5364dd6e634b321bf7c12e18419e939d590d25958b3525b7",
+    "reports/f16_bound_matching_n5_20261122.py": "7c2a6d14aec20270888cbc0cf80025cb8d0a31dbe1a3f8d49b0064c48113ef36",
+    "reports/f16_bound_search_n5_replay_20261122.py": "84543ac30eb99d89b72cc7c51e43b04bd7e19a9356d39d35c66e5f2a477c8b5f",
+    "reports/f16_mapping_obstruction_bridge_20261122.py": "c44fb251544a057352e5efff8f3d69e2f81fc2ae18211e55e3dd8cf56e6a5d59",
+    "reports/f16_rotation_upper_split_contract_20261122.py": "a42856c7f369fd8d97720989275251e5d4e8c513729b2e3759803ed917a32dc4",
+    "reports/test_f16_mapping_obstruction_bridge_20261122.py": "979419dcb84aed6ea6ed972571a888ade7287d67c5dbd0b19a694e215eb7aa0b",
+    "runs/20261119_f16_artificial_adaptation_v1/ambiguous_full--joint_bound/search.json": "a7ee4f568fde0fbbeb16ec39e024e23f28d14844ee232fd14540b04aaa0ab85a",
+    "runs/20261119_f16_artificial_adaptation_v1/rotated_full--joint_bound/search.json": "4a521338bfbad0caf15425d0e6b156f673beab9949f6dd6938fd4c536023604e",
+    "runs/20261122_f16_rotation_upper_split_v1/rotation_upper_split/worker/draft/search.json": "bd45408b11acee5c862e220bfe69c728674457a9629fe155e49be9f6cdc41201",
+    "scripts/audit_f16_mapping_obstruction_bridge_20261122.py": "c8fdfb46655ceb9ff6dcb4086fb7dfa1714501d1ef2fc4c81c639797eeb3ce0b",
+    "技术实施方案_从零实现_完整版_20261117.md": "1145dad6b5d8f3333e97de6f1d0d1595bacb794cbda6c3652be2aa5e724f2da2"
+  },
+  "resources": {
+    "truth_read": false,
+    "numerical_proposer_imported": false,
+    "production_source_modified": false,
+    "network": "not used"
+  },
+  "expectations": {
+    "current_bridge_competition_upper": 5,
+    "old_rotated_positive_control_upper": 4,
+    "identity_confirmed": false
+  },
+  "registered_at": "2026-11-22T09:52:32.978857+08:00"
+}

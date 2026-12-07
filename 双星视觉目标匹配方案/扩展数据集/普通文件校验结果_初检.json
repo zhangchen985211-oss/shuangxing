@@ -1,0 +1,29 @@
+{
+  "status": "FAILED",
+  "ordinary_files": 82662,
+  "directories": 9818,
+  "source_symlinks": 8,
+  "regular_file_bytes": 15957342358,
+  "mismatches": [
+    "dualstar_assoc/.pytest_cache/v/cache/nodeids"
+  ],
+  "source_files_changed_during_hash": [],
+  "source_roots": [
+    "dataset_v2",
+    "dataset_v3",
+    "data",
+    "configs",
+    "docs",
+    "dualstar_assoc",
+    "env",
+    "reports",
+    "runs",
+    "scripts",
+    "tasks",
+    "项目背景与研究目的_论文导向.md",
+    "技术实施方案_从零实现_完整版_20261117.md"
+  ],
+  "checkpoint_reused": 15692,
+  "new_hashes": 66970,
+  "elapsed_s": 557.3
+}

@@ -1,0 +1,87 @@
+{
+  "status": "template_incomplete",
+  "device_model": null,
+  "notice": "Values and sources required; all v4 data remains assumed.",
+  "parameters": {
+    "width": {
+      "value": null,
+      "unit": "pixel",
+      "source": null
+    },
+    "height": {
+      "value": null,
+      "unit": "pixel",
+      "source": null
+    },
+    "pixel_pitch_m": {
+      "value": null,
+      "unit": "m",
+      "source": null
+    },
+    "focal_length_m": {
+      "value": null,
+      "unit": "m",
+      "source": null
+    },
+    "aperture_diameter_m": {
+      "value": null,
+      "unit": "m",
+      "source": null
+    },
+    "exposure_s": {
+      "value": null,
+      "unit": "s",
+      "source": null
+    },
+    "quantum_efficiency": {
+      "value": null,
+      "unit": "1",
+      "source": null
+    },
+    "transmission": {
+      "value": null,
+      "unit": "1",
+      "source": null
+    },
+    "effective_wavelength_m": {
+      "value": null,
+      "unit": "m",
+      "source": null
+    },
+    "read_noise_e_rms": {
+      "value": null,
+      "unit": "electron_rms",
+      "source": null
+    },
+    "dark_current_e_per_pixel_s": {
+      "value": null,
+      "unit": "electron/pixel/s",
+      "source": null
+    },
+    "gain_e_per_dn": {
+      "value": null,
+      "unit": "electron/DN",
+      "source": null
+    },
+    "bias_dn": {
+      "value": null,
+      "unit": "DN",
+      "source": null
+    },
+    "adc_bits": {
+      "value": null,
+      "unit": "bit",
+      "source": null
+    },
+    "full_well_e": {
+      "value": null,
+      "unit": "electron",
+      "source": null
+    },
+    "psf_sigma_px": {
+      "value": null,
+      "unit": "pixel",
+      "source": null
+    }
+  }
+}

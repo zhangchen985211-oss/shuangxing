@@ -1,0 +1,306 @@
+"""Write-once, lock-before-labels study of an offline source-stream guard."""
+
+import argparse
+from collections import Counter
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import resource
+import subprocess
+import sys
+import time
+
+import numpy as np
+from threadpoolctl import threadpool_info
+
+from dualstar.io.v4_reader import PublicCamera
+from dualstar.io.v4_tracklets import _measurement
+import v4_psf_temporal_fixtures_20261203 as fixtures
+from v4_psf_temporal_guard_20261203 import configuration, compare_streams
+
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'runs/20261203_v4_psf_temporal_guard_synthetic_v1'
+PREVIOUS = ROOT / 'runs/20261203_v4_psf_multitarget_public_smoke_v1'
+REG = OUT / 'registration.json'
+ARMS = ('baseline', 'refined', 'guarded')
+SOURCES = ('scripts/v4_psf_temporal_guard_20261203.py',
+           'scripts/v4_psf_temporal_fixtures_20261203.py',
+           'scripts/v4_psf_temporal_metrics_20261203.py',
+           'scripts/run_v4_psf_temporal_guard_study_20261203.py',
+           'reports/verify_v4_psf_temporal_guard_study_20261203.py',
+           'dualstar_assoc/tests/test_psf_temporal_guard_20261203.py',
+           'dualstar_assoc/tests/test_psf_temporal_metrics_20261203.py')
+
+
+def encode(value):
+    return (json.dumps(value, sort_keys=True, indent=2, ensure_ascii=False, allow_nan=False)+'\n').encode()
+
+
+def require(condition, message):
+    if not condition:
+        raise RuntimeError(message)
+
+
+def digest(path):
+    value = sha256()
+    with Path(path).open('rb') as stream:
+        for chunk in iter(lambda: stream.read(2**20), b''):
+            value.update(chunk)
+    return value.hexdigest()
+
+
+def load(path):
+    return json.loads(Path(path).read_bytes())
+
+
+def save(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open('xb') as stream:
+        stream.write(encode(value))
+
+
+def source_pins():
+    prior = load(PREVIOUS / 'registration.json')
+    pins = dict(prior['input_sha256'])
+    final = load(PREVIOUS / 'main_final_review.json')
+    pins.update(final['all_output_sha256'])
+    pins[str((PREVIOUS / 'main_final_review.json').relative_to(ROOT))] = digest(PREVIOUS / 'main_final_review.json')
+    for name in SOURCES:
+        pins[name] = digest(ROOT / name)
+    for name, expected in pins.items():
+        require(digest(ROOT / name) == expected, f'Frozen input changed: {name}')
+    return dict(sorted(pins.items()))
+
+
+def register():
+    require(not OUT.exists(), 'Do not overwrite a registered study')
+    plan = fixtures.plan()
+    require(len(plan) == len({c['seed'] for c in plan}) == 128, 'Incomplete or duplicate plan')
+    save(REG, {'kind': 'prospective_abstract_temporal_source_guard_study_v1',
+        'scope': 'artificial_timestamped_2d_mechanism_not_new_project_performance',
+        'motivation': 'supported_component_to_retained_centroid_switch_and_joint_uncertainty_interaction',
+        'source_sha256': source_pins(), 'fixture_configuration': fixtures.configuration(),
+        'policy': configuration(), 'arms': list(ARMS), 'cases': 128,
+        'plan_sha256': sha256(encode(plan)).hexdigest(),
+        'prediction_inputs': 'two_public_measurement_streams_and_original_selected_exposures_only',
+        'label_boundary': 'separate_worker; all_three_arm_predictions_locked_before_label_read',
+        'project_images_used': 0, 'project_truth_used': False, 'association_solver_runs': 0,
+        'resources': {'threads': 1, 'memory_bytes': 2**31, 'worker_timeout_s': 120., 'per_case_budget_s': 10.},
+        'metrics': {'point_radius_px': .35, 'point_counts_include_untracked_measurements': True,
+                    'pure_complete': 'stable_full_endpoint_track; every_origin_equal_nonnull_and_required',
+                    'association_pairs': 'all_observation_pairs_within_returned_tracks; separate_from_point_geometry',
+                    'origins': 'use_independent_origin_table_of_the_actual_selected_stream',
+                    'impossible_control': 'identity_replacement_is_unobservable; report_errors_do_not_demand_perfection'},
+        'gate': {'strict_pure_complete_identity_gain_vs_refined': True,
+                 'no_per_case_pure_complete_identity_loss_vs_refined': True,
+                 'no_increased_association_FP_vs_refined': True,
+                 'no_increased_impure_eligible_tracks_vs_refined': True,
+                 'no_aggregate_point_TP_loss_or_FP_increase_vs_refined': True,
+                 'at_least_one_switch_case_rolls_back': True,
+                 'no_fabricated_measurements_or_mixed_covariances': True,
+                 'exact_prediction_replay_and_independent_recount': True},
+        'post_gate': 'only_if_all_gates_pass_consider_separate_registered_public_replay; otherwise_report_tradeoffs_and_do_not_promote',
+        'stop': 'no_rethresholding_resampling_or_candidate_change_after_this_cohort_is_scored',
+        'limitations': ['Provenance and biases are imposed rather than generated by image fitting.',
+                       'The endpoint-reference guard does not certify identity or Gaussian error coverage.',
+                       'Whole-window selection is offline and may discard accurate local refinements.']})
+    return {'registration_sha256': digest(REG), 'cases': len(plan)}
+
+
+def verify_sources():
+    reg = load(REG)
+    for name, expected in reg['source_sha256'].items():
+        require(digest(ROOT / name) == expected, f'Frozen input changed: {name}')
+    require(configuration() == reg['policy'] and fixtures.configuration() == reg['fixture_configuration'],
+            'Configuration changed')
+    return reg
+
+
+def generate():
+    reg = verify_sources()
+    plan = fixtures.plan()
+    require(sha256(encode(plan)).hexdigest() == reg['plan_sha256'], 'Sample plan changed')
+    public, labels, fingerprints = [], {}, set()
+    for case in plan:
+        measurements, truth = fixtures.render(case)
+        fingerprint = sha256(encode({k: v for k, v in measurements.items() if k not in ('id', 'group')})).hexdigest()
+        require(fingerprint not in fingerprints, 'Duplicate artificial sequence; no replacement')
+        fingerprints.add(fingerprint)
+        public.append(measurements)
+        labels[case['id']] = truth
+    save(OUT / 'public/sequences.json', {'cases': public})
+    save(OUT / 'labels/sequences.json', {'cases': labels})
+    save(OUT / 'generation.json', {'registration_sha256': digest(REG), 'cases': len(public),
+        'groups': dict(Counter(c['group'] for c in public)),
+        'public_sha256': digest(OUT / 'public/sequences.json'), 'labels_sha256': digest(OUT / 'labels/sequences.json'),
+        'unique_public_sequences': len(fingerprints)})
+    return {'generated': len(public), 'public_sha256': digest(OUT / 'public/sequences.json')}
+
+
+def prediction_read_boundary(event, args):
+    if event != 'open' or not isinstance(args[0], (str, bytes, os.PathLike)):
+        return
+    path = Path(os.fsdecode(args[0])).resolve()
+    require(not {'labels', 'scoring', 'private_truth', 'evaluation_only'} & set(path.parts),
+            'Prediction worker cannot open labels, scores or private geometry')
+    require(not path.is_relative_to(ROOT / 'data'), 'Prediction worker cannot read project data')
+    if path.name.startswith('evaluation'):
+        raise RuntimeError('Prediction worker cannot read evaluation artifacts')
+
+
+def worker(target):
+    sys.addaudithook(prediction_read_boundary)
+    resource.setrlimit(resource.RLIMIT_AS, (2**31, 2**31))
+    pools = threadpool_info()
+    require(pools and all(p['num_threads'] == 1 for p in pools), 'Numerical threads differ')
+    reg = verify_sources()
+    public_path = OUT / 'public/sequences.json'
+    generation = load(OUT / 'generation.json')
+    require(generation['registration_sha256'] == digest(REG)
+            and digest(public_path) == generation['public_sha256'], 'Public generation binding differs')
+    public = load(public_path)['cases']
+    camera = PublicCamera(fixtures.K, 128, 128, .02)
+    results, timings, checked = {}, [], 0
+    for case in public:
+        started = time.monotonic()
+        for source in ('baseline', 'refined'):
+            for frame in case[f'{source}_frames']:
+                for peak in frame['peaks']:
+                    _measurement(peak, camera, fixtures.INVERSE)
+                    checked += 1
+        results[case['id']] = compare_streams(case['baseline_frames'], case['refined_frames'],
+            case['selected_frames'], deadline=started+reg['resources']['per_case_budget_s'])
+        timings.append(time.monotonic()-started)
+    require(len(results) == reg['cases'], 'Case denominator changed')
+    prediction = {'kind': 'three_arm_abstract_temporal_predictions_v1', 'registration_sha256': digest(REG),
+                  'public_sha256': digest(public_path), 'cases': results,
+                  'measurements_strictly_checked': checked, 'labels_opened': False,
+                  'project_inputs_used': False, 'association_solver_runs': 0}
+    save(target, prediction)
+    save(target.with_suffix('.resources.json'), {'case_max_s': max(timings), 'case_sum_s': sum(timings),
+        'peak_rss_bytes': resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024,
+        'numerical_threads': [p['num_threads'] for p in pools], 'address_space_limits': list(resource.getrlimit(resource.RLIMIT_AS))})
+
+
+def predict(replay=False):
+    reg = verify_sources()
+    require(not (OUT / 'evaluation.json').exists(), 'Complete prediction replay before assessment')
+    target = OUT / ('predictions_replay.json' if replay else 'predictions.json')
+    require(not target.exists(), 'Never overwrite predictions')
+    env = dict(os.environ, PYTHONPATH=f'{ROOT / "dualstar_assoc"}:{ROOT / "scripts"}',
+               OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1', NUMEXPR_NUM_THREADS='1')
+    subprocess.run([sys.executable, str(Path(__file__).resolve()), 'worker', '--output', str(target)],
+                   cwd=ROOT, env=env, check=True, timeout=reg['resources']['worker_timeout_s'])
+    verify_sources()
+    generation = load(OUT / 'generation.json')
+    pred = load(target)
+    resources = load(target.with_suffix('.resources.json'))
+    require(resources['peak_rss_bytes'] < reg['resources']['memory_bytes']
+            and resources['case_max_s'] <= reg['resources']['per_case_budget_s'], 'Resource budget failed')
+    require(pred['registration_sha256'] == digest(REG)
+            and pred['public_sha256'] == generation['public_sha256'] == digest(OUT / 'public/sequences.json'),
+            'Prediction binding differs')
+    if replay:
+        require(target.read_bytes() == (OUT / 'predictions.json').read_bytes(), 'Predictions do not replay byte identically')
+        save(OUT / 'prediction_replay.json', {'equal': True, 'predictions_sha256': digest(target),
+                                           'resources_sha256': digest(target.with_suffix('.resources.json'))})
+    else:
+        save(OUT / 'prediction_lock.json', {'registration_sha256': digest(REG),
+            'generation_sha256': digest(OUT / 'generation.json'), 'public_sha256': digest(OUT / 'public/sequences.json'),
+            'predictions_sha256': digest(target), 'resources_sha256': digest(target.with_suffix('.resources.json')),
+            'labels_opened': False})
+    return {'replay': replay, 'predictions_sha256': digest(target), **resources}
+
+
+def locked_inputs():
+    reg = verify_sources()
+    lock, generation = load(OUT / 'prediction_lock.json'), load(OUT / 'generation.json')
+    require(lock['registration_sha256'] == generation['registration_sha256'] == digest(REG), 'Registration lock differs')
+    require(lock['generation_sha256'] == digest(OUT / 'generation.json')
+            and lock['public_sha256'] == generation['public_sha256'] == digest(OUT / 'public/sequences.json')
+            and lock['predictions_sha256'] == digest(OUT / 'predictions.json')
+            and lock['resources_sha256'] == digest(OUT / 'predictions.resources.json'), 'Prediction lock differs')
+    require(load(OUT / 'prediction_replay.json')['equal']
+            and digest(OUT / 'predictions_replay.json') == lock['predictions_sha256'], 'Prediction replay not verified')
+    require(digest(OUT / 'labels/sequences.json') == generation['labels_sha256'], 'Artificial labels changed')
+    return reg, load(OUT / 'public/sequences.json')['cases'], load(OUT / 'predictions.json')['cases']
+
+
+def summarize(rows):
+    results = {}
+    for arm in ARMS:
+        counts = {}
+        for kind in ('point_counts', 'association_counts'):
+            values = {k: sum(r[arm][kind][k] for r in rows) for k in ('TP', 'FP', 'FN')}
+            values['precision'] = values['TP']/(values['TP']+values['FP']) if values['TP']+values['FP'] else None
+            values['recall'] = values['TP']/(values['TP']+values['FN']) if values['TP']+values['FN'] else None
+            counts[kind] = values
+        results[arm] = {**counts,
+            'pure_complete_identities': sum(len(r[arm]['pure_complete_identity_ids']) for r in rows),
+            'eligible_tracks': sum(r[arm]['eligible_tracks'] for r in rows),
+            'impure_eligible_tracks': sum(r[arm]['impure_eligible_tracks'] for r in rows),
+            'identity_switches_eligible': sum(r[arm]['identity_switches_eligible'] for r in rows)}
+    return results
+
+
+def score():
+    from v4_psf_temporal_metrics_20261203 import score_case
+    reg, public, predictions = locked_inputs()
+    labels = load(OUT / 'labels/sequences.json')['cases']
+    rows, rollbacks = [], []
+    for case in public:
+        sid = case['id']
+        row = {'id': sid, 'group': case['group']}
+        for arm in ARMS:
+            row[arm] = score_case(case, labels[sid], predictions[sid][arm])
+        rows.append(row)
+        if predictions[sid]['guarded']['guard_receipt']['rolled_back']:
+            rollbacks.append({'id': sid, 'group': case['group']})
+    total = summarize(rows)
+    groups = {group: summarize([r for r in rows if r['group'] == group]) for group in fixtures.GROUPS}
+    lost = [{'id': r['id'], 'group': r['group'], 'lost': sorted(set(r['refined']['pure_complete_identity_ids'])
+                   - set(r['guarded']['pure_complete_identity_ids']))} for r in rows
+            if set(r['refined']['pure_complete_identity_ids'])-set(r['guarded']['pure_complete_identity_ids'])]
+    extra_fp = [{'id': r['id'], 'group': r['group'], 'delta':
+                 r['guarded']['association_counts']['FP']-r['refined']['association_counts']['FP']}
+                for r in rows if r['guarded']['association_counts']['FP'] > r['refined']['association_counts']['FP']]
+    extra_impure = [r['id'] for r in rows if r['guarded']['impure_eligible_tracks'] > r['refined']['impure_eligible_tracks']]
+    gates = {'strict_pure_complete_gain': total['guarded']['pure_complete_identities'] > total['refined']['pure_complete_identities'],
+             'no_per_case_pure_complete_losses': not lost, 'no_increased_association_false_pairs': not extra_fp,
+             'no_increased_impure_eligible_tracks': not extra_impure,
+             'no_point_TP_loss': total['guarded']['point_counts']['TP'] >= total['refined']['point_counts']['TP'],
+             'no_point_FP_increase': total['guarded']['point_counts']['FP'] <= total['refined']['point_counts']['FP'],
+             'at_least_one_switch_rollback': any(r['group'] in ('supported_to_fallback', 'fallback_to_supported',
+                 'supported_fallback_supported', 'alternating_support', 'irregular_timestamps') for r in rollbacks),
+             'byte_identical_prediction_replay': True}
+    result = {'kind': 'abstract_temporal_guard_evaluation_v1', 'registration_sha256': digest(REG),
+              'prediction_lock_sha256': digest(OUT / 'prediction_lock.json'), 'cases': len(rows),
+              'totals': total, 'groups': groups, 'rollbacks': rollbacks,
+              'per_case_correct_complete_identity_losses': lost, 'per_case_additional_false_pairs': extra_fp,
+              'per_case_additional_impure_eligible_tracks': extra_impure, 'gates': gates,
+              'numerical_gate_passed': all(gates.values()), 'rows': rows,
+              'project_metrics_updated': False, 'association_solver_runs': 0}
+    save(OUT / 'evaluation.json', result)
+    save(OUT / 'evaluation_lock.json', {'registration_sha256': digest(REG),
+              'evaluation_sha256': digest(OUT / 'evaluation.json'), 'labels_sha256': digest(OUT / 'labels/sequences.json'),
+              'prediction_lock_sha256': digest(OUT / 'prediction_lock.json')})
+    return {k: v for k, v in result.items() if k not in ('rows', 'groups')}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('mode', choices=('register', 'generate', 'predict', 'replay', 'worker', 'score'))
+    parser.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    if args.mode == 'worker':
+        worker(args.output)
+        return
+    actions = {'register': register, 'generate': generate, 'predict': predict,
+               'replay': lambda: predict(True), 'score': score}
+    print(json.dumps(actions[args.mode](), ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    main()

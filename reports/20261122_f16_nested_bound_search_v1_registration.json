@@ -1,0 +1,183 @@
+{
+  "run_id": "20261122_f16_nested_bound_search_v1",
+  "schema": "f16-nested-bound-search-registration-v1",
+  "method": "f16-artificial-nested-bound-search-v1",
+  "scope": "artificial N<=2 only; full eight-root rotation and spherical product coverage; conservative candidate output",
+  "files": {
+    "configs/f16_bound_search_20261121.json": "dae92348ee0e81672c7debf92dafa94bc5d7276a5292805993aa6675b53ece15",
+    "configs/f16_artificial_search.json": "2546940dd107b697a054e69963998da0943aa56666fd791cecd8776b321c879b",
+    "reports/f16_bound_search_contract_20261121.py": "1c66b7311daa340b1768a992a92fd4dbf0fdd007d0ac3f98434e35b1b6fa0887",
+    "reports/f16_bound_search_20261121.py": "b0059bb19387cafc6cbbc11c31459013a77ca0764b5051d379cf2b2e224021a7",
+    "reports/f16_bound_search_replay_20261121.py": "3f459bf4c5e8e4f340568c7ca624a82199dfb7289d94c1594705202d382a6165",
+    "reports/f16_bound_search_worker_20261122.py": "825b0e43299878c986c9d8c144a1f1615a31b15f81bc0492a2127596d4b00df7",
+    "reports/test_f16_bound_search_20261122.py": "e966f5ae77461258046f65182925eae7c903c80cb704163d9d1e9bfd42d58af6",
+    "dualstar_assoc/dualstar/baselines/f16_search.py": "613d6d745b5d4d43298c3a554cade6b7e18790d4b7cc0321c3995e5d3387f3a6",
+    "dualstar_assoc/dualstar/baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+    "dualstar_assoc/dualstar/baselines/f16_coverage.py": "72c505ab822483d771a7426fcf7c854ddd41a04c51018a2b660bff07221be22f",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/f16_coverage_contract.py": "021d2f4757aa94929da9417ce04b1dc25cb3d1f9465666882a0250b01ba07fda",
+    "技术实施方案_从零实现_完整版_20261117.md": "1145dad6b5d8f3333e97de6f1d0d1595bacb794cbda6c3652be2aa5e724f2da2",
+    "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581"
+  },
+  "contracts": {
+    "single_epoch_bound_queue": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "single_epoch_bound_queue",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "first_epoch",
+      "epsilon_rad": 0.02,
+      "input_sha256": "3dd8a761d7f85782e42969d80a22251f28618449ccf310e9920152c98368bd6c",
+      "rotations": 14,
+      "probes": 145,
+      "sphere_splits": 3,
+      "rotation_depth": 10,
+      "axis_control": false,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    },
+    "single_epoch_early_cutoff": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "single_epoch_early_cutoff",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "first_epoch",
+      "epsilon_rad": 0.02,
+      "input_sha256": "3dd8a761d7f85782e42969d80a22251f28618449ccf310e9920152c98368bd6c",
+      "rotations": 2,
+      "probes": 6,
+      "sphere_splits": 0,
+      "rotation_depth": 7,
+      "axis_control": false,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    },
+    "single_epoch_axis_grid": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "single_epoch_axis_grid",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "first_epoch",
+      "epsilon_rad": 0.02,
+      "input_sha256": "671a89d1fa829f418921cf7647ceb405aabc1e79cdc13fd17e7742f7eceba3cb",
+      "rotations": 0,
+      "probes": 8,
+      "sphere_splits": 0,
+      "rotation_depth": 0,
+      "axis_control": false,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    },
+    "all_epoch_ambiguous": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "all_epoch_ambiguous",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "all_epochs",
+      "epsilon_rad": 0.02,
+      "input_sha256": "ec28b0cd66ca98cbc89cbe3ce5206dcec23c0dd375c0bf2e1b1ae1604f705fbc",
+      "rotations": 0,
+      "probes": 8,
+      "sphere_splits": 0,
+      "rotation_depth": 0,
+      "axis_control": false,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    },
+    "all_epoch_exclusive_cutoff": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "all_epoch_exclusive_cutoff",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "all_epochs",
+      "epsilon_rad": 0.02,
+      "input_sha256": "7675a420bb4748be05a7c3560499156118793d1c78fd4c8dfedcc5a47476a5fa",
+      "rotations": 0,
+      "probes": 7,
+      "sphere_splits": 0,
+      "rotation_depth": 0,
+      "axis_control": true,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    },
+    "all_epoch_exclusive_full": {
+      "method": "f16-artificial-nested-bound-search-v1",
+      "case": "all_epoch_exclusive_full",
+      "shape": [
+        2,
+        2
+      ],
+      "mode": "all_epochs",
+      "epsilon_rad": 0.02,
+      "input_sha256": "7675a420bb4748be05a7c3560499156118793d1c78fd4c8dfedcc5a47476a5fa",
+      "rotations": 0,
+      "probes": 8,
+      "sphere_splits": 0,
+      "rotation_depth": 0,
+      "axis_control": true,
+      "rotation_root": "[-1,1]^3 normalized by pi; longest-axis bisection",
+      "translation_roots": "eight closed octants, oriented b=R^T t",
+      "queue": "max live verified upper at both levels; shallow stable sphere ties, deep stable rotation ties",
+      "visit": "initial octants T7..T0; then sphere probes with center witnesses; at most one sphere split per rotation box at depth>=6",
+      "confirmation_policy": "artificial_candidate_only"
+    }
+  },
+  "resources": {
+    "wall_seconds": 60,
+    "worker_internal_case_seconds": 50,
+    "memory_max_bytes": 2147483648,
+    "memory_swap_max_bytes": 0,
+    "tasks_max": 8,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "file_isolation": "bwrap_unshare_all_readonly_code_and_fixture_writable_output",
+    "network": "unshared"
+  },
+  "acceptance": [
+    "all eight initial roots remain in the product frontier",
+    "outer rotation and inner spherical queues are reconstructed independently",
+    "unprobed cells retain the complete graph upper",
+    "full matching competition is evaluated over every active product cell",
+    "checkpoint resume consumes the same frozen contract and preceding digest",
+    "all outputs remain artificial candidate evidence and cannot confirm a match"
+  ],
+  "policy": {
+    "truth_read": false,
+    "formal_reference_admitted": false,
+    "production_source_modified": false,
+    "pilot32_eligible": false
+  },
+  "registered_at": "2026-11-22T00:28:14.719069+08:00"
+}

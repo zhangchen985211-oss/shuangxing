@@ -1,0 +1,110 @@
+{
+  "approved_gates": 0,
+  "formal_families": 0,
+  "generation_authorized": false,
+  "history": {
+    "historical_unrecorded_batches": "unknown",
+    "known_base_family_union": 52,
+    "known_distinct_v41_dev_families": 2,
+    "known_legacy_training_families_already_in_control": 12,
+    "known_legacy_training_registrations": 7,
+    "known_v41_dev_registrations": 2,
+    "legacy_control_base_families": 50,
+    "legacy_sequence_metadata_rows": 400,
+    "legacy_source_fingerprint_matches": true,
+    "legacy_splits_family_counts": {
+      "test": 10,
+      "train": 35,
+      "validation": 5
+    },
+    "legacy_version": "4.0.0-research",
+    "metadata_and_receipt_sha256": {
+      "data/v4_1_dev_preflight/20261120_v4_1_dev_preflight_v1/audit.json": "7e69e1823cd0ebd131e414569a076ce65953c917b10bf9ab4fe4e7b7e74d2fce",
+      "data/v4_1_full_dev/20261120_v4_1_full_dev_v1/generation_audit.json": "a3db66f1e11117148ef395061cb1109264a531c8e6e0a4bd7671e1c0c4370925",
+      "docs/\u5ba1\u67e5\u9644\u4ef6/v4.1\u6b63\u5f0f\u6279\u8bbe\u8ba1\u8349\u6848_v0.1.md": "fa461ead50e2bd1874b7a7a3c4f84d43e0dd696a302fd702825c6b6332fa6947",
+      "reports/20261119_v4_candidate_g0_v1_registration.json": "280acee92464816edb8d347cdd41e1e53b5e98540add178b502aa043f51f99ed",
+      "reports/20261119_v4_f0_tracking_v1_registration.json": "d9c884d642c147514276e6b097181285dd6b81df8662465226aa988d49a5fab9",
+      "reports/20261119_v4_f0_train_v1_registration.json": "0360967516282557fe0fa13ef75ceafcc2221459909226945a1d35767d63a78b",
+      "reports/20261119_v4_rank_ablation_v1_registration.json": "a2d85c412735ad49eaa70a34ee4f1b2952037f2f852532e26736db982f29768c",
+      "reports/20261119_v4_rank_seed_ablation_v1_registration.json": "2a4f796793d8d1d298245b4ce1584a730341bf97a85d635228674f8f7b8547c8",
+      "reports/20261119_v4_tracklets_v1_registration.json": "fc7e33bc064a7cf63081d86b098d8ec949600554a3a8cc51443a07ea345253b8",
+      "reports/20261120_v4_1_dev_preflight_v1_registration.json": "865b55e95d8322da411829764d23fb75c3080976fffddcbd8bdf91ce8b0f6b8e",
+      "reports/20261120_v4_1_full_dev_v1_registration.json": "7f09e82aab71ce0ce8fd3b40dddea85908f3103489692edc07c115b40f24b224",
+      "reports/20261120_v4_1_g1_entry_v2_registration.json": "b56367038b6cae3233dbef469f7e0bc38d4bd3491273b9a15856be1516de7389",
+      "reports/20261120_v4_partial_unknown_train_v1_registration.json": "e42f2bd0008b4395d921f311898a24d47ccdf1c2c7a9885d5c7ee22df424f1fc",
+      "reports/v4_1_g1_entry_v2_audit_20261120.json": "d0f8a77e5ead9ea8193ce6cf81c118f5ff7dc772f5a85d94a5922963e9b4ce48",
+      "scripts/audit_v4_1_g1_readiness.py": "70dc854f58adc14c9ca9893f5bde443756617f3e8ae58c9d2973ba9832584adb",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/README.md": "bdeea4183dd928f1dae1389108056f0b134983c500777dc62371b88baec91a25",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/configs/manifest.json": "053b44eed6a730ad7e6c04c8ea17d298c3ed22f42424b66107e0eb1e68185349",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/configs/splits.json": "f932ce28a57375a3477459fb3f51b143a307ada8c311a42364c410a8e481a37a",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/reports/environment.json": "371b4e0144da14dfb05f6d0bccf270bb362f2f60eb2103f48d3461acb742514c",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/reports/release_inventory.json": "d3cf672459b4888b07cc0882cc76d160f53a14823f8a283f6a8fae44c8f179a6",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/reports/sequence_catalog.csv": "2582749469b1c386b6c6ad8f093ffe54145ac6cb354a5f5d7ed7ae4f96811eb4",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/requirements-lock.txt": "8753a75ad90355906a98e484628f1dc6062ede3877b2be249c36dcadfc64ab96",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/design.py": "a862df586b8d30b16f002de88130f9961d290efd9b48ab4487b61ebb81b9ed32",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/generate.py": "ef127ca047f02879f6872abd588df95b915182e297c0dfdcedf4774feeab3750",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/legacy_geometry.py": "0841d5ca8a2faea2b6fbbd79a5da1a0b8b9b1d46dfab7d885a9b357a1f77be8f",
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/orbit_core.py": "53e7164a90ffa745b3a5b5a803bc8a0ec57f8e4ca7f74e81719ed320f57f5028"
+    },
+    "payloads_opened": false,
+    "real_catalog_signoff": "pending"
+  },
+  "host": {
+    "actual_acl": "unverified",
+    "actual_user_project_quota": "unverified",
+    "approved_run_root": "pending",
+    "bwrap_and_prlimit_present": true,
+    "environment": "shuangxing",
+    "g1_fixture_runtime_versions_match": true,
+    "observed_at_shanghai": "2026-11-20T16:55:54+08:00",
+    "production_peak_space_and_failure_persistence": "unverified",
+    "production_worker_capacity": "unverified",
+    "quota_client_present": false,
+    "same_filesystem_by_device": false,
+    "scope": "current shell and workspace parent only",
+    "shell_rlimit_as_bytes": [
+      -1,
+      -1
+    ],
+    "shell_rlimit_fsize_bytes": [
+      -1,
+      -1
+    ],
+    "shell_temp_parent": {
+      "available_inodes": 50567338,
+      "available_to_unprivileged_bytes": 42922909696,
+      "filesystem_type": "ext4",
+      "mode_octal": "1777",
+      "mount_quota_options_visible": []
+    },
+    "versions": {
+      "numpy": "2.5.5",
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "visible_logical_cpus": 28,
+    "workspace_data_parent": {
+      "available_inodes": 120898703,
+      "available_to_unprivileged_bytes": 877062295552,
+      "filesystem_type": "ext4",
+      "mode_octal": "0775",
+      "mount_quota_options_visible": []
+    }
+  },
+  "pending": [
+    "history_coverage_and_use_permission",
+    "actual_rng_domains_and_coordinate_provenance",
+    "data_custodian_and_independent_reviewer",
+    "production_filesystem_quota_acl_and_peak_budget",
+    "formal_entry_freeze_and_failure_persistence",
+    "G1_signature"
+  ],
+  "planned_raw_pixels_only": {
+    "bytes": 3837788160,
+    "frames": 7320
+  },
+  "release_authorized": false,
+  "scoring_authorized": false,
+  "status": "G1_LOCAL_METADATA_CHECKED_ADMIN_REVIEW_PENDING"
+}

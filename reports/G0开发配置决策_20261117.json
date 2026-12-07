@@ -1,0 +1,61 @@
+{
+  "recorded_at": "2026-11-17T23:42:18.994837+08:00",
+  "solver_source_hash": "13eb312e8d3583693a1fc1bc60b13da4abf28cde320ab0798f5260c63ae9ea1e",
+  "final_configuration_freeze": "not_ready",
+  "confirmation_policy": "candidate_only",
+  "evidence": "reports/g0_dev_full_comparison_20261117_final/validation.json",
+  "validated_runs": 24,
+  "distinct_dev_parents": 11,
+  "development_findings": {
+    "N5_exhaustive_one_subset": {
+      "completed": 120,
+      "total": 120,
+      "time_s": 24.72659433633089,
+      "candidate_correct": true
+    },
+    "N6_exhaustive_one_subset_high_budget": {
+      "strata_completed": 6,
+      "mappings_each": 720,
+      "candidate_correct_strata": 5,
+      "incorrect_stratum": "zero_motion_d0",
+      "time_range_s": [
+        141.13389873784035,
+        191.002448273357
+      ]
+    },
+    "N7_K2_beam128": {
+      "true_mapping_linear_rank": 296,
+      "candidate_correct": false,
+      "cause": "true mapping truncated before refinement"
+    },
+    "N7_K2_beam512_dev_v1": {
+      "completed": 512,
+      "planned": 512,
+      "time_s": 101.83602419495583,
+      "candidate_correct": true,
+      "scope": "adaptive dev diagnosis, higher budget"
+    },
+    "zero_motion_one_subset": {
+      "discrete_schedule_completed": true,
+      "candidate_correct": false,
+      "candidate_J": 171.3311615008431
+    },
+    "zero_motion_four_subsets": {
+      "completed": 440,
+      "planned": 720,
+      "time_s": 290.3036787202582,
+      "candidate_correct": true,
+      "candidate_J": 2.0055250503599953,
+      "reference_complete": false,
+      "cause_supported": "single-subset local initialization did not find the lower-cost true mapping in this example; identity non-identifiability is not established"
+    }
+  },
+  "next_gate": [
+    "Develop and version a public-input seed/candidate scheduling strategy that preserves difficult-layer quality within a declared budget; keep all current comparator failures.",
+    "Run the remaining pre-registered pilot parents under a frozen candidate strategy before calibration.",
+    "Proceed with Epoch-vote and F16/M0 specifications as candidate-only baseline development; implement TCA independently after artificial bound tests."
+  ],
+  "thresholds_calibrated": false,
+  "calibration_or_test_association_runs": 0,
+  "limits": "11 strata first parents with repeated adaptive trials are not an independent accuracy estimate; no continuous global optimum or identity certificate is claimed."
+}

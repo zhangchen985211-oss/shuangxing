@@ -1,0 +1,34 @@
+{
+  "address_space_bytes": 2147483648,
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "machine": "x86_64",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "job": {
+    "generation_authorized": false,
+    "kind": "fixture-g1-render-wiring-v1",
+    "release_authorized": false,
+    "scoring_authorized": false
+  },
+  "run_id": "20261120_v4_1_g1_render_wiring_v1",
+  "scope": "fixture_only",
+  "source_sha256": {
+    "dualstar_assoc/tests/test_v4_1_g1_rendering.py": "1a69a81dd5b92eac62266a0912d2669c5d18003597760079a5586aeb3087e891",
+    "reports/20261120_v4_1_full_dev_v1_registration.json": "7f09e82aab71ce0ce8fd3b40dddea85908f3103489692edc07c115b40f24b224",
+    "reports/v4_1_g1_artificial_audit_20261120.json": "4c9ad565072dd90615015296bf37cf0f94066258c68e7fc30a4ebcc97f1f48ac",
+    "scripts/audit_v4_1_g1_render_wiring.py": "8a1308266d6e64aba7d8eb826f5f5d6792b7cd78f952340eaaf52b42608391f1",
+    "scripts/run_v4_1_g1_render_wiring.py": "f13aef5b83c507d8ef2b263a83d1c5119793bda691c2c32372280d5a74f8e33b",
+    "scripts/run_v4_1_g1_render_wiring_screen.sh": "c0ca44c1c6c93792e2b3eff7c301ecd3f22b39b714dffc6491ad866dac5c0490",
+    "scripts/v4_1_g1_rendering.py": "054a192791343631f16837b691beb4bac9963d533eaed975d4cf53b707e13081",
+    "scripts/v4_1_g1_sampling.py": "edb23c060b94e0af9868c05d5bbe857534ec7bb125f709d86427a7a8c688d916",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/design.py": "a862df586b8d30b16f002de88130f9961d290efd9b48ab4487b61ebb81b9ed32",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/legacy_geometry.py": "0841d5ca8a2faea2b6fbbd79a5da1a0b8b9b1d46dfab7d885a9b357a1f77be8f",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/orbit_core.py": "53e7164a90ffa745b3a5b5a803bc8a0ec57f8e4ca7f74e81719ed320f57f5028"
+  },
+  "timeout_s": 90
+}

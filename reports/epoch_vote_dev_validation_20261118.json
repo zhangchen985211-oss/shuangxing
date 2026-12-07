@@ -1,0 +1,138 @@
+{
+  "recorded_at": "2026-11-18T10:32:09.774559+08:00",
+  "status": "artifacts_and_replays_validated",
+  "run_count": 3,
+  "distinct_dev_parents": 3,
+  "method_quality": "all_three_mappings_incorrect",
+  "confirmation_policy": "candidate_only",
+  "independent_risk_claim": false,
+  "prediction_config_input_source_and_score_hashes_verified": true,
+  "records": [
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_01",
+      "run_meta_sha256": "a2ae073612cb61a65bf58b1549b2512097a40bc522a4f5fd7c0d394f25a18e5c",
+      "prediction_sha256": "e2596b27f172ec4f75ccee4bfa8eb8b733078c8ee56ff31836890b6b4d3c55fb",
+      "diagnostics_sha256": "0193f996b1da93923af35e0664805bc2514201e4255c23908912663a8c86a880",
+      "score_sha256": "bcc0449b13870465d4b9a021bcc8a0a553a69bf38c7e7100f0aa227bc959c38f"
+    },
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_02",
+      "run_meta_sha256": "255d584f6504ad10624bb19a6ae3326b64c044e8e2030aa893eeaeb73caf0fc3",
+      "prediction_sha256": "72a5fc81c0dac6518b71aa3be78839d864a8355ccdf334477fde3b1ab9ec83a7",
+      "diagnostics_sha256": "9b3a4bc6e0bd456bf52ccab05342b8e9b8a4a2675b203f3fa3590dfbae215454",
+      "score_sha256": "33f9fd43f87637fba16cdc70fc2aa3edb056e61ec5bbd6742624e7d8e5a8f802"
+    },
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_03",
+      "run_meta_sha256": "f59c93eca26d93bdd64b5dc00a2edcd8e470f89b89103e4e76a5527049efe75a",
+      "prediction_sha256": "0fd89398daac98c93d4106f7cb66530f17cff4a54ebfba8f422b617d28bf8dcb",
+      "diagnostics_sha256": "2062504f18280b3f419a761c8f7cc0fa6a149d74e5965811018180b8194b231f",
+      "score_sha256": "afb4a204d12fbe6f846a2824255c1681ef9404590c0646e14cf6b7fa8bf10a2a"
+    }
+  ],
+  "rows": [
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_01",
+      "scene_id": "061f0a8a68cf59d3",
+      "N": 5,
+      "K": 2,
+      "elapsed_s": 31.93869069032371,
+      "J": 17839.562501622288,
+      "q": 3567.9125003244576,
+      "correct_edges": 1,
+      "total_edges": 5,
+      "mapping_correct": false,
+      "completion_state": "complete",
+      "reason_codes": "",
+      "replay_status": "passed",
+      "per_epoch": [
+        {
+          "mappings_total": 120,
+          "planned_fits": 120,
+          "mappings_completed": 120,
+          "completion_state": "complete",
+          "candidate_count": 84
+        },
+        {
+          "mappings_total": 120,
+          "planned_fits": 120,
+          "mappings_completed": 120,
+          "completion_state": "complete",
+          "candidate_count": 81
+        }
+      ],
+      "source_hash": "96984ee9a1e32c4258d5b588eafbdce72c575fe670e3fe8f4c339eb75f24d07f"
+    },
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_02",
+      "scene_id": "3f07a7f2ce955a86",
+      "N": 7,
+      "K": 2,
+      "elapsed_s": 45.869277213700116,
+      "J": 1016455.4696299171,
+      "q": 112939.49662554634,
+      "correct_edges": 1,
+      "total_edges": 7,
+      "mapping_correct": false,
+      "completion_state": "incomplete",
+      "reason_codes": "VOTE_TIE",
+      "replay_status": "passed",
+      "per_epoch": [
+        {
+          "mappings_total": 5040,
+          "planned_fits": 128,
+          "mappings_completed": 128,
+          "completion_state": "beam_complete",
+          "candidate_count": 61
+        },
+        {
+          "mappings_total": 5040,
+          "planned_fits": 128,
+          "mappings_completed": 128,
+          "completion_state": "beam_complete",
+          "candidate_count": 75
+        }
+      ],
+      "source_hash": "96984ee9a1e32c4258d5b588eafbdce72c575fe670e3fe8f4c339eb75f24d07f"
+    },
+    {
+      "run": "runs/20261118_epoch_vote_dev/layer_03",
+      "scene_id": "6a5cd909e1b1bc3f",
+      "N": 6,
+      "K": 3,
+      "elapsed_s": 232.59098085667938,
+      "J": 160317.4696341811,
+      "q": 12332.113048783162,
+      "correct_edges": 0,
+      "total_edges": 6,
+      "mapping_correct": false,
+      "completion_state": "incomplete",
+      "reason_codes": "EPOCH_INCOMPLETE|VOTE_TIE|TIMEOUT",
+      "replay_status": "passed",
+      "per_epoch": [
+        {
+          "mappings_total": 720,
+          "planned_fits": 720,
+          "mappings_completed": 376,
+          "completion_state": "incomplete",
+          "candidate_count": 260
+        },
+        {
+          "mappings_total": 720,
+          "planned_fits": 720,
+          "mappings_completed": 391,
+          "completion_state": "incomplete",
+          "candidate_count": 265
+        },
+        {
+          "mappings_total": 720,
+          "planned_fits": 720,
+          "mappings_completed": 395,
+          "completion_state": "incomplete",
+          "candidate_count": 269
+        }
+      ],
+      "source_hash": "96984ee9a1e32c4258d5b588eafbdce72c575fe670e3fe8f4c339eb75f24d07f"
+    }
+  ]
+}

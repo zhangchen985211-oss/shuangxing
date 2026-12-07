@@ -1,0 +1,342 @@
+{
+  "arms": {
+    "linear": {
+      "arm": "linear",
+      "configuration": {
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "solver": {
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "max_nfev": 80,
+          "method": "g0-v4-covariant-beam-v1",
+          "objective_version": "objective_v2",
+          "ranking": "linear_essential_seed_then_objective_v2_all_mappings",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        }
+      },
+      "subsets": 1
+    },
+    "norm_e": {
+      "arm": "norm_e",
+      "configuration": {
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "solver": {
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "max_nfev": 80,
+          "method": "g0-v4-rank-norm_e-v1",
+          "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+          "objective_version": "objective_v2",
+          "ranking": "normalized_rank2_then_essential_projection_objective_v2",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        }
+      },
+      "subsets": 1
+    },
+    "norm_r2": {
+      "arm": "norm_r2",
+      "configuration": {
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "solver": {
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "max_nfev": 80,
+          "method": "g0-v4-rank-norm_r2-v1",
+          "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+          "objective_version": "objective_v2",
+          "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        }
+      },
+      "subsets": 1
+    }
+  },
+  "artifact_sha256": {
+    "configs/v4_candidate_g0_v1.json": "b451b85fefaf1998fce7fc224662f4119cd4511b4c704f6b06ffc507961c2827",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/eval_protocol.yaml": "74051974c51054d6d5884b22e142ac4a5bf4a7e6f93aeb33dbbdd5a5079a3829",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u5019\u9009\u5173\u8054\u4e0e\u8bc4\u5206\u5f00\u53d1\u534f\u8bae_v1.0.md": "f57f242ea16ec57833d9e396699eabf546672cc770d4ac14bb3429c404c807ac",
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/baselines/g0_v4.py": "7b4127f7c64569d385442be88ab1214ec7b38613a0de1ffef1bee7583709f2cc",
+    "dualstar_assoc/dualstar/baselines/g0_v4_rank.py": "7a448c9df0a2a0d3acc1ae75fea01c00bbf713c67aae253857f9bf9660f1a191",
+    "dualstar_assoc/dualstar/evaluation/v4_candidate_metrics.py": "6c83be9005b58655ed689a4e907fb6edf26ee964cb2535012e5ccacbaecabde6",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/geometry/__init__.py": "d48a8b1450c26279372cc47337ec845b33302906f4b39d6f6bed84558016d812",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/geometry/objective_v2.py": "9124b7d2dc68ddf153ef6dd531bc6d79bc7fdaaa51d4cfeeb8e731f705d05c12",
+    "dualstar_assoc/dualstar/geometry/refinement.py": "1f4bdf75dd5098b823ec2f5f1d2865d2e8a5356dda004f557cb4965fecd3143f",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_candidate.py": "2eb17106cbd9c1c2222e44ce730bf9678d92aab853e9406f235117dbc8d31001",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/dualstar/io/v4_tracklets.py": "748b10267b5e209e91edee06f7a19d589424a252e8665b2990a9b7292b7fe239",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+    "dualstar_assoc/tests/test_v4_candidate.py": "5afb26e3ac4eb09782c4b0ba8e49f2fea7394e5299036ec69ce9cac4ceebb66b",
+    "dualstar_assoc/tests/test_v4_candidate_metrics.py": "22f31b058309a54208b0d9e1334f2630dee7cd9979facb6c5f0c7ac15ed82898",
+    "dualstar_assoc/tests/test_v4_candidate_pipeline.py": "e975bb684b1531c2aae9e0826175d7e60663d8ffaf6762e2401a0a654f57a990",
+    "reports/20261119_v4_candidate_g0_v1_registration.json": "280acee92464816edb8d347cdd41e1e53b5e98540add178b502aa043f51f99ed",
+    "reports/20261119_v4_f0_tracking_v1_registration.json": "d9c884d642c147514276e6b097181285dd6b81df8662465226aa988d49a5fab9",
+    "reports/20261119_v4_tracklets_v1_registration.json": "fc7e33bc064a7cf63081d86b098d8ec949600554a3a8cc51443a07ea345253b8",
+    "reports/v4_candidate_synthetic_validation_20261119.json": "c1dda909b80511950a4af2e9afa1957121781eb21fa26e9d969b9927952455e0",
+    "reports/v4_f0_tracking_validation_20261119.json": "ee09b1cfb86065984018f30c39346ec3c19013b2bc9f7ecb60d4ee835e7f25ca",
+    "reports/v4_tracklets_validation_20261119.json": "e079f155520c7a2c3effd4cabd8db6575a094d6b4710db7a67573750d11af0af",
+    "runs/20261119_v4_candidate_g0_v1/predictions_frozen.json": "3d1c059f6e0b2d18d27f466666cec7295603880b51bd8735def0413a257da9cb",
+    "runs/20261119_v4_f0_tracking_v1/audit.json": "1ce5f6b29cb5344038d955417d13cccb442d77fd6a63cf66b1c56a541f053926",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0018/payload/result.json": "6333aa711f6f3bbcf2e11ba87f01c0e2cdea4b5ca9c89544cf55fcd242474550",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0054/payload/result.json": "affe71275d6a0e3fcb2974b01c69fc0d88b9c619c6793d6b48983ca87520cbd0",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0193/payload/result.json": "b6688a4216f6499c512276bda036312e13452155ebcc714a52481fa9e72b9fca",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0272/payload/result.json": "a6ede645e19b95400939f5f1e1f6534b7dc25eebf6157e1fe43665f17fb472c9",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0284/payload/result.json": "e1d8730d1602f48327be85c6bc92364c1a03d72f9f0712bc6b20576e1ede973b",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0330/payload/result.json": "b8b0f54b979a7ddcd3492e820b8fbbe69cc5a27edc97127ea24809e8755e4295",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0360/payload/result.json": "d14a6a81c65cdea8cbdc08421cd10c5f28479bd9928a259e6615c1b652e5182c",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0366/payload/result.json": "3a21edf89caa799c87e9ecc93d90d63ec794202a43ae876a0fc68148897ecbca",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0368/payload/result.json": "2563db0f34770078b816c631401b088c1f6021b5be15856dcb476e3ae9d6857f",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0369/payload/result.json": "70542d1b984921f21b4784889d60c444e1280564578d8a5cc82fbc52cbb0807b",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0372/payload/result.json": "c039b99de87d1b77f3dd58094fee67beaaad23890c02f17a48c6af68415f38b0",
+    "runs/20261119_v4_f0_tracking_v1/scenes/S0385/payload/result.json": "7f2f6d0c6e225a061287fef098b0e5cf016144c0e56ea679aeaa183b16929285",
+    "runs/20261119_v4_tracklets_v1/audit.json": "c0d5b87bc9ea56dd303bdd84ad17bde34a4e23f7dd4445a82fa712d7e088fc0f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0018/payload/result.json": "ee536373a07a47a12147f6297e31598a7b2054db2d07a8dc5dd3c76b226d18d4",
+    "runs/20261119_v4_tracklets_v1/scenes/S0054/payload/result.json": "72bf78bccc37bfb76bf209cd0a5f37982ede2954ef0aeda60b1ecb4559b6ede0",
+    "runs/20261119_v4_tracklets_v1/scenes/S0193/payload/result.json": "df9bd98b8e4eff492748527a39a2d17eb47dcd8b0214f0d9df6fa87bdaeb26bb",
+    "runs/20261119_v4_tracklets_v1/scenes/S0272/payload/result.json": "c3c30c27116f4d254103e9ec153f9b52bdbf97010c6205dbda0b052d0f2ef484",
+    "runs/20261119_v4_tracklets_v1/scenes/S0284/payload/result.json": "5135d7829efa85a84c82aa2d7614febb6a24a8f85b59a338d82b9064a39387dc",
+    "runs/20261119_v4_tracklets_v1/scenes/S0330/payload/result.json": "7b72079f2fcf5479fd5d89d716a578f3b874e7963dc5b7c2bd8077e919882f22",
+    "runs/20261119_v4_tracklets_v1/scenes/S0360/payload/result.json": "6bdd8f9d10d13d045e820ed01b946fbf0717b5f5e3a3e8b35b30284dd4c1d97f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0366/payload/result.json": "d50e928191a5c7e19b0e9383057bf01b077d0fd5838ea7fd1f25d54e2de9f745",
+    "runs/20261119_v4_tracklets_v1/scenes/S0368/payload/result.json": "ff31a74feeea73fea4c47b24d2d5002ccc2621e60b06e58d1577fa6b4f6d2369",
+    "runs/20261119_v4_tracklets_v1/scenes/S0369/payload/result.json": "749e3ac9ca16102f6a761a1db43b73eef726e5bdcbacd66db91475383d7fb0dd",
+    "runs/20261119_v4_tracklets_v1/scenes/S0372/payload/result.json": "7b518e405350b0b8b9f9cc0b4433e66ffba8139676feeae2b699807a9cb5196f",
+    "runs/20261119_v4_tracklets_v1/scenes/S0385/payload/result.json": "db91b04ddaaa4251804d549f4c70bba0c96d71e960cc86c06657a215f94cdf18",
+    "runs/logs/20261119_v4_candidate_focused_tests.log": "e38683330f5d72d230be0e95a46f1addf96d55154f6754f01afb6a4021ed40e1",
+    "runs/logs/20261119_v4_candidate_full_tests.log": "4f1fd83ead09a3f2d5bcbc092242b7ee539337d53bcb349c1299080da5d27bee",
+    "runs/logs/20261119_v4_candidate_legacy_hash_check.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/evaluate_v4_candidate_train.py": "74bd7360151f16dea846a63b438e3949e3fcc6f4314a822d8035025bd8b6a699",
+    "scripts/evaluate_v4_rank_train.py": "22d0a99a2176c94e3fb75c965686f9aa766c812748e350ef4b3d6dbee12ec8e5",
+    "scripts/run_v4_candidate_train.py": "c0468c6372a55b3ffd607e8707ef1eafd424bbfea5fea660d141c0495fe64413",
+    "scripts/run_v4_rank_train.py": "7bd49b60a5f557137876f7f9f62eaf24b92e1ce2fd5c97b2eb8f7747f064a9a8",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+    "scripts/v4_candidate_worker.py": "441c498ce057bd69f6ea03e57ec4a7ae86f0194a96df6a9f3771290ad9babd0e",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+    "scripts/v4_rank_train_worker.py": "b31a918afd0bf210a680a83247faf389de41020e6f193e7b19ec69296b359a90",
+    "scripts/v4_tracklets_worker.py": "44a278865c49c555e7ee1fea3343f1b1353ef54a8bc551dcf3b9e49338b49a20"
+  },
+  "eval_protocol_sha256": "74051974c51054d6d5884b22e142ac4a5bf4a7e6f93aeb33dbbdd5a5079a3829",
+  "evaluation_source_sha256": "3c418c24d9c865e1b2708d91365d537b48d45a7487c7eaf17e5f509e762c94c9",
+  "inputs": {
+    "S0018": {
+      "selected_raw_view_sha256": "9adbf29f1a689c0dd5ab806e1c6c4547851cbffa5d05c0a288aca531f73e12bc",
+      "tracking_sha256": "6333aa711f6f3bbcf2e11ba87f01c0e2cdea4b5ca9c89544cf55fcd242474550"
+    },
+    "S0054": {
+      "selected_raw_view_sha256": "a18bdbee68ff9f5eb09ceddd488d9e91dd71d7cbbb576f7a9a898d029443907a",
+      "tracking_sha256": "affe71275d6a0e3fcb2974b01c69fc0d88b9c619c6793d6b48983ca87520cbd0"
+    },
+    "S0193": {
+      "selected_raw_view_sha256": "eb13a522444746640bffb491d446e52a190431bfb79b7833f0c29f78d1f4da4b",
+      "tracking_sha256": "b6688a4216f6499c512276bda036312e13452155ebcc714a52481fa9e72b9fca"
+    },
+    "S0272": {
+      "selected_raw_view_sha256": "a32a49ee25e460950cfff82183b27219107bfb3c07e8b878c31dc593fcc3fc7e",
+      "tracking_sha256": "a6ede645e19b95400939f5f1e1f6534b7dc25eebf6157e1fe43665f17fb472c9"
+    },
+    "S0284": {
+      "selected_raw_view_sha256": "5b396414b638421022e01d1d67d2edc7c807376c8aa77affcab9f23a81ce633d",
+      "tracking_sha256": "e1d8730d1602f48327be85c6bc92364c1a03d72f9f0712bc6b20576e1ede973b"
+    },
+    "S0330": {
+      "selected_raw_view_sha256": "8eea22cf23c664d091a85466140616b2912891205a751e7d0513fcc6d336cdae",
+      "tracking_sha256": "b8b0f54b979a7ddcd3492e820b8fbbe69cc5a27edc97127ea24809e8755e4295"
+    },
+    "S0360": {
+      "selected_raw_view_sha256": "47ce630f5168886b49324167d615813c3e7d0ad6973542348b4114cbdcd89cf2",
+      "tracking_sha256": "d14a6a81c65cdea8cbdc08421cd10c5f28479bd9928a259e6615c1b652e5182c"
+    },
+    "S0366": {
+      "selected_raw_view_sha256": "f72959d5c5bc8cb47d041e0586e22107b2f24262bc698dc68d81db31a9f5128f",
+      "tracking_sha256": "3a21edf89caa799c87e9ecc93d90d63ec794202a43ae876a0fc68148897ecbca"
+    },
+    "S0368": {
+      "selected_raw_view_sha256": "051e4eca21e1db9a240da1aa63c7250497141d853d3c016df12040d7cfd3fdab",
+      "tracking_sha256": "2563db0f34770078b816c631401b088c1f6021b5be15856dcb476e3ae9d6857f"
+    },
+    "S0369": {
+      "selected_raw_view_sha256": "f0d4fd8f44d399bf940b23c8e148f1e5ac5d53c0b387e8d81e39e36eddb6392a",
+      "tracking_sha256": "70542d1b984921f21b4784889d60c444e1280564578d8a5cc82fbc52cbb0807b"
+    },
+    "S0372": {
+      "selected_raw_view_sha256": "dc18bd5f9efe5e575cd4f55182453187ca31663ea5d95124f9536db47af07625",
+      "tracking_sha256": "c039b99de87d1b77f3dd58094fee67beaaad23890c02f17a48c6af68415f38b0"
+    },
+    "S0385": {
+      "selected_raw_view_sha256": "611991fef09f69fd0c3c5ea8c24ae64a448adb88c50baaa53704fa3dacbfe7ab",
+      "tracking_sha256": "7f2f6d0c6e225a061287fef098b0e5cf016144c0e56ea679aeaa183b16929285"
+    }
+  },
+  "kind": "v4_train_control_rank_ablation_v1",
+  "memory_as_bytes": 2147483648,
+  "role": "train_only_development",
+  "roster": [
+    "S0018",
+    "S0054",
+    "S0193",
+    "S0272",
+    "S0284",
+    "S0330",
+    "S0360",
+    "S0366",
+    "S0368",
+    "S0369",
+    "S0372",
+    "S0385"
+  ],
+  "runtime_versions": {
+    "numpy": "2.5.5",
+    "opencv": "5.0.0",
+    "python": "3.12.16",
+    "scipy": "1.18.1"
+  },
+  "seed_parent": null,
+  "seed_rule": {
+    "control_subsets": 1,
+    "eligibility_scope": "development_only_not_a_release_gate",
+    "experimental_subsets": 4,
+    "minimum_gain_in_correct_beam_count": 1,
+    "refine_seeds": 4,
+    "require_complete_no_timeouts_in_all_rank_arms": true,
+    "require_correct_in_beam_but_not_winner": true,
+    "require_exact_linear_control_replay": true,
+    "selection_order": [
+      "max_correct_in_beam",
+      "max_correct_anonymous_mapping",
+      "min_FP",
+      "norm_e_before_norm_r2"
+    ]
+  },
+  "stage": "rank",
+  "worker_allowlist": {
+    "code": [
+      "scripts/v4_f0_worker.py",
+      "scripts/v4_tracklets_worker.py",
+      "dualstar_assoc/dualstar/__init__.py",
+      "dualstar_assoc/dualstar/f0.py",
+      "dualstar_assoc/dualstar/io/__init__.py",
+      "dualstar_assoc/dualstar/io/v4_reader.py",
+      "dualstar_assoc/dualstar/schema.py",
+      "dualstar_assoc/dualstar/io/v4_tracklets.py",
+      "dualstar_assoc/dualstar/geometry/__init__.py",
+      "dualstar_assoc/dualstar/geometry/essential.py",
+      "dualstar_assoc/dualstar/geometry/objective.py",
+      "scripts/v4_candidate_worker.py",
+      "scripts/v4_candidate_artifacts.py",
+      "dualstar_assoc/dualstar/baselines/g0_v4.py",
+      "dualstar_assoc/dualstar/io/v4_candidate.py",
+      "dualstar_assoc/dualstar/geometry/objective_v2.py",
+      "dualstar_assoc/dualstar/geometry/refinement.py",
+      "scripts/v4_rank_train_worker.py",
+      "dualstar_assoc/dualstar/baselines/g0_v4_rank.py"
+    ],
+    "input": [
+      "/input/<opaque_id>/raw_view.json",
+      "/config.json"
+    ],
+    "network": false,
+    "persistent_output": [
+      "/output"
+    ],
+    "system_ro": [
+      "/usr",
+      "/lib",
+      "/lib64",
+      "/runtime"
+    ],
+    "threads": 1
+  },
+  "worker_timeout_s": 65
+}

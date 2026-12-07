@@ -1,0 +1,46 @@
+{
+  "id": "v4-k3-incumbent-replay-dev-v1",
+  "purpose": "Retrospective development-only replay of saved K=2 feasible poses under the locked K=3 objective.",
+  "status": "development_only_retrospective",
+  "previous_receipt_sha256": "f54dd53e1cc1abe1de6dd677c20be4db8cce06c2feb6b84a0f5259be44ec09b9",
+  "inputs": {
+    "previous_k3_run": "runs/20261123_v4_k3_joint_dev_v1",
+    "previous_scored_evaluation": "runs/20261123_v4_k3_joint_dev_v1/evaluation.json",
+    "identity_receipts_read": false,
+    "new_formal_inputs_opened": false,
+    "new_images_or_truth_archives_opened": false,
+    "new_optimization": false
+  },
+  "rule": {
+    "candidate_pool": "For every mapping in the already locked K=2 beam, compare its saved K=2 feasible pose re-evaluated on all three epochs with its saved K=3 joint fit.",
+    "feasibility": "Reject a saved pose if the existing all-observation positive-depth predicate fails.",
+    "selection": "Select the minimum three-epoch objective across all mapping/source pairs; ties prefer the newly fitted K=3 candidate, then lexicographic mapping order.",
+    "identity_access": "No mapping identity is used by the replay rule; identity is read only by the separate historical score audit after the prediction artifact is frozen.",
+    "claim_boundary": "No independent validation, promotion, or formal-test claim is allowed from this replay."
+  },
+  "gate": {
+    "artificial_acceptance": "passed",
+    "required_artificial_checks": [
+      "saved pose is rescored under the three-epoch objective",
+      "middle-only negative-depth pose is rejected",
+      "all mappings compete under the same rule",
+      "synthetic correct mapping is not privileged",
+      "tie and non-finite handling is deterministic"
+    ],
+    "stop_if": [
+      "frozen input or source hash mismatch",
+      "candidate beam or saved score cannot be replayed",
+      "any new optimization or formal input is required"
+    ]
+  },
+  "implementation_sha256": {
+    "reports/audit_v4_k3_incumbent_replay_20261123.py": "48fe68e3a0862dfcc1c0a86a84dd426828db14e99331490ec201d5400d04566f",
+    "dualstar_assoc/tests/test_v4_k3_incumbent_replay.py": "6cf84dd31fdaf1a79db3289e260521290cbbb39730060ef21b555aa9174f916a"
+  },
+  "execution": {
+    "prediction_then_score": true,
+    "score_after_prediction_lock": true,
+    "resource_policy": "single thread, existing shuangxing environment, no long optimization",
+    "may_promote_to_formal": false
+  }
+}

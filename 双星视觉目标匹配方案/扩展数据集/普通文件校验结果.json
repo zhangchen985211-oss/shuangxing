@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "ordinary_files": 82662,
+  "directories": 9818,
+  "source_symlinks": 8,
+  "regular_file_bytes": 15957342358,
+  "mismatches": [],
+  "source_files_changed_during_hash": [],
+  "source_roots": [
+    "dataset_v2",
+    "dataset_v3",
+    "data",
+    "configs",
+    "docs",
+    "dualstar_assoc",
+    "env",
+    "reports",
+    "runs",
+    "scripts",
+    "tasks",
+    "项目背景与研究目的_论文导向.md",
+    "技术实施方案_从零实现_完整版_20261117.md"
+  ],
+  "checkpoint_reused": 15692,
+  "new_hashes": 66970,
+  "elapsed_s": 557.3,
+  "source_updates_resolved": [
+    {
+      "relative_path": "dualstar_assoc/.pytest_cache/v/cache/nodeids",
+      "reason": "源项目测试缓存于初次复制后更新，非数据集内容变动",
+      "initial_copy_bytes": 180195,
+      "latest_source_bytes": 186107,
+      "initial_copy_sha256": "e5f9e2a907ad9b41e5f17a58fecb845967dd8dd40879f7f77164e13d56996e22",
+      "latest_sha256": "5ef263d8a2cfd809bba77d8376c26a31009b4561b3e1907e76a851036b64f6a7",
+      "initial_copy_preserved_as": "中间记录_复制时测试缓存_nodeids.json",
+      "initial_cache_entries": 1707,
+      "latest_cache_entries": 1756
+    }
+  ],
+  "initial_verification_status": "FAILED",
+  "initial_mismatches": [
+    "dualstar_assoc/.pytest_cache/v/cache/nodeids"
+  ]
+}

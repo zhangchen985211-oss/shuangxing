@@ -1,0 +1,44 @@
+{
+  "run_id": "20261122_f16_native_epoch_isolated_v1",
+  "method": "f16-native-epoch-separator-prototype-v1",
+  "schema": "f16-native-isolated-registration-v1",
+  "registered_at": "2026-11-22T14:04:35.743003+08:00",
+  "scene_ids": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "policy": {
+    "truth_read": false,
+    "calibration_or_test_algorithm_runs": 0,
+    "formal_reference_admitted": false,
+    "pilot32_eligible": false
+  },
+  "inputs": {
+    "061f0a8a68cf59d3": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+    "3f07a7f2ce955a86": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+    "6a5cd909e1b1bc3f": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379"
+  },
+  "files": {
+    "configs/f16_public_pilot_v1.json": "e410c2fc4ec076e1cb43cc3c92ac4f0ab9602ccce5ec90e17e50e22e0bdeb569",
+    "tasks/tca_foundations_dev.csv": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5",
+    "scripts/f16_native_worker.py": "dd854f34480a12e3a356ed6a415efa93cb8bec0450993a1d8544fd83cc7c6ec5",
+    "scripts/run_f16_native_isolated.py": "7f5e68c8e9ca634fd980a502836c732736c4d3819dfe6f5e7ae61de1fef67e5f",
+    "dualstar_assoc/dualstar/f16_native_contract.py": "dba6269c2356d7e5f7d8e6c11475663377117d192ef96794a1d339678ff5cbce",
+    "dualstar_assoc/dualstar/f16_native_search.py": "5d9b027edc50adaa3c8c0ffcedac7a7139033b4e0533e56da4586fef1695d0b9",
+    "dualstar_assoc/dualstar/baselines/f16_native.py": "e8c068db1ee60d956996dc47692c6312e543dba880efa0ca2543b33aa3e93ca9",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay.py": "26f51e4f1da24b848eb244d9e5b71a938e304a160c594a08b206a0f7f784d098",
+    "dualstar_assoc/dualstar/evaluation/f16_native_replay.py": "7e6d2c7ec8d2ed83e554ce9b4688b59c3a2b5aa611cc9c1ac3eb973d69d3742b"
+  },
+  "resources": {
+    "wall_seconds": 60,
+    "search_reserve_seconds": 12,
+    "memory_max_bytes": 2147483648,
+    "memory_swap_max_bytes": 0,
+    "tasks_max": 8,
+    "threads": 1,
+    "file_isolation": "bwrap read-only package and one enumerated public JSONL; writable case output",
+    "network": "unshared",
+    "verifier": "separate worker and separate cgroup"
+  }
+}

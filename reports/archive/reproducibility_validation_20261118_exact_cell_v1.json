@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-18T17:32:46.139247+08:00",
+  "status": "source_snapshot_replay_passed",
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_cell_v1/manifest.json",
+  "snapshot_manifest_sha256": "1948534f440605012c290f9ddddf1988e22410f507bc1c18c1666093d640869a",
+  "solver_source_hash": "f296d4b4b2391dc9fb6e151a2b98b96a175fd1da0c33329fad1b28c56d666450",
+  "snapshot_file_count": 161,
+  "snapshot_suite": {
+    "passed": 430,
+    "log": "runs/logs/20261118_exact_cell_snapshot_tests.log",
+    "snapshot_log_sha256": "ad5d60278453386f2feb5aea9e6b508bb53f806a56a086b466b5b6ac3f9b9cc8",
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts= -q",
+    "elapsed_seconds": 20.72,
+    "status": "passed"
+  },
+  "workspace_suite": {
+    "passed": 430,
+    "log": "runs/logs/20261118_exact_cell_full_tests.log",
+    "log_sha256": "ff8dfef9b6e1073bc750fa9a9d550c42ed9ed83f81251d66ab32b944c701077f"
+  },
+  "route_source_and_registration_hashes_preserved": true,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "interval_certified": false,
+  "confirmed_match": false
+}

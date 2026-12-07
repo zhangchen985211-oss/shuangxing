@@ -1,0 +1,166 @@
+{
+  "recorded_at": "2026-11-18T14:12:15.430584+08:00",
+  "status": "tca_staged_center_candidates_and_competition_diagnostics_validated",
+  "tests": {
+    "passed": 346,
+    "command": "/home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+    "log": "runs/logs/20261118_tca_candidate_v2_final_tests.log",
+    "log_sha256": "861c2c726da3994e08917490ccbbd6168d863b22ca41e91311e7a9c0f974c77f",
+    "elapsed_s": 15.7,
+    "status": "passed"
+  },
+  "current_solver_source_hash": "4cbc9b353222c5f2b9f5bf1e39d577d21a98f764d5efb09cdef5c943ebcfde94",
+  "implemented": [
+    "24 pose charts",
+    "closed longest-side split",
+    "B0 residual and variance envelopes",
+    "analytic B1 tensor Bernstein coefficients",
+    "de Casteljau subdivision",
+    "B0/B1 per-observation combination",
+    "exact downward binary quantization",
+    "arbitrary-precision integer Hungarian with original dual verification",
+    "ordinary and competition assignment",
+    "independent evaluator bitmask DP",
+    "non-pruning best-first numeric cell queue",
+    "complete 24-root active/unresolved/split coverage tree",
+    "atomic checkpoint and node-content hash",
+    "input/source/task/semantics and published-ledger checked resume",
+    "fresh-public-input endpoint reconstruction and independent assignment-DP replay",
+    "exact-binary64 center-pose ordinary and banned-incumbent-edge mapping proposals",
+    "common mapping-fit seeds plus chart cell center seed",
+    "fresh-public-input replayed feasible upper bounds",
+    "staged fixed-incumbent competing bounds with independent DP replay and frontier completeness flag",
+    "candidate progress and audit failure artifacts"
+  ],
+  "tca_numeric_audits": {
+    "foundations_cells": 480,
+    "foundations_pose_samples": 3840,
+    "b1_cells": 672,
+    "b1_pose_samples": 5376,
+    "distinct_dev_parents": 3,
+    "artificial_scenes": 1,
+    "status": "passed_with_registered_tolerance",
+    "evidence": "reports/tca_components_validation_20261118.json",
+    "evidence_sha256": "793300bef20558dde3a57e20815c4029b220c0456523fd8a53ddb5e37d5f8ac6",
+    "audit_truth_read": false,
+    "relative_assignment_tolerance": 1e-09,
+    "zero_width_negative_drift_cells": 37,
+    "nonzero_width_negative_drift_cells": 0,
+    "minimum_relative_assignment_slack": -3.0176222767462315e-15
+  },
+  "bound_status": "numerical_bound_only",
+  "precision_mode": "prototype_float64",
+  "interval_certified": false,
+  "formal_bound_validity_established": false,
+  "epoch_vote_dev": {
+    "run_count": 3,
+    "mapping_exact_correct": 0,
+    "status": "candidate_only_failure_cases_retained",
+    "evidence": "reports/epoch_vote_dev_validation_20261118.json",
+    "evidence_sha256": "93961bc40264332521a4a06b06b02bcaba8c1188ffe0ce731b148890784e8742"
+  },
+  "usage_ledger": "reports/usage_events_20261117.jsonl",
+  "usage_ledger_sha256": "60802e09b3228ae64ba660e3d7e1563c03696f5dfcab282ab8a0cf4b8bc96b06",
+  "consumption_manifest": "reports/session_consumption_manifest_20261117.csv",
+  "consumption_manifest_sha256": "8de5e439f1373fcfe7093a5b4afd1b22557b61d7d725ac46c337e34778b093bd",
+  "calibration_or_test_algorithm_runs": 0,
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_candidates/manifest.json",
+  "screen_session": null,
+  "active_long_running_jobs": false,
+  "next": "Integrate incumbent updates and competing-candidate refinement into the persistent non-pruning queue, then profile frontier growth and bound tightness before interval arithmetic.",
+  "remaining": [
+    "persistent queue incumbent updates and competing-candidate refinement",
+    "incumbent competition integration",
+    "resource-isolated production execution",
+    "outward rounding and independent interval verifier",
+    "complete F16 pose search/adaptation",
+    "M0 reference recovery",
+    "method/threshold freezing",
+    "calibration",
+    "heldout test"
+  ],
+  "final_verification_at": "2026-11-18T14:20:56.295858+08:00",
+  "reproducibility_verification": {
+    "historical_b1_suite": {
+      "root_passed": 320,
+      "snapshot_passed": 320,
+      "log": "runs/logs/20261118_tca_reproducibility.log"
+    },
+    "coverage_preliminary_snapshot_suite_passed": 331,
+    "coverage_preliminary_snapshot_elapsed_s": 15.24,
+    "coverage_final_snapshot_suite": {
+      "passed": 331,
+      "elapsed_s": 15.11,
+      "log": "runs/logs/20261118_tca_coverage_snapshot_test.log",
+      "log_sha256": "132af5d8d5c0a60b92316200c9517e731fd7a798b2eb018e90b590cf404f730c",
+      "manifest": "reports/reproducibility/20261118_tca_coverage/manifest.json",
+      "historical_source_snapshots": [
+        "reports/reproducibility/20261118_tca_b1/manifest.json",
+        "reports/reproducibility/20261118_tca_foundations/manifest.json",
+        "reports/reproducibility/20261118_tca_coverage_v1/manifest.json"
+      ]
+    },
+    "source_hashes_preserved": true,
+    "pip_check": "passed",
+    "candidate_snapshot_suite": {
+      "passed": 346,
+      "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+      "cwd": "reports/reproducibility/20261118_tca_candidates",
+      "log": "runs/logs/20261118_tca_candidate_v2_snapshot_tests.log",
+      "log_sha256": "724bed58f9584a5f3fdfed31c31444952f85891ea925cd032d07e1d43531cbbb",
+      "elapsed_s": 15.97
+    }
+  },
+  "coverage_audit": {
+    "version": "v2",
+    "artificial_scenes": 1,
+    "distinct_dev_parents": 3,
+    "source_hash": "21a3184e26c33b5a1b2b822e113870997a6b8b0825a2e70ca9ab3aa2c9b30e5f",
+    "evidence": "reports/tca_coverage_validation_20261118.json",
+    "evidence_sha256": "a0c19ef9d32713ae1714c46ef29f5af7740500d066505ca017ad3aedc6ce9644",
+    "registered_first_nodes": 40,
+    "registered_final_nodes": 64,
+    "trees_verified": 4,
+    "nodes_replayed": 256,
+    "final_active_frontier_cells_per_scene": 44,
+    "pruned_count": 0,
+    "proven_count": 0,
+    "candidate_mapping": null,
+    "interval_certified": false,
+    "budget": "soft deadline between atomic cell operations; production process/RSS budget not integrated"
+  },
+  "historical_test_results": [
+    {
+      "passed": 331,
+      "status": "passed",
+      "command": "python -m pytest dualstar_assoc/tests",
+      "log": "runs/logs/20261118_tca_coverage_v2.log",
+      "log_sha256": "2aa5a65089368a92e525e4afbd40f6609a4f76eff5d0fe18e50e545f399b0ba0"
+    },
+    {
+      "passed": 342,
+      "status": "passed",
+      "command": "python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+      "log": "runs/logs/20261118_tca_candidate_v2_tests.log",
+      "log_sha256": "79326be18ff9630667c86d6f690d46f389900f683e28ce66250073a70649ca39"
+    }
+  ],
+  "candidate_audit": {
+    "version": "v2",
+    "artificial_scenes": 1,
+    "distinct_dev_parents": 3,
+    "candidate_fits": 32,
+    "feasible_upper_bounds": 27,
+    "frontier_cells_replayed": 128,
+    "positive_competing_lower_cells": 0,
+    "evidence": "reports/tca_candidate_validation_20261118.json",
+    "evidence_sha256": "0340c2879682ead27dbf6bdc1de400e730ae18bd283d86ed65fa0da425cd685b",
+    "truth_read": false,
+    "interval_certified": false,
+    "scope": "Staged frozen-tree diagnostic; incumbent updates and competing-candidate refinement are not integrated into the queue."
+  },
+  "requested_screen_session": "shuangxing",
+  "screen_connected": false,
+  "execution_environment": "workspace sandbox; host screen connection unavailable",
+  "snapshot_manifest_sha256": "d695876ea49615eb86bef76ad5b568ba7898bf322d6f15037f7d2e209a35a872"
+}

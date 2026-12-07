@@ -1,0 +1,6 @@
+{
+  "fov_half_deg": 10.0,
+  "note": "Constants shared by every scene. All six per-observation keys plus these two constants determine bearing_cov_*, ang_rate_* and quality_flags_* exactly; see proto/add_per_obs_fields.py for the definitions. boresight_* is NOT needed: quality_flags uses the minimax enclosing axis of the epoch-0 bearings, which is a function of the bearings themselves.",
+  "schema_version": "v3.2",
+  "window_s": 1.0
+}

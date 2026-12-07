@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-16",
+  "scope": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案",
+  "status": "completed",
+  "removed": [
+    {
+      "path": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4\\provenance\\draft01_metadata",
+      "files": 419,
+      "bytes": 1954168,
+      "evidence": "The original README explicitly says this is not the final dataset; it holds 399 first-draft metadata records, historical generator/configuration files and the rejected S0351 truth. Final sequences are separate under data/.",
+      "same_payload_removed_from_archive": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4_源码与报告.zip"
+    }
+  ],
+  "updated_files": [
+    "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4\\reports\\construction_provenance.json",
+    "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4\\reports\\release_inventory.json",
+    "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4_源码与报告.zip",
+    "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\双星研究数据集_v4_交付校验.json"
+  ],
+  "archive_before": {
+    "entries": 729,
+    "bytes": 63234345,
+    "sha256": "ea0239ea3d294aeec1fd149a77987ddf51f0970d405e1e701e72c563dfd1a9a1"
+  },
+  "archive_after": {
+    "entries": 310,
+    "bytes": 62493391,
+    "sha256": "e2ab1576a801360ed42f7c9f42ee6dfe2793d8f46374845fdfad98c2727d2ddc"
+  },
+  "verification": {
+    "draft_directory_absent": true,
+    "draft_archive_entries_absent": true,
+    "retained_archive_entries_match_disk_sha256": 310,
+    "archive_crc_passed": true,
+    "base_inventory_files": 4005,
+    "base_inventory_sizes_match": true,
+    "combined_manifests_cover_all_current_files": true,
+    "current_dataset_file_count": 6065,
+    "retained_auxiliary_sha256_checked": 709,
+    "formal_complete_records_sha256_checked": 400,
+    "formal_sequence_count": 400,
+    "formal_frame_count_from_complete_records": 48620,
+    "formal_data_stat_snapshot_unchanged": true,
+    "s0351_all_sequence_file_sha256_passed": true,
+    "protected_delivery_artifacts_sha256_unchanged": 35,
+    "all_formal_raw_data_sha256_reread": false,
+    "all_formal_raw_data_note": "Cleanup checked sizes, completion-record hashes and S0351 hashes. The existing reports/validation.json is retained as historical validation. No formal data files were edited."
+  },
+  "historical_record_note": "整理记录_20261103.json remains unchanged; its preserved-file hashes describe the original release snapshot before this cleanup.",
+  "limitations": "Only the explicitly identified obsolete draft payload was removed. Older v2/v3 packages are absent from this directory. Uncertain, independent or active artifacts were retained."
+}

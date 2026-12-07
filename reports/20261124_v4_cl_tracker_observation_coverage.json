@@ -1,0 +1,3488 @@
+{
+  "association_solver_runs": 0,
+  "count_rule_admissions_are_not_full_adapter_admission": true,
+  "formal_assets_accessed": false,
+  "input_sha256": {
+    "audit_source": "e7207a94f24658ada1e51adb23c9bb73b97a2979c5e562653c7b88ae8f35ba45",
+    "evaluation": "90bd5de8d8714437dbf39d2c38201ebc8cd239dcb6908749d6678f8006882850",
+    "legacy_tracker_report": "a2018c0911ae9a5654a63a6d659221fd914c512092b9959812e988211059709e",
+    "legacy_tracker_source": "44e91c857c0bfaf112405ff1304f62176eae23e5c83b67546c2e77699d5eb098",
+    "prediction_lock": "c12d37283482851911aa3e953ca37c11fe481c7e43fb0711ca165669af0b192b"
+  },
+  "metric": "complete eligible tracks with one target per track, both endpoint identities, no switches and every observation labelled",
+  "raw_images_reopened": false,
+  "roster": [
+    "S5481",
+    "S0819",
+    "S3426",
+    "S4939",
+    "S1219",
+    "S9695",
+    "S5151",
+    "S3163",
+    "S0530",
+    "S0834",
+    "S3017",
+    "S6024",
+    "S6033",
+    "S7063",
+    "S4748",
+    "S5487",
+    "S5994",
+    "S6053",
+    "S3768",
+    "S1500",
+    "S6798",
+    "S3053",
+    "S8815",
+    "S4454",
+    "S1670",
+    "S8312",
+    "S0714",
+    "S8913",
+    "S7657",
+    "S7100",
+    "S7522",
+    "S4579"
+  ],
+  "scenes": {
+    "accel_00006": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "baseline": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "gate_10_5": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "miss_frames_1_negative_control": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "speed_003": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "speed_003_gate_10_5": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    },
+    "speed_004": {
+      "S0530": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0714": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0819": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S0834": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1219": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S1500": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S1670": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3017": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S3053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3163": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3426": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S3768": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4454": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4579": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S4748": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S4939": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5151": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5481": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S5487": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S5994": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6024": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6033": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6053": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S6798": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7063": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S7100": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7522": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S7657": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8312": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S8815": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": false,
+        "strict_complete_handoff": false
+      },
+      "S8913": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      },
+      "S9695": {
+        "cameras": {
+          "A": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          },
+          "B": {
+            "eligible_unmatched_observation_count": 0,
+            "eligible_unmatched_observations": []
+          }
+        },
+        "eligible_unmatched_observation_count": 0,
+        "legacy_complete_handoff": true,
+        "strict_complete_handoff": true
+      }
+    }
+  },
+  "scope": "post_hoc_tracker_observation_coverage_on_used_synthetic_dev_only",
+  "track_camera_calls_per_pass": 448,
+  "truth_archives_reopened": false,
+  "variants": {
+    "accel_00006": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 27,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 27,
+      "strict_handoff_gains_vs_baseline": [
+        "S1219",
+        "S8815"
+      ],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "baseline": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "gate_10_5": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "miss_frames_1_negative_control": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "speed_003": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "speed_003_gate_10_5": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    },
+    "speed_004": {
+      "eligible_unmatched_observations": 0,
+      "legacy_complete_handoffs": 25,
+      "legacy_handoffs_rejected_for_unmatched_observations": [],
+      "strict_complete_handoffs": 25,
+      "strict_handoff_gains_vs_baseline": [],
+      "strict_handoff_losses_vs_baseline": []
+    }
+  }
+}

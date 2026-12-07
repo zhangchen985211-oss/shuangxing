@@ -1,0 +1,581 @@
+{
+  "added_candidate_count": 103,
+  "batch_id": "20261126_v4_uf_stratified_v1",
+  "decision": "STOP_FIXED_D24_64",
+  "diagnostic_sha256": "c3e6ddd78efeb4d6b4fc8b96af46aeb97d0373c8423d68c9d295eaec41b79efa",
+  "formal_config_or_results_modified": false,
+  "formal_test_receipt_sha256_only": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+  "full_development_denominator": 48,
+  "images_opened": 0,
+  "kind": "postlock_development_rank_coverage_only",
+  "local_pose_fits": 0,
+  "lost_truth_mappings": [],
+  "n_diagnostic_families": 29,
+  "net_cover_gain": 0,
+  "new_predictions_or_endpoint_scores": false,
+  "original_cover_count": 20,
+  "previous_rank_audit_sha256": "245c49dc90697f14bb526dc126e77292253ba4854d543512341043d3afef64cb",
+  "removed_truth_in_original_exact_scenes": [],
+  "rescued_truth_mappings": [],
+  "rows": [
+    {
+      "added_ranks": [
+        34,
+        49
+      ],
+      "n": 6,
+      "opaque_id": "S8878",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 35
+    },
+    {
+      "added_ranks": [
+        33,
+        34,
+        37,
+        58,
+        61
+      ],
+      "n": 6,
+      "opaque_id": "S9360",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 8
+    },
+    {
+      "added_ranks": [
+        48,
+        55,
+        58
+      ],
+      "n": 6,
+      "opaque_id": "S7177",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        30,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 6
+    },
+    {
+      "added_ranks": [
+        36,
+        59,
+        61
+      ],
+      "n": 6,
+      "opaque_id": "S1386",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        30,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 4
+    },
+    {
+      "added_ranks": [
+        34,
+        40,
+        41,
+        48,
+        51,
+        52
+      ],
+      "n": 6,
+      "opaque_id": "S9299",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        25,
+        26,
+        27,
+        28,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        34,
+        36,
+        39,
+        42,
+        55,
+        58
+      ],
+      "n": 6,
+      "opaque_id": "S2609",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 47
+    },
+    {
+      "added_ranks": [
+        53,
+        58
+      ],
+      "n": 6,
+      "opaque_id": "S4815",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 2
+    },
+    {
+      "added_ranks": [
+        40,
+        43,
+        63,
+        64
+      ],
+      "n": 6,
+      "opaque_id": "S6744",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        28,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 122
+    },
+    {
+      "added_ranks": [
+        41,
+        52,
+        62
+      ],
+      "n": 6,
+      "opaque_id": "S5293",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        30,
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 357
+    },
+    {
+      "added_ranks": [
+        38,
+        57,
+        58
+      ],
+      "n": 6,
+      "opaque_id": "S9873",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        30,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        36,
+        39,
+        40,
+        56,
+        62
+      ],
+      "n": 6,
+      "opaque_id": "S1937",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 284
+    },
+    {
+      "added_ranks": [
+        34,
+        50,
+        53,
+        57
+      ],
+      "n": 6,
+      "opaque_id": "S9686",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 3
+    },
+    {
+      "added_ranks": [
+        34,
+        42,
+        48
+      ],
+      "n": 6,
+      "opaque_id": "S1828",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        29,
+        31,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 9
+    },
+    {
+      "added_ranks": [
+        37,
+        38,
+        39,
+        42,
+        47,
+        58
+      ],
+      "n": 6,
+      "opaque_id": "S6535",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 244
+    },
+    {
+      "added_ranks": [
+        56
+      ],
+      "n": 6,
+      "opaque_id": "S9418",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 3
+    },
+    {
+      "added_ranks": [
+        33,
+        34,
+        36
+      ],
+      "n": 8,
+      "opaque_id": "S6030",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        25,
+        29,
+        32
+      ],
+      "selected_covered": false,
+      "truth_rank": 695
+    },
+    {
+      "added_ranks": [
+        33,
+        34,
+        35,
+        37,
+        39
+      ],
+      "n": 8,
+      "opaque_id": "S5731",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        27,
+        28,
+        29,
+        30,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 24
+    },
+    {
+      "added_ranks": [
+        35,
+        36
+      ],
+      "n": 8,
+      "opaque_id": "S4879",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        27,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        34,
+        40,
+        41,
+        48
+      ],
+      "n": 8,
+      "opaque_id": "S6796",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        26,
+        27,
+        29,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        33,
+        34,
+        37
+      ],
+      "n": 8,
+      "opaque_id": "S5758",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        25,
+        27,
+        28
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        41,
+        43,
+        48,
+        55,
+        63,
+        64
+      ],
+      "n": 8,
+      "opaque_id": "S3099",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 2
+    },
+    {
+      "added_ranks": [
+        34,
+        36,
+        37
+      ],
+      "n": 8,
+      "opaque_id": "S1091",
+      "original_covered": true,
+      "original_fate": "feasible_not_selected",
+      "removed_ranks": [
+        26,
+        29,
+        32
+      ],
+      "selected_covered": true,
+      "truth_rank": 2
+    },
+    {
+      "added_ranks": [
+        35,
+        37
+      ],
+      "n": 8,
+      "opaque_id": "S6123",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        26,
+        29
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        33,
+        35,
+        36
+      ],
+      "n": 8,
+      "opaque_id": "S4237",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        26,
+        29,
+        30
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        33,
+        34,
+        37,
+        39,
+        43
+      ],
+      "n": 8,
+      "opaque_id": "S6895",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        25,
+        26,
+        27,
+        30,
+        31
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    },
+    {
+      "added_ranks": [
+        35,
+        36
+      ],
+      "n": 8,
+      "opaque_id": "S0799",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        25,
+        26
+      ],
+      "selected_covered": true,
+      "truth_rank": 3
+    },
+    {
+      "added_ranks": [],
+      "n": 8,
+      "opaque_id": "S1583",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [],
+      "selected_covered": false,
+      "truth_rank": 133
+    },
+    {
+      "added_ranks": [
+        33,
+        35,
+        36,
+        38
+      ],
+      "n": 8,
+      "opaque_id": "S1737",
+      "original_covered": false,
+      "original_fate": "outside_shortlist",
+      "removed_ranks": [
+        26,
+        27,
+        28,
+        31
+      ],
+      "selected_covered": false,
+      "truth_rank": 244
+    },
+    {
+      "added_ranks": [
+        40,
+        42,
+        45,
+        47,
+        48
+      ],
+      "n": 8,
+      "opaque_id": "S9014",
+      "original_covered": true,
+      "original_fate": "selected",
+      "removed_ranks": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "selected_covered": true,
+      "truth_rank": 1
+    }
+  ],
+  "rule": "D24_64_min4_v1",
+  "scenes_with_replacement": 28,
+  "selected_cover_count": 20,
+  "selection_lock_sha256": "0baa40b0b2f904ce926aa3b3cf507d9018e3732ab52b0a69b91d0367c09db2fc",
+  "selector_sha256": "29d97dbacc789acd4adf912a6b9b9064df0a0aefa248969368241fef75478721",
+  "spec_sha256": "4c6291291fe786c5be33fbde1665fa395163d011545346fe6bd54cce8b4b762c",
+  "truth_archives_opened": 0
+}

@@ -1,0 +1,219 @@
+{
+  "Time": "2026-11-03T22:52:32.4682976+08:00",
+  "Status": "completed",
+  "Scope": "Superseded satellite simulation versions and manuscript intermediates only",
+  "Targets": [
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星光点仿真示例_20261101",
+      "Directory": true,
+      "Files": 2,
+      "Bytes": 4972.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星轨道一致仿真_v2",
+      "Directory": true,
+      "Files": 6,
+      "Bytes": 316888.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星光点_直接可看版.zip",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 52335164.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星光点仿真示例_20261101.zip",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 17910191.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星轨道一致仿真_v2_数据与源码.zip",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 114206834.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星数据集覆盖研究_v3_报告数据源码.zip",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 160377362.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\交付",
+      "Directory": true,
+      "Files": 0,
+      "Bytes": null
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\final_pages",
+      "Directory": true,
+      "Files": 20,
+      "Bytes": 6360175.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\final_qa_20261102",
+      "Directory": true,
+      "Files": 2,
+      "Bytes": 627766.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\render_qa_20261102",
+      "Directory": true,
+      "Files": 18,
+      "Bytes": 4503847.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\final_compile_console.txt",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 20424.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\author_update_page1.txt",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 2972.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.aux",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 10982.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.fdb_latexmk",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 21307.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.fls",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 21510.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.out",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 5324.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\make_contact.ps1",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 813.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\make_final_contact.py",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 695.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\package_release.ps1",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 1906.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_arxiv_source_v0.1\\build",
+      "Directory": true,
+      "Files": 9,
+      "Bytes": 778125.0
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_arxiv_source_v0.1\\README.txt",
+      "Directory": false,
+      "Files": 1,
+      "Bytes": 556.0
+    }
+  ],
+  "PreservedFiles": [
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper.pdf",
+      "Bytes": 680678,
+      "SHA256": "A3745723AB743E591F83FF67D603E399FADF6EC51541616AEAB9812122C70F05"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_arxiv_source_v0.1.zip",
+      "Bytes": 224454,
+      "SHA256": "12C5F18BC2C18E682EE50331F2469C1B2315F25EE5E197A203894AE322397E93"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\main.tex",
+      "Bytes": 49237,
+      "SHA256": "4094863609C379C0AB2ED01D1BE4872E09911E61F89C089D972287A62A65739D"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\references.bib",
+      "Bytes": 4463,
+      "SHA256": "2CA4E1E1220E41DD8D65719C43934CF89ADB2DFF55480D7B4978E5064513FB2D"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\verification.json",
+      "Bytes": 5683,
+      "SHA256": "0637AC52795905A1B4309499289D37C133AC2D9F69125C6E603FB97472F0FE0C"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.bbl",
+      "Bytes": 4073,
+      "SHA256": "0D1325E0F36B6FE725075558E1677A53E85067F14940F8D96B34DECE3BE5E849"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\main.log",
+      "Bytes": 34370,
+      "SHA256": "B6BB52418111E0E1409D9937BC543BF3B62F3E65570FFDA73F132E431BD10095"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\TwinSatAssoc_paper\\build\\package_and_check.py",
+      "Bytes": 3956,
+      "SHA256": "F939C0F60BB82FBBBFF00C8A44E9619A28593840DC4393C7EBF2EAB1825B2094"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星研究数据集_v4_源码与报告.zip",
+      "Bytes": 63234345,
+      "SHA256": "EA0239EA3D294AEEC1FD149A77987DDF51F0970D405E1E701E72C563DFD1A9A1"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星研究数据集_v4_Threejs示意图补充包.zip",
+      "Bytes": 226931048,
+      "SHA256": "FCDEBE83E4DBFA296873D07424D1DA3C1C3D512376F37676442E2B13A54BC69A"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星研究数据集_v4_交付校验.json",
+      "Bytes": 477,
+      "SHA256": "B3387073D51199F02D0457CF1A0F95D3BAD55A4EDBE1D2E62249404570F5A8E1"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\交付\\双星研究数据集_v4_Threejs示意图补充包_校验.json",
+      "Bytes": 317,
+      "SHA256": "4C98524D115AD03C4613361C7FF1F92BDEEA9D728ABC96C2F90A887A7D6355C6"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\research_sources\\satellite_matching\\Fredriksson_2016.pdf",
+      "Bytes": 7226548,
+      "SHA256": "66EA8193A6E59520B0755C040D8017099E694EA4CAE9BCAE49946B10F2FFF581"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\research_sources\\satellite_matching\\HZepipolar.pdf",
+      "Bytes": 265125,
+      "SHA256": "3850535D062D5FE5B989F4C124D7F7FE9019DAD58214972230FFEB1103B43E8B"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\research_sources\\satellite_matching\\Nister_2004_five_point.pdf",
+      "Bytes": 924984,
+      "SHA256": "30410B593FE951F7CAA8610FF2A81B9E82C7F168CB0FBBD389B3E597540DDCD3"
+    },
+    {
+      "Path": "D:\\OneDrive\\MainData\\CoAuthors\\崔家山\\AI评AI方案\\research_sources\\satellite_matching\\StarFOX_2024.pdf",
+      "Bytes": 4410294,
+      "SHA256": "AB41829056FEDFDF67B6C12513DF513BCD42792AD9DD0D8B2ADB26804497BBD5"
+    }
+  ],
+  "DatasetFileCount": 6484,
+  "DatasetFilesAndSizesUnchanged": true,
+  "CriticalHashesUnchanged": true,
+  "RemovedBytes": 357507813.0
+}

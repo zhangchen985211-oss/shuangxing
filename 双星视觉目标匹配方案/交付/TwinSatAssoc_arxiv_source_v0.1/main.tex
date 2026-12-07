@@ -1,0 +1,471 @@
+\documentclass[11pt]{article}
+
+% This project intentionally uses the standard article class so that it can be
+% compiled from source on arXiv without a publisher-specific class file.
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{natbib}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{xspace}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
+  pdftitle={TwinSatAssoc: A Synthetic Benchmark for Cross-Satellite Track Association},
+  pdfauthor={Chengxi Zhang}}
+\sisetup{detect-all,range-phrase=--,range-units=single}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,
+  columns=fullflexible,showstringspaces=false}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\dataset}{\textsc{TwinSatAssoc}\xspace}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TO COMPLETE: #1]}}}
+\newcommand{\match}{\texttt{match}}
+\newcommand{\candidate}{\texttt{candidate\_match}}
+\newcommand{\abstain}{\texttt{cannot\_determine}}
+\newcommand{\einput}{\texttt{algorithm\_input}}
+\newcommand{\etruth}{\texttt{evaluation\_only}}
+
+\title{\dataset: A Synthetic Benchmark for\
+Cross-Satellite Track Association from Monocular Point-Source Sequences}
+\author{Chengxi Zhang\\
+  Jiangnan University\\
+  \texttt{\href{mailto:dongfangxy@163.com}{dongfangxy@163.com}}}
+\date{Research draft --- 3 November 2026\\
+Repository, archival DOI, and release license are pending}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Matching a target observed by two independently moving spacecraft is difficult when each sensor is a calibrated monocular camera, the targets appear as unresolved points, and observer position and attitude are unavailable to the association algorithm. Existing space-imaging benchmarks provide valuable data for object detection, within-sequence tracking, spacecraft recognition, or pose estimation, but their task definitions do not directly isolate this cross-platform, track-to-track association setting. We introduce \dataset, a reproducible synthetic research benchmark for studying this problem. The release contains 400 paired A/B image sequences generated from 50 orbit families, with 512\,$\times$\,512 uint16 frames, exposure-midpoint timestamps, camera intrinsics, per-frame target identity and visibility truth, observer states, attitudes, projected tracks, photon and sensor annotations, and content hashes. Eight balanced scenario groups cover baseline and roll changes, pointing differences, disjoint visible identities, asynchronous windows, projected crossings, Earth occultation or shadow interruptions, and sensor stress. Splits are made by orbit family (280/40/80 pairs for train/validation/test). A transparent image-only detector, tracker, and conservative three-state association baseline are included. On the 80-pair test split, its two end-to-end variants confirm only 4.0--4.8\% of track queries, with 90--92\% precision among confirmed matches; a privileged oracle-track diagnostic confirms 8.4--11.4\%. These results expose substantial uncertainty rather than solve the task. The simulator uses ideal two-body dynamics and pinhole projection, while photometric and device parameters are explicit assumptions. The benchmark is intended for controlled algorithm research, not as validated real-mission imagery.
+\end{abstract}
+
+\noindent\textbf{Keywords:} space situational awareness; resident space objects; monocular imaging; cross-camera association; point-source tracking; synthetic dataset; selective prediction
+
+\section{Introduction}
+
+An optical sensor on a spacecraft may record several unresolved satellites as moving point sources. When two spacecraft observe the same target population, the research question is not simply whether each image contains a satellite. It is whether a track extracted from camera A and a track extracted from camera B refer to the same physical object. This is a cross-platform track-association problem. It differs from assigning detections to tracks inside one video because the two cameras have different viewpoints, their relative pose may be unknown, their visible target sets may differ, and observations may not overlap in time.
+
+The problem is especially underconstrained when the images contain no background stars, no recognizable target shape, and no supplied observer ephemerides or attitudes. A track provides temporal image measurements, but motion in pixels combines target motion, observer motion, camera pointing, and perspective. In asynchronous observations, temporal motion cues must also bridge a gap during which neither camera observes the target. An algorithm should therefore be allowed to return a ranked candidate set or abstain when image evidence does not support a unique match. A forced one-to-one assignment can turn missing information into an unsupported identity claim.
+
+Several public resources support adjacent research. SpotGEO focuses on detecting geostationary objects from short ground-based image sequences and photometric observations \citep{chen2021spotgeo}. SPARK provides a large synthetic multimodal image collection for spacecraft recognition and detection \citep{musallam2021spark}. SPEED and SPEED+ support spacecraft pose estimation from images of a recognizable, structured vehicle \citep{kisantal2020speed,park2023speedplus}. SpaceDet provides a much larger space-based RSO image corpus and detection/tracking baselines \citep{xiao2025spacedet}. DUST adds calibrated on-orbit star-tracker imagery and labels for RSO detection, multi-object tracking, and attitude estimation \citep{suthakar2026dust}. These resources address important tasks and sensing regimes; they are complementary to the specific information boundary studied here. In particular, the task in \dataset asks whether two tracklets from separate monocular observers share identity when observer state and attitude are withheld from the association method.
+
+\dataset is a controlled simulator benchmark, not a claim that this setting is solved or that the generated images reproduce a particular flight camera. Its contribution is an auditable paired-sequence task with explicit algorithm inputs, separate evaluation truth, family-level splits, measurable scenario events, fixed-seed generation, and a reject-capable baseline. The release is deliberately modest in image resolution and sample count relative to large detection corpora. It prioritizes paired geometry and track-association annotations over scale.
+
+This paper makes four contributions:
+\begin{enumerate}
+  \item We define a pose-hidden cross-satellite association task for two monocular point-source image sequences, including a three-state decision interface: \match, \candidate, and \abstain.
+  \item We provide 400 paired sequences across 50 orbit families, with eight controlled scenario groups and dense geometric, temporal, photometric, and sensor truth.
+  \item We document the simulator, data schema, family-level split, provenance, validation checks, and practical access procedures so that the benchmark can be independently inspected and regenerated.
+  \item We establish transparent image-only detection, tracking, and association baselines. Their limited confirmation coverage demonstrates why abstention and front-end diagnostics must be reported together.
+\end{enumerate}
+
+At the time of this draft, the data and code are present in a local research release, but a public repository, archival DOI, and license have not yet been assigned. Those metadata are explicitly left as release tasks rather than represented as completed publication facts. The documentation follows the principle of recording intended use, construction, and limitations advocated by dataset documentation work \citep{gebru2021datasheets}.
+
+\section{Task definition and information boundary}
+\label{sec:task}
+
+Let camera $c\in\{A,B\}$ provide an ordered sequence
+\begin{equation}
+  \mathcal{I}_c = \{(I_{c,k},t_{c,k})\}_{k=1}^{F_c},
+\end{equation}
+where $I_{c,k}$ is a uint16 image, $t_{c,k}$ is the known exposure-midpoint time in seconds from a synthetic epoch, and the camera intrinsics $K_c$ and image dimensions are supplied. The visible targets are unresolved point sources; there are no background stars. Exposure intervals and frame times may differ between A and B.
+
+An algorithm may use the image sequences, timestamps, and intrinsics. It is not given the observer positions or velocities, camera-to-inertial rotations, target orbits, profile labels, or target identities. The two cameras are not supplied with a known relative pose or a calibrated stereo baseline. The benchmark evaluates identity association and does not require triangulation. The simulator retains these hidden variables for annotation and scoring.
+
+For an A-side tracklet $\tau_i^A$, the algorithm returns a state $s_i$ and, when applicable, a set of B-side tracklets $C_i$:
+\begin{equation}
+ s_i\in\{\texttt{match},\texttt{candidate\_match},
+                  \texttt{cannot\_determine}\}.
+\end{equation}
+A confirmed \match{} names one B tracklet and asserts a same-target identity. A \candidate{} returns up to three alternatives without asserting identity. \abstain{} means that no eligible correspondence can be supported at the configured threshold or that a required track is absent. These are algorithm outputs, not truth labels. Ground-truth identity exists in the simulation even when the available observations do not support recovery.
+
+Identity is local to a sequence pair. The safe key is $(\texttt{sequence\_id},\texttt{target\_id})$; the integer target ID is not a persistent real-world satellite catalog identifier and must not be treated as globally unique across families or scenarios. Some scenario variants derive new target orbits while retaining the family identifier for split control.
+
+Figure~\ref{fig:protocol} summarizes the task. Truth is available to the evaluator and, if released, to supervised training. A benchmark submission intended to satisfy the pose-hidden setting must not read \etruth{} at inference time. The current local package contains test truth for reproducibility; it is not a blind evaluation server.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{task_protocol.pdf}
+  \caption{Task interface and information boundary. A and B are processed independently before cross-camera track association. The baseline receives images, timestamps, and intrinsics only. Target identity, orbit, observer state, and attitude are evaluation-only information.}
+  \label{fig:protocol}
+\end{figure}
+
+\section{Related datasets and task positioning}
+\label{sec:related}
+
+SpotGEO established a public benchmark for detecting GEO objects from ground-based telescope sequences. Its challenge emphasizes extraction of faint geostationary signals amid moving stars and observational nuisance factors \citep{chen2021spotgeo}. The observation geometry and task differ from paired spaceborne viewpoints with hidden observer states.
+
+SPARK introduced synthetic RGB/depth spacecraft imagery for recognition and detection \citep{musallam2021spark}. SPEED/SPEED+ focus on estimating the pose of a spacecraft whose projected structure is visible, rather than associating point-source tracklets across two moving observers \citep{kisantal2020speed,park2023speedplus}. SpaceDet is a larger synthetic space-based image benchmark spanning multiple orbital regimes and reports object-detection and within-sequence tracking evaluations \citep{xiao2025spacedet}. Its scale and image-formation objectives complement the narrower paired-sequence study in this release.
+
+DUST is a recent on-orbit benchmark built from calibrated near-infrared imagery. It includes RSO annotations and supports detection, multi-object tracking, and attitude-estimation studies \citep{suthakar2026dust}. Real observations are essential for testing background and sensor effects that simulation cannot establish. \dataset instead provides exact, controllable observer and target truth for paired observations in which the association algorithm is denied observer pose. The datasets should be used together where possible: real on-orbit imagery for external validity, and controlled paired simulations for isolating mechanisms and auditing ground truth.
+
+Table~\ref{tab:position} summarizes the distinction at the task level. It is not a complete survey of all space-imaging datasets. In particular, a publication may contain additional annotations or protocols not captured by the short descriptions below; users should consult each original paper before making a detailed comparison.
+
+\begin{table}[t]
+\centering
+\caption{Selected complementary datasets. The task descriptions follow their cited publications; this table does not claim that these resources lack all cross-camera or tracking annotations.}
+\label{tab:position}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{2.25cm}P{2.65cm}P{3.0cm}Y@{}}
+\toprule
+Resource & Observation regime & Main reported task & Relation to \dataset \\
+\midrule
+SpotGEO \citep{chen2021spotgeo} & Ground-based telescope; GEO targets in short sequences & Object detection from photometric image sequences & Real optical nuisance factors; different observer geometry and challenge interface \\
+SPARK \citep{musallam2021spark} & Synthetic multimodal imagery of modeled spacecraft & Recognition and detection & Shape-rich recognition differs from unresolved point-source association \\
+\texttt{SPEED/\allowbreak SPEED+} \citep{kisantal2020speed,park2023speedplus} & Spacecraft imagery with known pose annotations & Spacecraft pose estimation & Estimates one object's pose rather than matching A/B point-source tracks \\
+SpaceDet \citep{xiao2025spacedet} & Large synthetic space-based RSO images & Detection and within-sequence tracking & Broader image and tracking scale; different paired-observer hidden-pose protocol \\
+SpaceSense-Bench \citep{wu2026spacesense} & Synthetic RGB, depth, and LiDAR spacecraft observations & Part-level perception, segmentation, and pose tasks & Multimodal shape-based perception differs from point-source cross-observer identity matching \\
+DUST \citep{suthakar2026dust} & Calibrated on-orbit star-tracker imagery & RSO detection, tracking, and attitude estimation & Real imagery and background validity; complementary to controlled paired pose-hidden sequences \\
+\textsc{TwinSat\allowbreak Assoc} & Two synthetic monocular observers; point sources; pose withheld from association & Cross-camera track-to-track identity with abstention & Controlled paired geometry and detailed evaluator truth \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Dataset composition}
+\label{sec:composition}
+
+The release contains 50 independently sampled base orbit families. Each family contributes one sequence pair to each of eight scenario profiles, for 400 A/B pairs. Each pair contains two image sequences, one from each observer. Across the release there are 48,620 camera frames at $512\times512$ pixels. The raw image cubes are stored losslessly as uint16 compressed NPZ arrays. The complete local \texttt{data/} tree, including truth and configuration files, occupies approximately 14.77 decimal GB.
+
+Each family contains 6, 8, 10, 12, or 16 targets; each target count occurs in ten families and therefore in 80 sequence pairs across the eight profiles. The 400 sequences are a structured coverage design, not 400 independent draws from a real operational distribution. Family members share common base orbital conditions, and they must remain together during split assignment and statistical resampling.
+
+\begin{table}[t]
+\centering
+\caption{Scenario groups. Each group contains 50 sequence pairs. Reported events are measured from generated truth rather than inferred from the profile name.}
+\label{tab:profiles}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}P{2.15cm}P{4.95cm}Y@{}}
+\toprule
+Profile & Controlled condition & Release-level measured coverage \\
+\midrule
+Control & Near-baseline reference observations & 50 pairs; baseline alternates between 0.3 and 3 km \\
+Wide baseline & 30, 100, or 200 km initial baseline; transverse, line-of-sight, or oblique direction; B roll varied & 27 combinations of baseline level, direction, and roll \\
+Pointing / partial FOV & RTN, inertial, or mixed pointing; scan and roll differences & 55 pairs with a target leaving and later re-entering a field of view \\
+Disjoint identities & A and B each see targets, but no target has nonzero deposited signal in both sequences & 50 pairs, checked using the full sequence and truncated PSF deposition \\
+Asynchronous & Non-overlapping A and B time windows observing some of the same targets & 50 pairs with shared identities and no time overlap \\
+Projected crossing & Distinct 3-D target positions produce a close or crossing 2-D projection & 50 designed crossing pairs; 102 pairs include a verified separation--overlap--separation event, including natural cases \\
+Physical interruption & Earth line-of-sight occultation or point-source Earth shadow & 25 Earth-clear recoveries and 44 sunlit recoveries \\
+Sensor stress & Low photon count, saturation, attitude jitter, missing frames, or sensor artifacts & 10 pairs per stress type; each type spans 6--16 targets \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The scenario factors are not a full factorial design and group counts are intentionally balanced rather than prevalence-weighted. For example, wide-baseline cases also vary roll and direction, so a raw group mean is not a single-factor causal effect. Studies that estimate separate factor effects should construct paired ablations from the generator or use matched subsets and report the design explicitly.
+
+Figure~\ref{fig:overview} shows sequence counts, target-count distribution, and selected verified events. Figure~\ref{fig:images} shows fixed-stretch frames from four representative profiles. Circles and integer labels in that figure are added from evaluation truth for illustration and are not present in the algorithm input. Figure~\ref{fig:crossing} plots true projected trajectories for a crossing example; the apparent crossing is in the image plane and does not indicate a physical collision.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{dataset_overview.pdf}
+  \caption{Release coverage. The design allocates 50 pairs to each of eight profiles. There are 80 pairs at each of five target counts. Event counts are computed from generated truth and can overlap across categories.}
+  \label{fig:overview}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+\includegraphics[width=.72\linewidth]{image_examples.pdf}
+  \caption{Representative raw-input frames with evaluation-only identity overlays. All panels use the same display stretch. The color and number markers are rendered for this paper figure only; baseline algorithms read the original uint16 arrays.}
+  \label{fig:images}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.92\linewidth]{projected_tracks.pdf}
+  \caption{Ground-truth projected target tracks for a designed crossing case. Different colors denote target IDs within this sequence. The crossing occurs in projected image coordinates; the 3-D target positions remain distinct.}
+  \label{fig:crossing}
+\end{figure}
+
+\section{Simulation and image formation}
+\label{sec:simulator}
+
+\subsection{Orbit and observation geometry}
+
+The simulator propagates observers and targets independently under a two-body Earth model,
+\begin{equation}
+  \ddot{\mathbf r}=-\mu\frac{\mathbf r}{\|\mathbf r\|^3},\qquad
+  \mu=3.986004418\times10^{14}\;\si{m^3.s^{-2}}.
+\end{equation}
+Elliptic Kepler propagation provides position and velocity in one synthetic geocentric inertial, right-handed frame. The reference semimajor-axis distribution corresponds to altitudes of 500--900 km; eccentricity is sampled from 0.0005 to 0.003, and inclination from 25 to 80 degrees. Target elements are generated near their family reference orbit with controlled along-track separation. Earth is represented as a sphere of radius 6,378,137 m for occultation and point-source shadow tests.
+
+The initial observer baseline is set at the epoch. Observer states are then propagated independently, so the baseline is not a rigid, constant vector over time. The stored truth provides actual positions at every frame and exposure node. Camera pointing is prescribed kinematically (RTN, inertial, mixed, or target-group centroid modes) to construct controlled observations. It does not simulate attitude-control dynamics or actuator behavior. The centroid-pointing mode uses the simulated target truth to set an observation condition; it must not be interpreted as an autonomous tracking system available to the pose-hidden algorithm.
+
+Given observer $i$ and target $j$, the relative position in camera coordinates is
+\begin{equation}
+ \mathbf q_{ij}(t)=R_{\mathrm{ECI}\rightarrow i}(t)
+       [\mathbf r_j(t)-\mathbf r_i(t)].
+\end{equation}
+An ideal pinhole model maps a point with $q_z>0$ to
+\begin{equation}
+ u=f_x\frac{q_x}{q_z}+c_x,\qquad
+ v=f_y\frac{q_y}{q_z}+c_y.
+\end{equation}
+The lens has zero modeled distortion. Pixel centers are zero-based; array order is [frame, $v$, $u$], with image $v$ increasing downwards. Positions and rotations are evaluator truth and are withheld from the association input.
+
+\subsection{Camera assumptions and point-source radiometry}
+
+All v4 image sequences use an explicitly hypothetical camera configuration. The sensor is $512\times512$ with 13 $\mu$m pixels, a 20-degree field of view in each axis, an 8 mm aperture, and a default 50 ms exposure. The effective band is centered at 550 nm, quantum efficiency is 0.60, transmission is 0.70, read noise is 3 electrons RMS, dark current is 0.5 electrons per pixel per second, gain is 1 electron per DN, bias is 100 DN, ADC depth is 16 bits, full well is 30,000 electrons, and the Gaussian PSF has $\sigma=0.9$ pixel. These are controlled assumptions, not specifications copied from a named star tracker.
+
+Each unresolved target is modeled as a Lambertian sphere with common radius 0.5 m and geometric albedo 0.2. Its phase function is
+\begin{equation}
+ \Phi(\alpha)=\frac{\sin\alpha+(\pi-\alpha)\cos\alpha}{\pi},
+ \quad 0\leq\alpha\leq\pi.
+\end{equation}
+Expected photoelectrons are calculated from solar-band irradiance, inverse-square illumination and range, target albedo and projected area, phase, aperture, exposure, transmission, and quantum efficiency. The 1-AU band irradiance is set to 400 W m$^{-2}$ and the scene solar direction is synthetic, not a dated ephemeris. This is an effective-band radiometric model rather than a wavelength-resolved optical model. It omits target-specific bidirectional reflectance, shape, tumbling, specular glints, and material variation. No target-specific brightness code is injected.
+
+Five Gauss--Legendre nodes integrate motion, pointing, phase, visibility, and signal over each exposure. The PSF is integrated over pixels and truncated at a six-sigma radius. The sensor pipeline then applies Poisson electron sampling, full-well clipping, Gaussian read noise, gain and bias, rounding, and ADC clipping. The saturation stress sequences use 1 s exposures; low-photon sequences use 0.05 ms exposures. The artifact condition adds fixed hot pixels and intermittent single-pixel pulses as a simple defect proxy. It is not a physical cosmic-ray charge-deposition model and does not include blooming.
+
+\subsection{Sampling and random seeds}
+
+Ordinary sequences contain 61 nominal exposure midpoints from 0 to 120 s at 2 s intervals. A and B share times in these cases, except that the asynchronous profile uses an A window of 0--120 s and a B window of 180--300 s. Long interruption sequences sample one reference orbital period at 61 points. In the missing-frame profile, designated A and B frames are removed while the actual timestamps are retained, so no artificial time compression is introduced. The sequence time is relative to a synthetic epoch and is not UTC.
+
+The master seed is 20261101. NumPy SeedSequence substreams are derived from family, profile, and stream identifiers; the two cameras have independent image-noise streams. The manifest stores the seeds and all sequence-specific design parameters. File-level SHA-256 hashes, per-frame little-endian uint16 pixel hashes, and a generator fingerprint are recorded. Re-generation is intended to reproduce pixel content; compression-container bytes can vary with software versions.
+
+\section{Annotations, split, and integrity}
+\label{sec:annotations}
+
+\subsection{Data organization}
+
+Each sequence pair is stored under \texttt{data/Sxxxx/}. The directory separates algorithm inputs from evaluator information:
+\begin{lstlisting}
+data/Sxxxx/
+  algorithm_input/
+    A.npz, B.npz, camera.json
+  evaluation_only/
+    A_truth.npz, B_truth.npz
+    configuration.json, render_statistics.json
+  complete.json
+\end{lstlisting}
+
+Each input NPZ contains \texttt{images}, a losslessly compressed uint16 array of shape $[F,512,512]$, and \texttt{timestamps\_s}, the actual exposure-midpoint time for each frame. \texttt{camera.json} gives $K$, dimensions, exposure, zero distortion coefficients, pixel convention, and time convention. It contains no observer position or pose.
+
+For each camera, the truth archive includes target IDs; target and observer positions and velocities; the ECI-to-camera rotation; pixel projection, depth, range, and phase; sunlit, Earth-clear, field-of-view, and combined visibility flags; expected electron counts before and after sensor cropping; nearest-neighbor spacing; exposure-node times, projections, flux and quadrature weights; saturation counters; and any injected sensor artifacts. The field \texttt{visible\_geometry} is defined in this release as
+\begin{equation}
+ \texttt{center\_in\_fov}\;\land\;\texttt{earth\_clear}\;\land\;\texttt{sunlit}.
+\end{equation}
+Despite the field name, it includes illumination and occultation conditions and is not merely a projection-in-field-of-view flag. It is also not a detection label: low signal, saturation, overlap, and stochastic sensor response require separate analysis. All states and projections are in the documented synthetic frame and units. The release schema records each field's dtype, representative shape, units, and meaning; dimensions vary with frame count, target count, and injected artifacts. The full truth-field guide specifies the ECI-to-camera rotation convention, image origin, time epoch, and timestamp rules.
+
+The truth may be used for supervised training and scoring, but test-time input must remain restricted to \einput{}. In particular, \texttt{configuration.json}, observer states, camera attitudes, target IDs, and orbit elements must not be passed to a method reported as pose-hidden image association. Pre-rendered image visualizations include truth overlays for human inspection and are not algorithm inputs. The machine-readable schema is in \texttt{configs/schema.json}; the accompanying truth-field guide documents units, shapes, coordinate conventions, and edge cases.
+
+\subsection{Family-level splits}
+
+The fixed split contains 35 training families (280 pairs), 5 validation families (40 pairs), and 10 test families (80 pairs). All eight variants from a family remain in the same split. Feature scaling is fit on training families. Candidate and confirmation thresholds are chosen on validation families. Test families are used only for the reported final results in the released run. Because each family contributes related variants, the family, not the frame or tracklet, is the appropriate first-level unit for uncertainty analysis. The current report does not include family-bootstrap confidence intervals; these should be added in a publication-ready evaluation.
+
+\subsection{Validation}
+
+All 400 pairs passed checks for file and pixel hashes, image shape and type, timestamp monotonicity, truth-array consistency, input/truth separation, independent homogeneous reprojection, rotation orthogonality, and common-time epipolar geometry. An independent Cartesian DOP853 integration was compared against the analytical Kepler propagation for 600 sampled states. The maximum position difference was $2.32\times10^{-5}$ m. This tests numerical consistency under the same two-body model; it is not evidence of real-orbit accuracy.
+
+The fixed-seed regeneration of all A-camera frames for S0274 matched the stored pixels exactly. Across 50 selected exposures, five- versus 21-node quadrature had a maximum relative $L_1$ difference of $2.45\times10^{-11}$. A background-noise sample had empirical mean 101.029 DN and variance 10.098 DN$^2$, compared with approximate theoretical values 101.025 DN and 10.108 DN$^2$. The release records 17,349 pixel-exposure events reaching full well. Continuous collision avoidance, all illumination-boundary convergence cases, and cross-validation against an external high-fidelity propagator were not established.
+
+An additional Three.js supplement provides one truth-based three-dimensional scene image per sequence, group viewers, and paper/inspection figures. It is visualization material, not algorithm input. Its manifest and browser validation report are separate from the frozen base-data inventory.
+
+\section{Baselines and evaluation protocol}
+\label{sec:baseline}
+
+\subsection{Image-only front end}
+
+The included baseline first estimates background with a frame median and noise with a median absolute deviation. It applies Gaussian smoothing, a threshold based on five times the smoothed-noise estimate, and local-maximum extraction, retaining at most 80 peaks per frame. A positive-signal centroid in a $7\times7$ neighborhood supplies image position and flux.
+
+Within each camera, detections are linked using constant-velocity extrapolation, gated Hungarian assignment, and a maximum two-frame missed-detection continuation. Only segments with at least four observations are retained. This simple front end can fragment tracks during long temporal gaps, as occurs in the orbital-period interruption sequences. It is a reference implementation rather than a state-of-the-art tracker.
+
+Track descriptors summarize log flux level and variation, angular speed, net displacement, path efficiency, duration ratio, and (for one variant) the median distance to nearby tracks. Feature scales use training-set interquartile ranges with a lower bound of 0.1. The association cost is the root-mean-square standardized feature difference. The method uses no ephemeris, attitude, external calibration between A and B, target model, learned embedding, or orbit fit.
+
+\subsection{Three-state output}
+
+For each A-side track, the baseline sorts B-side tracks by descriptor distance. At most the top three tracks below the validation-derived 95th percentile of positive validation distances are returned as candidates. A confirmed match additionally requires mutual nearest-neighbor status, a distance threshold, and a relative margin over the second-best alternative. The confirmation threshold and margin are selected from a fixed grid on validation data: a rule must accept at least 20 queries across at least three validation families with zero observed validation errors; among eligible rules, the rule with the greatest accepted count is selected. If no rule qualifies, confirmation is disabled.
+
+No candidate or no B track yields \abstain{}. If A produces no usable track at all, the sequence is marked \abstain{} with reason \texttt{no\_A\_tracks}; the same applies to B. An absent second candidate does not automatically create a large uniqueness margin. Candidate sets may share B tracks; only confirmed mutual matches are one-to-one. A fragmented physical target can produce multiple tracklets, and this baseline does not perform global cross-fragment identity stitching.
+
+The validation rule is a conservative operating point, not a calibrated probability or a population-level zero-error guarantee. Tracklets are correlated within families, and validation was used for threshold selection. Performance must be reported alongside coverage, returned-set recall, and the number of sequences without tracks.
+
+\subsection{Front-end scoring and oracle diagnostic}
+
+Detection is scored on a fixed truth subset: combined visibility, at least 20 expected electrons deposited on the sensor, and at least 4 pixels from the nearest other visible target. A one-to-one 3-pixel gate assigns detections to this subset. Unmatched detections within 3 pixels of excluded difficult truth are ignored rather than counted as false alarms. Consequently, the reported detection precision and recall are conditional on this evaluation subset and are not overall physical target-detection rates.
+
+A predicted tracklet is mapped to an identity only if at least 80\% of assigned observations refer to one target, at least four observations are correct, and correct observations account for at least half of all track samples. This mapping is evaluator-only. The released metrics do not claim to implement HOTA, IDF1, or a full global identity-switch protocol; HOTA is a useful future complementary tracking metric \citep{luiten2021hota}.
+
+The \texttt{oracle\_} diagnostic replaces detected tracks with ideal truth-derived image points and perfect local identity grouping while retaining the same association descriptors and thresholds protocol. It is privileged information. The comparison can help distinguish front-end failures from association-feature failures, but it is not a deployable or image-only result.
+
+We report (i) conditional detection recall and precision; (ii) number of A queries; (iii) confirmed precision and confirmation coverage; (iv) recall of the correct counterpart within the returned candidate sets, conditional on an eligible B counterpart existing; (v) mean returned-set size; and (vi) false confirmations on identity-negative queries. When no match is confirmed, precision is undefined, not 100\%.
+
+\section{Baseline results}
+\label{sec:results}
+
+On test families, the image front end obtains 99.2\% recall and 85.9\% precision on the defined isolated, at-least-20-electron evaluation subset. These values should not be generalized to low-signal, merged, saturated, or all physical targets.
+
+Table~\ref{tab:association} summarizes the test association results. Both end-to-end descriptor baselines have low confirmation coverage: 4.8\% and 4.0\% of A-track queries. Among the confirmed predictions, precision is 90\% and 92\%, respectively, so false confirmations remain. Returned-set recall is 69--72\% for queries with an eligible counterpart, with an average of about 2.9 candidates per query. Neither variant made a false confirmation on the 45 queries in the disjoint-identity profile. Across all test profiles, however, flux-motion made three false confirmations and neighborhood-motion made two. Of these, two and one, respectively, occurred among the 157 queries without an eligible B-side counterpart. Queries lacking an eligible counterpart can occur in any profile because of visibility differences or front-end failures; they are distinct from the disjoint-identity profile. A zero count in one subset is not a guarantee of future error-free operation.
+
+The oracle diagnostics are also incomplete. Oracle flux-motion reaches 100\% observed precision at 8.4\% coverage; oracle neighborhood-motion has 93.4\% precision and 11.4\% coverage, with four false confirmations overall, two on identity-negative queries. Oracle tracks do not remove the association ambiguity; they only remove front-end localization and fragmentation errors under this evaluation protocol.
+
+Among 80 test pairs, the end-to-end extraction has no usable A track in seven sequences and no usable B track in seven sequences; these sets may overlap. Such sequences remain explicit abstentions and are not hidden by a track-query denominator. The baseline therefore provides a reproducible floor and a useful failure-analysis tool, not a claim that the task is reliably automated.
+
+\begin{table}[t]
+\centering
+\caption{Association results on the 80-pair test split. Q: A-track queries; Conf.: confirmed matches; Prec.: confirmed precision; Cov.: confirmation coverage; Set rec.: returned-set recall conditional on an eligible counterpart; Mean: mean returned-set size; False: false confirmations across all profiles. Oracle rows use truth-derived tracks and are privileged diagnostics.}
+\label{tab:association}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & Q & Conf. & Prec. & Cov. & Set rec. & Mean & False \\
+\midrule
+End-to-end flux + motion & 622 & 30 & 90.0\% & 4.8\% & 72.0\% & 2.88 & 3 \\
+End-to-end neighborhood + motion & 622 & 25 & 92.0\% & 4.0\% & 69.5\% & 2.92 & 2 \\
+Oracle flux + motion & 534 & 45 & 100.0\% & 8.4\% & 71.6\% & 2.79 & 0 \\
+Oracle neighborhood + motion & 534 & 61 & 93.4\% & 11.4\% & 69.2\% & 2.73 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The profile-balanced test split contains 10 families and 80 pairs; it is small for precise subgroup risk estimates. No family-bootstrap interval, calibration curve, latency benchmark, or operational false-alarm rate is provided. The confirmation thresholds were selected with a zero-observed-error validation rule, so the test errors are an important result and must not be hidden by retuning on the same split. Any post hoc method development should use new held-out families for a confirmatory report.
+
+\section{Using and reproducing the release}
+\label{sec:use}
+
+\subsection{Minimal data access}
+
+The following example reads only public algorithm inputs and yields time-stamped frames. It does not open any truth file:
+\begin{lstlisting}[language=Python]
+from pathlib import Path
+import json
+import numpy as np
+
+root = Path("TwinSatAssoc")
+sid = "S0274"
+folder = root / "data" / sid / "algorithm_input"
+camera = json.loads((folder / "camera.json").read_text(encoding="utf-8"))
+with np.load(folder / "A.npz", allow_pickle=False) as seq_a:
+    images_a = seq_a["images"]             # uint16 [F, 512, 512]
+    times_a = seq_a["timestamps_s"]         # exposure midpoints, seconds
+\end{lstlisting}
+Load B independently because frame counts and timestamps need not equal A. Use \texttt{camera.json} intrinsics and the original uint16 data for all algorithmic measurements. The supplied 8-bit PNGs and Three.js scenes are visual aids and should not replace raw inputs. The fixed preview mapping, when needed for display, is $\mathrm{uint8}(\operatorname{clip}((DN-100)\times0.5,0,255))$.
+
+An optional exporter converts one sequence into MATLAB MAT files or per-frame PNGs. Example commands from the dataset root are:
+\begin{lstlisting}
+python -X utf8 src/export_matlab.py --sequence S0274 --output examples/mat
+python -X utf8 src/export_images.py --sequence S0274 --output examples/png --gif
+\end{lstlisting}
+The GIF is for inspection only; equal array indices in A and B are not necessarily simultaneous observations.
+
+\subsection{Reproduction commands}
+
+Install the packages listed in \texttt{requirements-lock.txt} in a compatible Python environment. The tested environment is recorded in \texttt{reports/environment.json}; the current release was built with Python 3.14.7, NumPy 2.5.2, SciPy 1.18.0, Pillow 12.3.0, and Matplotlib 3.11.1. Users should record their own environment and compare uncompressed pixel hashes if compression bytes differ.
+
+From the dataset root, the main generation and validation pipeline is:
+\begin{lstlisting}
+python -X utf8 src/design.py
+python -X utf8 src/generate.py --workers 4
+python -X utf8 src/validate.py --workers 4
+python -X utf8 src/physics_diagnostics.py
+python -X utf8 src/baselines.py --workers 4
+python -X utf8 src/build_report.py
+\end{lstlisting}
+The generator uses per-sequence completion markers and refuses to mix completed data with changed generator source. For that reason, experimental changes should be run in a new directory rather than overwriting this frozen release. The current data are reproducible from recorded seeds and source fingerprints; the commands above are documentation of the workflow, not a claim that every platform will produce byte-identical ZIP containers.
+
+The parameterized-device experiment interface is separate from the current data. It requires a named device, every parameter's value, unit, and provenance, and writes to a new output directory. The current v4 release contains no validated real-device parameter experiment and no hardware-acquired imagery.
+
+\subsection{Suggested evaluation protocol}
+
+For comparable results, report the split, method inputs, any use of training truth, threshold-selection rule, per-state output counts, confirmed precision, coverage, returned-set recall, mean candidate-set size, negative-set false confirmations, and sequences without A or B tracks. Report front-end detection and tracklet statistics alongside association. Do not treat image frames or within-family scenario variants as independent samples when constructing confidence intervals. Where feasible, bootstrap by orbit family and add external real-image or independent-propagator validation.
+
+\section{Limitations, intended use, and release status}
+\label{sec:limitations}
+
+\subsection{Model scope}
+
+The simulator is ideal two-body dynamics with a spherical Earth, a synthetic solar direction, kinematic pointing, an ideal pinhole camera, one effective spectral band, identical spherical targets, and simplified Gaussian point spread and sensor noise. It does not include $J_2$, atmospheric drag, solar-radiation pressure, maneuvers, light time, rolling shutter, clock bias, optical distortion, pixel-response nonuniformity, realistic Earth radiance, or a star background. Hard point-source shadows omit penumbra. Attitude jitter and sensor-artifact cases are controlled proxies. These choices make the current data useful for isolating selected mechanisms, but limit physical transfer.
+
+The orbit families are sampled from one LEO-like generator distribution. The release does not establish generalization to GEO, high-eccentricity orbits, real observer trajectories, maneuvering targets, or real operational brightness distributions. The finite scenario matrix is not full-factorial and does not reflect real-world event frequency. There is no dedicated all-blank pair group, no formal proof of observational non-identifiability for selected cases, and no independent out-of-distribution test set.
+
+\subsection{What the benchmark can and cannot establish}
+
+The truth is exact with respect to the simulator and is independently checked for internal consistency. Internal consistency is not physical validation against a flight sensor or an external high-fidelity propagator. The assumed optics and radiometry should not be used as equipment specifications. The synthetic epoch is not a real date; target labels are not catalog IDs. The benchmark cannot establish the performance of a flight system, a universal minimum sequence length for association, or that every identity can be recovered from image motion alone.
+
+The main intended use is research on point-source detection, within-camera tracking, tracklet representation, cross-observer association without observer pose, asynchronous evidence, rejection policies, and failure analysis. The data also support tests of input/truth segregation and family-level split discipline. They should not be used as evidence that a particular constellation, star tracker, or mission has a specified detection range or association reliability.
+
+\subsection{Open-release metadata}
+
+The local research release includes image data, truth, source, configuration, validation reports, baseline predictions, and three-dimensional visualizations. A public repository, archive service, DOI, and license have not yet been assigned. Before public distribution, the maintainers must select and apply a license for code and a license for data, audit third-party dependencies and bundled assets, publish a versioned archive, replace the repository and DOI placeholders, and preserve the checksums of the released files. No license is inferred or granted by this draft.
+
+\section{Conclusion}
+
+We have described \dataset, a family-split synthetic benchmark for matching point-source tracks from two independently moving monocular observers when observer pose is hidden from the association method. Its 400 sequence pairs provide paired image inputs and detailed evaluator truth across baseline, pointing, asynchronous, identity-negative, projected-crossing, interruption, and sensor-stress conditions. The included image-only baseline illustrates the central evaluation issue: high front-end recall on a restricted subset does not imply reliable cross-camera identity, and a system should be able to abstain.
+
+The release is a controlled research starting point. Real on-orbit data, verified hardware parameters, stronger association methods, family-level uncertainty intervals, external propagation checks, and a fully published archive with explicit licensing remain important next steps. We therefore present the current results as a reproducible benchmark and baseline, not as operational validation.
+
+\section*{Data and code availability}
+\noindent Dataset name: \dataset{} (provisional).\\
+Public repository: \todo{URL before submission}.\\
+Archived release / DOI: \todo{DOI before submission}.\\
+Data license: \todo{select and state license}.\\
+Code license: \todo{select and state license}.\\
+The local version described here is v4.0.0-research, generated with master seed 20261101. The base-data inventory and per-sequence completion records are included with the release.
+
+\section*{Author contributions}
+\todo{Add verified contributions using author-approved wording.}
+
+\section*{Competing interests}
+\todo{Add author declarations.}
+
+\section*{Acknowledgements}
+\todo{Add only confirmed funding, facilities, and contributions.}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Reproduction and release checklist}
+\label{app:checklist}
+Before submission or public release, complete the following items:
+\begin{enumerate}
+  \item Complete and approve the contribution statements and author declarations.
+  \item Publish a versioned source repository and stable dataset archive; replace every URL and DOI placeholder in this manuscript.
+  \item Select licenses separately for source code, generated images, truth annotations, and third-party bundled components. Verify all distribution rights.
+  \item Attach the exact release manifest and verify all sequence, figure, and archive checksums after upload.
+  \item Add uncertainty estimates resampled by orbit family and, if any method is developed after viewing test results, reserve new families for confirmatory testing.
+  \item Consider additional modern detection/tracking baselines and report all three decision states, failure sequences, and the fixed evaluation subset.
+  \item Add external high-fidelity propagation or real-device evidence only after it has been run and documented.
+\end{enumerate}
+
+\section{Key input and truth fields}
+\label{app:fields}
+\begin{table}[H]
+\centering
+\caption{Commonly used per-camera arrays. Full schemas and units are in the release documentation.}
+\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}
+\toprule
+Field & Shape & Meaning \\
+\midrule
+\texttt{images} & $F\times512\times512$, uint16 & Lossless raw digital numbers; algorithm input \\
+\texttt{timestamps\_s} & $F$ & Exposure-midpoint times; algorithm input \\
+\texttt{K} & $3\times3$ & Pinhole intrinsics in pixels; algorithm input \\
+\texttt{target\_id} & $N$ & Per-sequence evaluator identity \\
+\texttt{target\_position\_m} & $F\times N\times3$ & Target inertial positions \\
+\texttt{observer\_position\_m} & $F\times3$ & Observer inertial positions \\
+\texttt{R\_eci\_to\_camera} & $F\times3\times3$ & Inertial-to-camera rotations \\
+\texttt{uv\_px} & $F\times N\times2$ & Ideal projected target centers \\
+\texttt{visible\_geometry} & $F\times N$ & In-FOV, Earth-clear, and sunlit conjunction \\
+\texttt{expected\_e\_on\_sensor} & $F\times N$ & Expected target electrons deposited on sensor \\
+\texttt{exposure\_node\_*} & $F\times5\times(\cdot)$ & Exposure-node time, projection, and flux truth \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

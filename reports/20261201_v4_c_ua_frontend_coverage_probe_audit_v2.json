@@ -1,0 +1,51 @@
+{
+  "batch_id": "20261201_v4_c_ua_frontend_coverage_probe_v2",
+  "coverage_lock_sha256": "f9df5f48ccbafaa964ac749de2d12d767722ecdced68c14a2a1efc208d6c6cc7",
+  "dataset_independence": false,
+  "decision": "PASS_ENGINEERING_COVERAGE_ONLY_NO_PERFORMANCE_CLAIM",
+  "independent_validation": false,
+  "kind": "v4_c_ua_frontend_coverage_probe_independent_audit_v1",
+  "probe_result_sha256": "fd9cc709979e04642eab85f2324ff5e9f6f7a6f01d63d67190866c54a3aeed9f",
+  "public_manifest_sha256": "9c2857151f978523693c546c75a0732a1708c91536ba04c48c9a801b9db0b53b",
+  "public_roster_sha256": "74d0ed329d8b9f52dcf504ee644a005b301e0ca233e57ce9dd116506c69217e7",
+  "registration_sha256": "46c7e68c00fbf88f90b96de3750230094448be5e710d35a27cf36ff3cf1562ad",
+  "scoring_performed": false,
+  "solver_invoked": false,
+  "summary": {
+    "C_admitted_count": 31,
+    "UA_admitted_count": 31,
+    "admission_changed_count": 23,
+    "batch_id": "20261201_v4_c_ua_frontend_coverage_probe_v2",
+    "candidate_or_prediction_output": false,
+    "decision": "COMPLETED_NO_PERFORMANCE_CLAIM",
+    "independent_validation": false,
+    "kind": "v4_c_ua_frontend_coverage_probe_result_v1",
+    "primary_engineering_condition_count": 2,
+    "primary_engineering_condition_scenes": [
+      "S4815",
+      "S6030"
+    ],
+    "roster_count": 48,
+    "scoring_performed": false,
+    "secondary_engineering_condition_count": 6,
+    "secondary_engineering_condition_scenes": [
+      "S4815",
+      "S6744",
+      "S1828",
+      "S6030",
+      "S1091",
+      "S6123"
+    ],
+    "solver_invoked": false,
+    "strata_counts": {
+      "n=6,baseline_km=0.3": 12,
+      "n=6,baseline_km=3.0": 12,
+      "n=8,baseline_km=0.3": 12,
+      "n=8,baseline_km=3.0": 12
+    },
+    "tracking_changed_count": 23,
+    "truth_opened": false
+  },
+  "tasks_verified": 96,
+  "truth_opened": false
+}

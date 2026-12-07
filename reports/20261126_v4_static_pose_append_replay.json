@@ -1,0 +1,726 @@
+{
+  "admitted": 22,
+  "batch": "20261126_v4_static_pose_factorial_v1",
+  "changed_winners": [
+    "S7623",
+    "S7419"
+  ],
+  "edge_delta_reconciled_families": {
+    "FN": 2,
+    "FP": 2,
+    "TP": -2
+  },
+  "exact": {
+    "U": 16,
+    "merged": 17
+  },
+  "families": 32,
+  "full_common_truth_bijection": 21,
+  "gained": [
+    "S7623"
+  ],
+  "label_files_opened": 0,
+  "lost": [],
+  "new_solver_runs": 0,
+  "online_wall_s_measured": false,
+  "role": "post_hoc_stored_fit_replay",
+  "rows": [
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": false,
+      "base_winner_J": 22.167101481077573,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 3,
+        "FP": 3,
+        "TP": 3
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 22.167101481077573,
+      "opaque_id": "S3819",
+      "scene_exact": false,
+      "terminal": "candidate",
+      "truth_added": true,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 12.787122838467832,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 12.787122838467832,
+      "opaque_id": "S0800",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 3,
+      "base_exact": true,
+      "base_winner_J": 22.045408689036453,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 22.045408689036453,
+      "opaque_id": "S8578",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 56.853626582933316,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 56.853626582933316,
+      "opaque_id": "S6877",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": false,
+      "base_winner_J": 1176.6612787514675,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 4
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 1176.6612787514675,
+      "opaque_id": "S3131",
+      "scene_exact": false,
+      "terminal": "candidate",
+      "truth_added": true,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 20.679663539098836,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 20.679663539098836,
+      "opaque_id": "S5662",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": false,
+      "base_winner_J": 113.5380331796046,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 59.821327912857875,
+      "opaque_id": "S7623",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": true,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": true
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 0.3,
+      "design_n": 6,
+      "edges": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S3696",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 64.84259316858827,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 64.84259316858827,
+      "opaque_id": "S7145",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 19.607820195013847,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 19.607820195013847,
+      "opaque_id": "S0687",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 39.026145944522064,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 39.026145944522064,
+      "opaque_id": "S4777",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 4.814658263250154,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 4.814658263250154,
+      "opaque_id": "S2595",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S1459",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S8306",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": false,
+      "base_winner_J": 35127.46264387205,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 6,
+        "FP": 6,
+        "TP": 0
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 20071.12289639388,
+      "opaque_id": "S7419",
+      "scene_exact": false,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": true
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 3,
+      "base_exact": true,
+      "base_winner_J": 18.943516302917036,
+      "baseline_km": 3.0,
+      "design_n": 6,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 18.943516302917036,
+      "opaque_id": "S6703",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 59.05504361996916,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 59.05504361996916,
+      "opaque_id": "S2290",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S7333",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 62.115636916736534,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 62.115636916736534,
+      "opaque_id": "S5046",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 65.49399248374954,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 65.49399248374954,
+      "opaque_id": "S1688",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 94.99087084931286,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 94.99087084931286,
+      "opaque_id": "S9024",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S3366",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 26.637857393905342,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 26.637857393905342,
+      "opaque_id": "S7581",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 0.3,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S6111",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S2101",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S1381",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 31.619077966312787,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 31.619077966312787,
+      "opaque_id": "S8609",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": true,
+      "base_winner_J": 8738.65770323977,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 8738.65770323977,
+      "opaque_id": "S7520",
+      "scene_exact": true,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": true,
+      "truth_fit_saved": true,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S2254",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 3,
+      "base_exact": false,
+      "base_winner_J": 11390427.07730791,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 6,
+        "FP": 6,
+        "TP": 2
+      },
+      "mapping_scope": "full_common_set",
+      "merged_winner_J": 11390427.07730791,
+      "opaque_id": "S7787",
+      "scene_exact": false,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 4,
+      "additions_with_saved_pose": 4,
+      "base_exact": false,
+      "base_winner_J": 20.561039134876104,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 2,
+        "FP": 1,
+        "TP": 6
+      },
+      "mapping_scope": "no_bijection_between_admitted_tracks",
+      "merged_winner_J": 20.561039134876104,
+      "opaque_id": "S1199",
+      "scene_exact": false,
+      "terminal": "candidate",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    },
+    {
+      "additions": 0,
+      "additions_with_saved_pose": 0,
+      "base_exact": false,
+      "baseline_km": 3.0,
+      "design_n": 8,
+      "edges": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "mapping_scope": "not_admitted",
+      "opaque_id": "S9706",
+      "scene_exact": false,
+      "terminal": "refused",
+      "truth_added": false,
+      "truth_covered": false,
+      "truth_fit_saved": false,
+      "winner_changed": false
+    }
+  ],
+  "rule": "keep all U fits and add only stored SU fits whose maps are absent from the U shortlist",
+  "total_added_candidates": 88,
+  "total_added_with_saved_pose": 85,
+  "true_mapping_coverage": {
+    "U": 16,
+    "merged": 19
+  },
+  "unknown_edge_families": [],
+  "verified_sha256": {
+    "evaluation.json": "e651d768a149dd494881fc08cfa9c23f6705580296a39fa61b46f9d14458187d",
+    "evaluation_replay.json": "6b6849d6a802702ec3391db37af425c4f640b5dacbb320c82bf0be286ef9c8b3",
+    "predictions/predictions_frozen.json": "e44e5e59b04dab513544ce0e0d6dadf4273f62746c8837c5e62d3b8ae9c80123"
+  }
+}

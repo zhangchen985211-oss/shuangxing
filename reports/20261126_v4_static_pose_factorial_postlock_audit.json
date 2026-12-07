@@ -1,0 +1,517 @@
+{
+  "batch": "20261126_v4_static_pose_factorial_v1",
+  "contrasts": {
+    "C_to_S": {
+      "complete_paired_shortlist_denominator": 21,
+      "coverage_regressed": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "coverage_rescued": [
+        "S3819",
+        "S3131",
+        "S7623"
+      ],
+      "fate_transitions": [
+        {
+          "C": "feasible_not_selected",
+          "S": "feasible_not_selected",
+          "families": 5
+        },
+        {
+          "C": "no_complete_truth_bijection",
+          "S": "no_complete_truth_bijection",
+          "families": 1
+        },
+        {
+          "C": "outside_shortlist",
+          "S": "feasible_not_selected",
+          "families": 3
+        },
+        {
+          "C": "outside_shortlist",
+          "S": "outside_shortlist",
+          "families": 2
+        },
+        {
+          "C": "refused",
+          "S": "refused",
+          "families": 10
+        },
+        {
+          "C": "selected",
+          "S": "outside_shortlist",
+          "families": 3
+        },
+        {
+          "C": "selected",
+          "S": "selected",
+          "families": 8
+        }
+      ],
+      "fp_difference": 8,
+      "gained": [],
+      "increased_scene_refinement_errors": [],
+      "lost": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "missing_shared_input_receipts": [],
+      "net_exact_gain": -3,
+      "new_process_or_runtime_failures": [],
+      "paired_median_commit_delta_s": 0.09449983574450016,
+      "stop_reasons": [
+        "insufficient_exact_scene_gain",
+        "previously_exact_scene_lost",
+        "false_positive_increase"
+      ],
+      "true_mapping_in_pool": {
+        "C": 16,
+        "S": 16
+      }
+    },
+    "C_to_SU": {
+      "complete_paired_shortlist_denominator": 21,
+      "coverage_regressed": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "coverage_rescued": [
+        "S3819",
+        "S3131",
+        "S7623"
+      ],
+      "fate_transitions": [
+        {
+          "C": "feasible_not_selected",
+          "SU": "selected",
+          "families": 5
+        },
+        {
+          "C": "no_complete_truth_bijection",
+          "SU": "no_complete_truth_bijection",
+          "families": 1
+        },
+        {
+          "C": "outside_shortlist",
+          "SU": "feasible_not_selected",
+          "families": 2
+        },
+        {
+          "C": "outside_shortlist",
+          "SU": "outside_shortlist",
+          "families": 2
+        },
+        {
+          "C": "outside_shortlist",
+          "SU": "selected",
+          "families": 1
+        },
+        {
+          "C": "refused",
+          "SU": "refused",
+          "families": 10
+        },
+        {
+          "C": "selected",
+          "SU": "outside_shortlist",
+          "families": 3
+        },
+        {
+          "C": "selected",
+          "SU": "selected",
+          "families": 8
+        }
+      ],
+      "fp_difference": 0,
+      "gained": [
+        "S0800",
+        "S7623",
+        "S2290",
+        "S5046",
+        "S1688",
+        "S9024"
+      ],
+      "increased_scene_refinement_errors": [],
+      "lost": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "missing_shared_input_receipts": [],
+      "net_exact_gain": 3,
+      "new_process_or_runtime_failures": [],
+      "paired_median_commit_delta_s": 22.048070672899485,
+      "stop_reasons": [
+        "previously_exact_scene_lost"
+      ],
+      "true_mapping_in_pool": {
+        "C": 16,
+        "SU": 16
+      }
+    },
+    "C_to_U": {
+      "complete_paired_shortlist_denominator": 21,
+      "coverage_regressed": [],
+      "coverage_rescued": [],
+      "fate_transitions": [
+        {
+          "C": "feasible_not_selected",
+          "U": "selected",
+          "families": 5
+        },
+        {
+          "C": "no_complete_truth_bijection",
+          "U": "no_complete_truth_bijection",
+          "families": 1
+        },
+        {
+          "C": "outside_shortlist",
+          "U": "outside_shortlist",
+          "families": 5
+        },
+        {
+          "C": "refused",
+          "U": "refused",
+          "families": 10
+        },
+        {
+          "C": "selected",
+          "U": "selected",
+          "families": 11
+        }
+      ],
+      "fp_difference": -12,
+      "gained": [
+        "S0800",
+        "S2290",
+        "S5046",
+        "S1688",
+        "S9024"
+      ],
+      "increased_scene_refinement_errors": [],
+      "lost": [],
+      "missing_shared_input_receipts": [],
+      "net_exact_gain": 5,
+      "new_process_or_runtime_failures": [],
+      "paired_median_commit_delta_s": 25.578362425789237,
+      "stop_reasons": [],
+      "true_mapping_in_pool": {
+        "C": 16,
+        "U": 16
+      }
+    },
+    "S_to_SU": {
+      "complete_paired_shortlist_denominator": 21,
+      "coverage_regressed": [],
+      "coverage_rescued": [],
+      "fate_transitions": [
+        {
+          "S": "feasible_not_selected",
+          "SU": "feasible_not_selected",
+          "families": 2
+        },
+        {
+          "S": "feasible_not_selected",
+          "SU": "selected",
+          "families": 6
+        },
+        {
+          "S": "no_complete_truth_bijection",
+          "SU": "no_complete_truth_bijection",
+          "families": 1
+        },
+        {
+          "S": "outside_shortlist",
+          "SU": "outside_shortlist",
+          "families": 5
+        },
+        {
+          "S": "refused",
+          "SU": "refused",
+          "families": 10
+        },
+        {
+          "S": "selected",
+          "SU": "selected",
+          "families": 8
+        }
+      ],
+      "fp_difference": -8,
+      "gained": [
+        "S0800",
+        "S7623",
+        "S2290",
+        "S5046",
+        "S1688",
+        "S9024"
+      ],
+      "increased_scene_refinement_errors": [],
+      "lost": [],
+      "missing_shared_input_receipts": [],
+      "net_exact_gain": 6,
+      "new_process_or_runtime_failures": [],
+      "paired_median_commit_delta_s": 21.878320401534438,
+      "stop_reasons": [],
+      "true_mapping_in_pool": {
+        "S": 16,
+        "SU": 16
+      }
+    },
+    "U_to_SU": {
+      "complete_paired_shortlist_denominator": 21,
+      "coverage_regressed": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "coverage_rescued": [
+        "S3819",
+        "S3131",
+        "S7623"
+      ],
+      "fate_transitions": [
+        {
+          "SU": "no_complete_truth_bijection",
+          "U": "no_complete_truth_bijection",
+          "families": 1
+        },
+        {
+          "SU": "feasible_not_selected",
+          "U": "outside_shortlist",
+          "families": 2
+        },
+        {
+          "SU": "outside_shortlist",
+          "U": "outside_shortlist",
+          "families": 2
+        },
+        {
+          "SU": "selected",
+          "U": "outside_shortlist",
+          "families": 1
+        },
+        {
+          "SU": "refused",
+          "U": "refused",
+          "families": 10
+        },
+        {
+          "SU": "outside_shortlist",
+          "U": "selected",
+          "families": 3
+        },
+        {
+          "SU": "selected",
+          "U": "selected",
+          "families": 13
+        }
+      ],
+      "fp_difference": 12,
+      "gained": [
+        "S7623"
+      ],
+      "increased_scene_refinement_errors": [],
+      "lost": [
+        "S5662",
+        "S0687",
+        "S6703"
+      ],
+      "missing_shared_input_receipts": [],
+      "net_exact_gain": -2,
+      "new_process_or_runtime_failures": [],
+      "paired_median_commit_delta_s": 0.0029115434736013412,
+      "stop_reasons": [
+        "insufficient_exact_scene_gain",
+        "previously_exact_scene_lost",
+        "false_positive_increase"
+      ],
+      "true_mapping_in_pool": {
+        "SU": 16,
+        "U": 16
+      }
+    }
+  },
+  "decision": "STOP_COMBINED_VARIANT",
+  "exact_overlap": [
+    {
+      "arms": [],
+      "families": 15
+    },
+    {
+      "arms": [
+        "C",
+        "S",
+        "U",
+        "SU"
+      ],
+      "families": 8
+    },
+    {
+      "arms": [
+        "C",
+        "U"
+      ],
+      "families": 3
+    },
+    {
+      "arms": [
+        "SU"
+      ],
+      "families": 1
+    },
+    {
+      "arms": [
+        "U",
+        "SU"
+      ],
+      "families": 5
+    }
+  ],
+  "families": 32,
+  "fates_by_arm": {
+    "C": {
+      "feasible_not_selected": 5,
+      "no_complete_truth_bijection": 1,
+      "outside_shortlist": 5,
+      "refused": 10,
+      "selected": 11
+    },
+    "S": {
+      "feasible_not_selected": 8,
+      "no_complete_truth_bijection": 1,
+      "outside_shortlist": 5,
+      "refused": 10,
+      "selected": 8
+    },
+    "SU": {
+      "feasible_not_selected": 2,
+      "no_complete_truth_bijection": 1,
+      "outside_shortlist": 5,
+      "refused": 10,
+      "selected": 14
+    },
+    "U": {
+      "no_complete_truth_bijection": 1,
+      "outside_shortlist": 5,
+      "refused": 10,
+      "selected": 16
+    }
+  },
+  "finite_local_pose_not_selected": {
+    "C": [
+      {
+        "opaque_id": "S0800",
+        "selected_J": 2624.620791591862,
+        "truth_J": 81509.68975986615,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S2290",
+        "selected_J": 185.37292999439825,
+        "truth_J": 9118.170693649463,
+        "truth_rank": 8
+      },
+      {
+        "opaque_id": "S5046",
+        "selected_J": 843.7179783606895,
+        "truth_J": 1690.7323156600987,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S1688",
+        "selected_J": 1306.63655275732,
+        "truth_J": 1471.9900355366658,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S9024",
+        "selected_J": 2182.6897976835717,
+        "truth_J": 24181.688646638155,
+        "truth_rank": 1
+      }
+    ],
+    "S": [
+      {
+        "opaque_id": "S3819",
+        "selected_J": 22.167101481125943,
+        "truth_J": 55.78180723179287,
+        "truth_rank": 32
+      },
+      {
+        "opaque_id": "S0800",
+        "selected_J": 2624.620791591862,
+        "truth_J": 81509.68975986615,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S3131",
+        "selected_J": 1413.508153875392,
+        "truth_J": 93567.47466493372,
+        "truth_rank": 29
+      },
+      {
+        "opaque_id": "S7623",
+        "selected_J": 232.4612261473128,
+        "truth_J": 425.32800750523813,
+        "truth_rank": 29
+      },
+      {
+        "opaque_id": "S2290",
+        "selected_J": 185.37292999439825,
+        "truth_J": 9118.170693649463,
+        "truth_rank": 8
+      },
+      {
+        "opaque_id": "S5046",
+        "selected_J": 843.7179783606895,
+        "truth_J": 1690.7323156600987,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S1688",
+        "selected_J": 1306.63655275732,
+        "truth_J": 1471.9900355366658,
+        "truth_rank": 1
+      },
+      {
+        "opaque_id": "S9024",
+        "selected_J": 2182.6897976835717,
+        "truth_J": 24181.688646638155,
+        "truth_rank": 1
+      }
+    ],
+    "SU": [
+      {
+        "opaque_id": "S3819",
+        "selected_J": 22.167101481077573,
+        "truth_J": 35.45034756591366,
+        "truth_rank": 32
+      },
+      {
+        "opaque_id": "S3131",
+        "selected_J": 1176.6612787514675,
+        "truth_J": 9611.4898809742,
+        "truth_rank": 29
+      }
+    ],
+    "U": []
+  },
+  "formal_data_read": false,
+  "role": "post_lock_development_read_only",
+  "solvers_invoked": false,
+  "truth_reopened": false,
+  "verified_sha256": {
+    "authorization": "63a9243066859eca2ee678f111f6aa3f9c920cb86f8711b46a5e93ea6340ed39",
+    "evaluation": "e651d768a149dd494881fc08cfa9c23f6705580296a39fa61b46f9d14458187d",
+    "generation": "1401738f46bd3b105764b1a2c11ca7b479817331cbcb3d3a1ff3114d3a313609",
+    "initial_lock": "dc0a992b08e1426a636749242ac613f8e2d31fe42e20023c9451997f664bfea3",
+    "prediction": "e44e5e59b04dab513544ce0e0d6dadf4273f62746c8837c5e62d3b8ae9c80123",
+    "registration": "20696d778b043ffcab9839bee6a2cfbeade066c2d82ec0b69bbca02c5e79a417",
+    "replay": "6b6849d6a802702ec3391db37af425c4f640b5dacbb320c82bf0be286ef9c8b3",
+    "summary": "545d51a42705257866087ba09bb1405ae4ab5b4821833df1f61a4025ad98c8f4"
+  }
+}

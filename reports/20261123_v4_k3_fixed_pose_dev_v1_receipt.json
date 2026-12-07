@@ -1,0 +1,35 @@
+{
+  "confirmation_count": 0,
+  "evaluation_sha256": "d74a767ed18c543dc733525709c651b42348d52db8f58efd25ff35431aae811c",
+  "formal_payloads_or_truth_archives_opened": false,
+  "independent_fixed_pose_replay_matched": true,
+  "may_promote_or_rerun_formal": false,
+  "pose_refits": 0,
+  "prediction_lock_sha256": "9167af842d0957f584eb2186ae3f1924f0e9337ab224310b9a43a7bf752336d8",
+  "registration_sha256": "edb249e54ad1337da4fe0d94d7e18bb88d9685032b31fff5290e5f01ba0dd1ec",
+  "scope": "consumed_DEV_fixed_hypotheses_scored_on_original_K2_labels_not_an_end_to_end_K3_metric",
+  "screen": "3532012.shuangxing_v4_k3_fixed_pose_dev_v1_20261123",
+  "summary": {
+    "complete_original_middle": 2,
+    "correct_mapping_fates": {
+      "outside_original_beam": 1,
+      "scored_fixed_pose": 1
+    },
+    "families": 2,
+    "k2_edges": {
+      "FN": 3,
+      "FP": 3,
+      "TP": 11
+    },
+    "k2_failed_scenes_with_true_pose_assessed": 0,
+    "k2_scene_exact": 1,
+    "k3_fixed_edges": {
+      "FN": 3,
+      "FP": 3,
+      "TP": 11
+    },
+    "k3_fixed_scene_exact": 1,
+    "winners_changed": 0
+  },
+  "training": false
+}

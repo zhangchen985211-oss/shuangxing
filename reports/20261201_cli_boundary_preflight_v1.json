@@ -1,0 +1,92 @@
+{
+  "artifacts_unchanged": true,
+  "cli": {
+    "binding_probe": {
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout": "PASS_CLI_MODULE_BINDING_PROBE"
+    },
+    "unauthorized_predict": {
+      "did_not_reach_execution_contract": true,
+      "exit_code": 1,
+      "expected_refusal_seen": true,
+      "refusal_text": "Use the dedicated screen",
+      "stderr_sha256": "a40ba95d633b5cd523d213c2a4336362eb4f5631164faf991be6c5d0c28b2eb1",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "date": "2026-12-01",
+  "decision": "PASS_PLACEHOLDER_CLI_AND_READ_ONLY_STAGE_CHECKS",
+  "kind": "cli_boundary_preflight_v1",
+  "limitations": [
+    "The two CLI checks verify entrypoint binding and rejection ordering only.",
+    "The old v4 entrypoint test still assumes the generated dataset directory is absent; this post-generation run intentionally avoids that stale assertion.",
+    "These engineering checks provide no accuracy, recall, or solver-factor evidence."
+  ],
+  "registered_artifact_hashes_after": {
+    "four_arm_smoke_audit": "b7250235340e98a70ea2a3e2739d5f65c2f87acd90766f8268a5f5f304501fa1",
+    "four_arm_smoke_result": "9572e8feb850a3ea6e6387a1c95929858430e0bdf5435b5389f1f0064eaf8a63",
+    "generation_receipt": "f2702fbbfc8cbdb989508ee6324293f200bc858afe3b77796507e0eb78ee2a88",
+    "generation_registration": "7d3b6d55a4e512b3e2f096d3178b5c24c736377fb3466664478b63275ed46924",
+    "prediction_lock": "10dac9d842cbf9b1bed67287a54a5114e85fd81087aad58af28516969588e835",
+    "scoring_summary": "aa3df5a3e92f3280331129e3cdb162fe213096c51f42a728c27e1dbbe13287a0"
+  },
+  "registered_artifact_hashes_before": {
+    "four_arm_smoke_audit": "b7250235340e98a70ea2a3e2739d5f65c2f87acd90766f8268a5f5f304501fa1",
+    "four_arm_smoke_result": "9572e8feb850a3ea6e6387a1c95929858430e0bdf5435b5389f1f0064eaf8a63",
+    "generation_receipt": "f2702fbbfc8cbdb989508ee6324293f200bc858afe3b77796507e0eb78ee2a88",
+    "generation_registration": "7d3b6d55a4e512b3e2f096d3178b5c24c736377fb3466664478b63275ed46924",
+    "prediction_lock": "10dac9d842cbf9b1bed67287a54a5114e85fd81087aad58af28516969588e835",
+    "scoring_summary": "aa3df5a3e92f3280331129e3cdb162fe213096c51f42a728c27e1dbbe13287a0"
+  },
+  "runtime": {
+    "environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "threadpoolctl": "3.8.0"
+  },
+  "scope": {
+    "algorithm_or_solver_called": false,
+    "cli_steps": [
+      "binding-probe",
+      "predict with invalid placeholder screen"
+    ],
+    "data_generation_or_sampling_started": false,
+    "prediction_or_scoring_started": false,
+    "private_truth_opened_by_probe": false,
+    "workspace_write_access_in_cli_subprocess": false
+  },
+  "tests": {
+    "cases": {
+      "placeholder_hash_valid_then_tampered_and_path_traversal": "PASS",
+      "readonly_stage_create_and_absent_path_refused_without_creation": "PASS",
+      "readonly_stage_missing_lock_refused_without_rebuilding_lock": "PASS"
+    },
+    "command": "python -B -m pytest -p no:cacheprovider -q dualstar_assoc/tests/test_cli_boundary_preflight_20261201.py",
+    "exit_code": 0,
+    "result": "4 passed",
+    "test_file_sha256": "54c5c369a92c7b05845c59fa8c6dcf508d1a04d6214734407f6be0b22547497c"
+  },
+  "timezone": "Asia/Shanghai",
+  "workspace_snapshot_after": {
+    "entry_counts": {
+      "data": 266,
+      "run": 780,
+      "stage": 1
+    },
+    "sha256": "eaec14a55c78d873a7e83eb94bfcc5fea425d0b43126d3b02d2a42f68fa2bf1b"
+  },
+  "workspace_snapshot_before": {
+    "entry_counts": {
+      "data": 266,
+      "run": 780,
+      "stage": 1
+    },
+    "sha256": "eaec14a55c78d873a7e83eb94bfcc5fea425d0b43126d3b02d2a42f68fa2bf1b"
+  }
+}

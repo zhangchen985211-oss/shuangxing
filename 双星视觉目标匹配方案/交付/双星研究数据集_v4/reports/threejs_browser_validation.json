@@ -1,0 +1,456 @@
+{
+  "generated_utc": "2026-10-31T19:12:29.397Z",
+  "passed": true,
+  "records": [
+    {
+      "page": "groups/control/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0369",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/wide_baseline/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0101",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/pointing_partial/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0114",
+        "currentFrameA": 21,
+        "currentFrameB": 21,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/identity_negative/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0002",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/asynchronous/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0300",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 53,
+        "triangles": 2776
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/projected_crossing/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0332",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/physical_interruption/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0005",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 29,
+        "triangles": 3687
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "groups/sensor_stress/viewer.html",
+      "expected_sequences": 50,
+      "render": {
+        "id": "S0232",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 40,
+        "triangles": 1096
+      },
+      "options": 50,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "data/S0369/visualization/viewer.html",
+      "expected_sequences": 1,
+      "render": {
+        "id": "S0369",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      },
+      "options": 1,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    },
+    {
+      "page": "data/S0300/visualization/viewer.html",
+      "expected_sequences": 1,
+      "render": {
+        "id": "S0300",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 53,
+        "triangles": 2776
+      },
+      "options": 1,
+      "canvases": [
+        [
+          1032,
+          742
+        ],
+        [
+          238,
+          184
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          430,
+          85
+        ]
+      ],
+      "width": 1600,
+      "height": 1000,
+      "exceptions": [],
+      "failures": [],
+      "external_requests": 0
+    }
+  ]
+}

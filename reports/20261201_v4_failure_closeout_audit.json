@@ -1,0 +1,167 @@
+{
+  "abstract": {
+    "distinct_public_inputs": 6,
+    "examples": 7,
+    "scope": "static_point_stamps_only",
+    "states": {
+      "ambiguous": 2,
+      "outside_catalog": 1,
+      "unique": 4
+    },
+    "v4_cause_determined": false
+  },
+  "decision": "ARCHIVE_WITH_NO_NEW_V4_RUN",
+  "development_earlier": {
+    "arms": {
+      "C": {
+        "edges": {
+          "FN": 74,
+          "FP": 17,
+          "TP": 150
+        },
+        "fn_by_stage": {
+          "admission": 42,
+          "association_misses": 17,
+          "front_end": 15
+        },
+        "scene_exact": 17
+      },
+      "UA": {
+        "edges": {
+          "FN": 50,
+          "FP": 6,
+          "TP": 174
+        },
+        "fn_by_stage": {
+          "admission": 33,
+          "association_misses": 6,
+          "front_end": 11
+        },
+        "scene_exact": 23
+      }
+    },
+    "decision": "STOP_END_TO_END_UA_REPLACEMENT",
+    "families": 32,
+    "regression": {
+      "C": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0
+      },
+      "UA": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 4
+      },
+      "case": "S4844",
+      "earliest_observed_ua_selection_failure": "feasible_not_selected",
+      "root_cause": "not_determined"
+    }
+  },
+  "development_replication": {
+    "arms": {
+      "C": {
+        "edges": {
+          "FN": 97,
+          "FP": 43,
+          "TP": 127
+        },
+        "fn_by_stage": {
+          "admission": 42,
+          "association_misses": 43,
+          "front_end": 12
+        },
+        "scene_exact": 13
+      },
+      "UA": {
+        "edges": {
+          "FN": 59,
+          "FP": 21,
+          "TP": 165
+        },
+        "fn_by_stage": {
+          "admission": 28,
+          "association_misses": 21,
+          "front_end": 10
+        },
+        "scene_exact": 20
+      }
+    },
+    "decision": "STOP_END_TO_END_UA_REPLACEMENT",
+    "families": 32,
+    "regression": {
+      "C": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0
+      },
+      "UA": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 6
+      },
+      "case": "S3049",
+      "earliest_observed_ua_selection_failure": "feasible_not_selected",
+      "root_cause": "not_determined"
+    }
+  },
+  "engineering_coverage": {
+    "C_only": 4,
+    "UA_only": 4,
+    "admission_receipt_changed": 23,
+    "admitted_state_flipped": 8,
+    "both_admitted": 27,
+    "changed_and_both_admitted": 2,
+    "decision": "PASS_ENGINEERING_COVERAGE_ONLY_NO_PERFORMANCE_CLAIM",
+    "independent_validation": false,
+    "neither": 13,
+    "old_development_scenes": 48,
+    "scoring_performed": false,
+    "tasks_verified": 96,
+    "tracking_changed": 23
+  },
+  "formal_test": {
+    "candidate_outputs": 19,
+    "confirmed": 0,
+    "edges": {
+      "FN": 39,
+      "FP": 30,
+      "TP": 101
+    },
+    "families": 20,
+    "fn_by_stage": {
+      "admission": 5,
+      "association_misses": 30,
+      "front_end": 4
+    },
+    "scene_exact": 7,
+    "wrong_confirmation_risk": null
+  },
+  "previous_snapshot_files_verified": 16,
+  "sources_sha256": {
+    "reports/20261120_v4_1_check_test_v1_test_receipt.json": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+    "reports/20261201_v4_c_ua_frontend_coverage_probe_audit_v2.json": "330246f99f9193d60690c6262ddf7b8e8f5a0b3da283cc0f471342c7e7acf1a9",
+    "reports/v4_1_stratified_results_audit_20261122.json": "69ec9129fc67b1fc01417af9a1d18b470791f5f36fac2095125404b0b7fa017a",
+    "reports/v4_C_UA公开输入覆盖探针结果与停走复核_20261201.md": "44ea8e4831d9d906123e3d19028424e0866b50293df1411f0054c1dda29abed7",
+    "reports/v4_C_UA新名册S3049错误机制只读审查_20261201.md": "d338c1b25376f5741071d1ae7529ac764303734d252bc2ee311efbead28b49e6",
+    "reports/v4_C_UA新名册复验v4全流程结果与后续优化方向_20261201.md": "d78d623f3d7d46ec9af57c650069f2e9cede83ca5bef8be511b90eb8a17cd5c4",
+    "reports/二维点留出观测消歧结果与停走复核_20261130.md": "df169aef146d4a1addb47e21a3955e477a279efc5be6317eb94792c3468a80a2",
+    "runs/20261201_abstract_2d_identifiability_v1/frozen_before.json": "058e8479e0c8bd44726da4941c67a7debe5ee66f1ba60ec5129b87cfa03a9486",
+    "runs/20261201_abstract_2d_identifiability_v1/result.json": "3bc7b476d6156c9b8cf3ba30e7e8d8cc9a1a1734410f10bf533e0f624cf30a3b",
+    "runs/20261201_abstract_2d_identifiability_v1/review.json": "0b2d8d314eed1548b6309e3ae3dbb26a777d00e24802be4a55e182b5e345ea87",
+    "runs/20261201_abstract_2d_identifiability_v1/score_replay.json": "9635560c8ce512eca6fcf581bff1fe3b71cc3836186aacbbc445b6090bd5f707",
+    "runs/20261201_v4_c_ua_frontend_coverage_probe_v2/coverage_lock.json": "f9df5f48ccbafaa964ac749de2d12d767722ecdced68c14a2a1efc208d6c6cc7",
+    "runs/20261201_v4_c_ua_frontend_coverage_probe_v2/probe_result.json": "fd9cc709979e04642eab85f2324ff5e9f6f7a6f01d63d67190866c54a3aeed9f",
+    "runs/20261201_v4_c_ua_independent_replication_v4/predictions/predictions_frozen.json": "10dac9d842cbf9b1bed67287a54a5114e85fd81087aad58af28516969588e835",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/evaluation_lock.json": "a3477722a834fddaf6f4a0e84ddc01c04fe5b19e792c26182647dafa66825d94",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/evaluation_replay.json": "98702975fc3d5d2d624bb0b8234e7263ff3f6c2ec063762ac265b9ceae95e15e",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/initial_evaluation.json": "913a28d650a29684cb5a5929c50d598566e5d6fc7a97569ed6e6e8deb1254737",
+    "runs/20261201_v4_c_ua_independent_replication_v4/scoring/summary.json": "aa3df5a3e92f3280331129e3cdb162fe213096c51f42a728c27e1dbbe13287a0",
+    "runs/v4_c_ua_pair_v1/predictions/predictions_frozen.json": "c9e59827b3bb1081788f330b7e1b165249212a3f8da2ab517c04442646a8d1cf",
+    "runs/v4_c_ua_pair_v1/scoring/evaluation_lock.json": "d4e4e836c5f595e3f70046357e9e735fd899d095890159fb542582b7234591b7",
+    "runs/v4_c_ua_pair_v1/scoring/evaluation_replay.json": "55f913bb8494a81092eb6d643ed68718ac35ceac3a296d51a7e3681f03a16b83",
+    "runs/v4_c_ua_pair_v1/scoring/initial_evaluation.json": "ceb9a7a7cf0a335fb6ba2ac712f96ec08ee4fb0d27cf0d44de68dbeed83bb51e",
+    "runs/v4_c_ua_pair_v1/scoring/summary.json": "79691d8036f0b208b6835d34f584e1ae586e3c5cfb2d597be3a811fff670a33f"
+  },
+  "status": "PASS_SAVED_EVIDENCE_ONLY"
+}

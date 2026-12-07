@@ -1,0 +1,47 @@
+# 方案 §4.1 十二个场景族的实现状态 -- 未实现的写 False，不要静默省略
+version: v1.0
+- family: nominal
+  implemented: true
+  note: "核心参照格及其 N/K 变化（m>=9 时）"
+- family: correspondence_boundary
+  implemented: true
+  note: "N=5 与 K=1 两格，构成 m=N*K<9 的计数边界"
+- family: parallax_sweep
+  implemented: true
+  note: "B_km in {2.4, 8, 24, 50, 200} 及 (B,d)、(N,B) 交叉项"
+- family: information_diversity
+  implemented: true
+  note: "los_disp_as in {0, 60, 120, 240, 1800} 与 sig_as in {1.0, 5.0}"
+- family: pose_drift
+  implemented: true
+  note: "smooth / free 两格，R 转角 0.03 deg、基线漂移 0.2%"
+- family: spatial_degeneracy
+  implemented: true
+  note: "collinear2000 / collinear100 两格（v2.3，2026-11-05 补齐）：目标排在同一条大圆弧上且等距。这是第三种失效模式——方程数够（m=12）、观测准（sigma=2\"），但设计矩阵结构性降秩，nullity=2~4，实测 400/400 场景全部 underdetermined。注意：等深是必需条件，仅\"角度共线\"不降秩。聚簇/对称两种布置经探针验证无效果，未布格。归入 challenge split。"
+- family: motion_similarity
+  implemented: false
+  note: "未实现，但已探针验证：让所有目标共享同一角速度向量（像面上角运动完全相同）后，交换两目标的拟合残差由约 194 sigma 降到约 39 sigma（约 5 倍），仍远离 3 sigma 判据，不构成退化源。即\"测过没效果\"，不是\"没测\"。"
+- family: timing_error
+  implemented: true
+  note: "dt5 / dt10 / dt50 三个交叉格（x d=480 与 d=1800）加 dt100 压力格：A/B 曝光偏移（G3，2026-11-05 补齐）。偏移期间的真实视线位移与offset_displacement_over_sigma 存在 npz 里。归入 challenge split，因为它们展示的是\"共用单一几何\"这个模型本身失效，不是可辨识性变差。"
+- family: partial_overlap
+  implemented: true
+  note: "pa1pb0 / pa0pb1 两格：一端独有目标（G6，2026-11-04 补齐），归入 challenge split；n_a=7/n_b=6 与 n_a=6/n_b=7。"
+- family: null_correspondence
+  implemented: true
+  note: "pa6pb6 / pa8pb8 两格（v3，2026-11-06 补齐）：A、B 看的是**互斥的**目标集，正确答案是\"没有任何对应\"。补之前全库没有任何一个场景的正确答案是这个，四态混淆矩阵里那一格永远为空，从不输出 confirmed_unmatched 的方法在核心集上看起来完美。这 200 个场景的证书是穷举全部置换（n=6 时 720、n=8 时 40320）逐个精化后全部拒绝，判决 null_h0_supported，不是\"没找到\"而是\"证明没有\"。归入 challenge split。"
+- family: degraded_detection
+  implemented: true
+  note: "pd1 / pd095 / pd085 / pd085fa05 四格（v2.5，S6，2026-11-06 补齐）：前端按轨迹漏检（p_d=1.0/0.95/0.85）与虚警（lambda_fa=0.5）。这一族认证的是**注入空间**而非置换空间，所以 degraded_unique 与核心集的phys_certified_unique 不是同一种主张，不能平均。多数场景判underdetermined_coverage，它衡量的是前端摧毁了多少覆盖，不是几何可辨识性。p_d=1.0 的对照格也归此族：它是同一测量的基线，不是核心样本。注意 K=2 而非 K=3——实测 K=3 的注入空间在完全无退化数据上就 8/8 判degraded_ambiguous（j=3 子集 m=9 可\"丢 3 个真目标 + 错配 1 个\"而成立），那是注入空间自身的容忍度，不是前端退化。归入 challenge split。"
+- family: continuous_motion
+  implemented: true
+  note: "m1_r0.2b0.2 / m1_r2b0.2 / m1_r20b0.2 三格（v2.5，S7，2026-11-08）：位姿在窗口内连续变化（R(t)=expm((t-t0)[omega]_x)R0，b(t)=B*unit(b0+(t-t0)v_b)），三格只在转速上不同（0.0002/0.002/0.02 度）。实测 unique 率 98/96/9（每格 100）。**下降不是搜索失败**：用真值逐历元位姿算的残差恒为 1.29 sigma，而用单一（epoch-0）位姿算的残差随转角升到 4.57/15.78 sigma，所以 true_failed 正是\"单一本质矩阵模型在窗口内不再成立\"这一结论本身。看到 true_failed 就去提高重启预算是错误反应，只会掩盖真实模型失配。归入 challenge split。"
+- family: detector_failure
+  implemented: false
+  note: "部分已实现（S6 起以 degraded_detection 族交付漏检与虚警，走注入空间认证）；仍未实现：轨迹合并/分裂（两个目标报成一条、或一条断成两条），属前端失效模式"
+- family: ambiguity
+  implemented: false
+  note: "未作为设计族实现：ambiguous 判定是结果不是布置"
+- family: out_of_family
+  implemented: false
+  note: "未实现：不同运动/噪声/场景采样族"

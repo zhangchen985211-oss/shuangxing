@@ -1,0 +1,58 @@
+{
+  "artifact_sha256": {
+    "configs/v4_candidate_g0_v1.json": "b451b85fefaf1998fce7fc224662f4119cd4511b4c704f6b06ffc507961c2827",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/eval_protocol.yaml": "74051974c51054d6d5884b22e142ac4a5bf4a7e6f93aeb33dbbdd5a5079a3829",
+    "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u5019\u9009\u5173\u8054\u4e0e\u8bc4\u5206\u5f00\u53d1\u534f\u8bae_v1.0.md": "f57f242ea16ec57833d9e396699eabf546672cc770d4ac14bb3429c404c807ac",
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/baselines/g0_v4.py": "7b4127f7c64569d385442be88ab1214ec7b38613a0de1ffef1bee7583709f2cc",
+    "dualstar_assoc/dualstar/evaluation/v4_candidate_metrics.py": "6c83be9005b58655ed689a4e907fb6edf26ee964cb2535012e5ccacbaecabde6",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/geometry/__init__.py": "d48a8b1450c26279372cc47337ec845b33302906f4b39d6f6bed84558016d812",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/geometry/objective_v2.py": "9124b7d2dc68ddf153ef6dd531bc6d79bc7fdaaa51d4cfeeb8e731f705d05c12",
+    "dualstar_assoc/dualstar/geometry/refinement.py": "1f4bdf75dd5098b823ec2f5f1d2865d2e8a5356dda004f557cb4965fecd3143f",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_candidate.py": "2eb17106cbd9c1c2222e44ce730bf9678d92aab853e9406f235117dbc8d31001",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/dualstar/io/v4_tracklets.py": "748b10267b5e209e91edee06f7a19d589424a252e8665b2990a9b7292b7fe239",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+    "dualstar_assoc/tests/test_v4_candidate.py": "5afb26e3ac4eb09782c4b0ba8e49f2fea7394e5299036ec69ce9cac4ceebb66b",
+    "dualstar_assoc/tests/test_v4_candidate_metrics.py": "22f31b058309a54208b0d9e1334f2630dee7cd9979facb6c5f0c7ac15ed82898",
+    "dualstar_assoc/tests/test_v4_candidate_pipeline.py": "e975bb684b1531c2aae9e0826175d7e60663d8ffaf6762e2401a0a654f57a990",
+    "runs/logs/20261119_v4_candidate_focused_tests.log": "e38683330f5d72d230be0e95a46f1addf96d55154f6754f01afb6a4021ed40e1",
+    "runs/logs/20261119_v4_candidate_full_tests.log": "4f1fd83ead09a3f2d5bcbc092242b7ee539337d53bcb349c1299080da5d27bee",
+    "runs/logs/20261119_v4_candidate_legacy_hash_check.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/evaluate_v4_candidate_train.py": "74bd7360151f16dea846a63b438e3949e3fcc6f4314a822d8035025bd8b6a699",
+    "scripts/run_v4_candidate_train.py": "c0468c6372a55b3ffd607e8707ef1eafd424bbfea5fea660d141c0495fe64413",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+    "scripts/v4_candidate_worker.py": "441c498ce057bd69f6ea03e57ec4a7ae86f0194a96df6a9f3771290ad9babd0e",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+    "scripts/v4_tracklets_worker.py": "44a278865c49c555e7ee1fea3343f1b1353ef54a8bc551dcf3b9e49338b49a20"
+  },
+  "date": "2026-11-19",
+  "focused_passed": 47,
+  "full_regression_passed": 934,
+  "isolation_verified": true,
+  "isotropic_comparison": {
+    "absolute_tolerance": 1e-15,
+    "floor": 1e-24,
+    "relative_tolerance": 2e-14,
+    "seed": 35
+  },
+  "legacy_manifest_entries_checked": 4841,
+  "legacy_manifest_sha256": "adfc18f4c2b5043887af97c16c0eeefc5e4efdfa35e8bd2e2cd9f24ec0992036",
+  "runtime_versions": {
+    "numpy": "2.5.5",
+    "opencv": "5.0.0",
+    "python": "3.12.16",
+    "scipy": "1.18.1"
+  },
+  "scope": {
+    "confirmation": false,
+    "training_data_solved": false,
+    "truth_access": "synthetic_only"
+  },
+  "status": "V4_CANDIDATE_SYNTHETIC_GATES_PASSED"
+}

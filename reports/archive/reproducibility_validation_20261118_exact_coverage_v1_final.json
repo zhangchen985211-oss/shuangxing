@@ -1,0 +1,40 @@
+{
+  "recorded_at": "2026-11-18T19:42:40.381857+08:00",
+  "status": "source_and_evidence_snapshot_replay_passed",
+  "previous_validation": "reports/archive/reproducibility_validation_20261118_exact_candidate_v2_final.json",
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_coverage_v1/manifest.json",
+  "snapshot_manifest_sha256": "d1b0f1002af409b1838e526603eba1b2d342c7fd1e4ff65d53d7daf21fbe5053",
+  "solver_source_hash": "f296d4b4b2391dc9fb6e151a2b98b96a175fd1da0c33329fad1b28c56d666450",
+  "exact_coverage_source_hash": "acfb91b6f3c060ea2584de8f5eeef2a0887fe2c0b542cd76d131f921a9f268fb",
+  "snapshot_file_count": 237,
+  "snapshot_bytes": 69547148,
+  "snapshot_suite": {
+    "passed": 570,
+    "status": "passed",
+    "elapsed_seconds": 22.52,
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+    "cwd": "reports/reproducibility/20261118_tca_exact_coverage_v1",
+    "log": "runs/logs/20261118_exact_coverage_v1_snapshot_tests.log",
+    "log_sha256": "25f6e2ea2d91c3e8a11da0cd2e5c89d9e28c1c53b75f35d61a73993747fbae3f"
+  },
+  "workspace_suite": {
+    "passed": 570,
+    "new_tests": 86,
+    "status": "passed",
+    "elapsed_seconds": 22.68,
+    "log": "runs/logs/20261118_exact_coverage_v1_full_tests.log",
+    "log_sha256": "36a22891e3f9520886fed981f15fc97bc765c2162367271d200c84d38e899203",
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -o addopts='' -q",
+    "cwd": "dualstar_assoc"
+  },
+  "route_source_and_registration_hashes_preserved": true,
+  "all_registered_current_and_epoch_artifacts_in_snapshot": true,
+  "all_current_leaf_evidence_ledgers_in_snapshot": true,
+  "previous_candidate_v2_snapshot_files_verified": 205,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "interval_certified": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false
+}

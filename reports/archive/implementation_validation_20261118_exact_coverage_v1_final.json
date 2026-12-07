@@ -1,0 +1,316 @@
+{
+  "recorded_at": "2026-11-18T19:42:40.381857+08:00",
+  "status": "persistent_search_exact_candidate_and_full_coverage_replay_validated_gap_open",
+  "tests": {
+    "passed": 570,
+    "new_tests": 86,
+    "status": "passed",
+    "elapsed_seconds": 22.68,
+    "log": "runs/logs/20261118_exact_coverage_v1_full_tests.log",
+    "log_sha256": "36a22891e3f9520886fed981f15fc97bc765c2162367271d200c84d38e899203",
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -o addopts='' -q",
+    "cwd": "dualstar_assoc"
+  },
+  "current_solver_source_hash": "f296d4b4b2391dc9fb6e151a2b98b96a175fd1da0c33329fad1b28c56d666450",
+  "implemented": [
+    "24 pose charts",
+    "closed longest-side split",
+    "B0 residual and variance envelopes",
+    "analytic B1 tensor Bernstein coefficients",
+    "de Casteljau subdivision",
+    "B0/B1 per-observation combination",
+    "exact downward binary quantization",
+    "arbitrary-precision integer Hungarian with original dual verification",
+    "ordinary and competition assignment",
+    "independent evaluator bitmask DP",
+    "non-pruning best-first numeric cell queue",
+    "complete 24-root active/unresolved/split coverage tree",
+    "atomic checkpoint and node-content hash",
+    "input/source/task/semantics and published-ledger checked resume",
+    "fresh-public-input endpoint reconstruction and independent assignment-DP replay",
+    "exact-binary64 center-pose ordinary and banned-incumbent-edge mapping proposals",
+    "common mapping-fit seeds plus chart cell center seed",
+    "fresh-public-input replayed feasible upper bounds",
+    "staged fixed-incumbent competing bounds with independent DP replay and frontier completeness flag",
+    "candidate progress and audit failure artifacts",
+    "persistent candidate/incumbent/competition state with complete epoch restart",
+    "cumulative soft budgets and write-ahead operation reservations",
+    "independent raw-public-input rational B0/B1 single-cell replay with dyadic sqrt enclosures",
+    "independent exact DP after rational K-epoch cost accumulation",
+    "independent exact-normalized quaternion/translation candidate objective upper bound",
+    "oriented-ray least-squares depth intervals with 192-to-384 precision retry",
+    "independent exact endpoint reconstruction of every current and archived 24-root coverage tree",
+    "incumbent event/epoch version reconciliation against frozen candidate ledgers",
+    "exact dyadic raw-polynomial corner signs with per-epoch zero-cost competition witnesses",
+    "all-current-leaf rational B0/B1 competition replay and exact global minimum/gap computation"
+  ],
+  "tca_numeric_audits": {
+    "foundations_cells": 480,
+    "foundations_pose_samples": 3840,
+    "b1_cells": 672,
+    "b1_pose_samples": 5376,
+    "distinct_dev_parents": 3,
+    "artificial_scenes": 1,
+    "status": "passed_with_registered_tolerance",
+    "evidence": "reports/tca_components_validation_20261118.json",
+    "evidence_sha256": "793300bef20558dde3a57e20815c4029b220c0456523fd8a53ddb5e37d5f8ac6",
+    "audit_truth_read": false,
+    "relative_assignment_tolerance": 1e-09,
+    "zero_width_negative_drift_cells": 37,
+    "nonzero_width_negative_drift_cells": 0,
+    "minimum_relative_assignment_slack": -3.0176222767462315e-15
+  },
+  "bound_status": "numerical_bound_only",
+  "precision_mode": "prototype_float64",
+  "interval_certified": false,
+  "formal_bound_validity_established": false,
+  "epoch_vote_dev": {
+    "run_count": 3,
+    "mapping_exact_correct": 0,
+    "status": "candidate_only_failure_cases_retained",
+    "evidence": "reports/epoch_vote_dev_validation_20261118.json",
+    "evidence_sha256": "93961bc40264332521a4a06b06b02bcaba8c1188ffe0ce731b148890784e8742"
+  },
+  "usage_ledger": "reports/usage_events_20261117.jsonl",
+  "usage_ledger_sha256": "f9a2e34bbc83aa4aedb5aa32298dce93d3e78cd6242eb4eaea118c0282ffb67b",
+  "consumption_manifest": "reports/session_consumption_manifest_20261117.csv",
+  "consumption_manifest_sha256": "a745ad6ff4708ce30532af7b42d9083891348f313c6b8e3ee50bc64181074b74",
+  "calibration_or_test_algorithm_runs": 0,
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_coverage_v1/manifest.json",
+  "screen_session": null,
+  "active_long_running_jobs": false,
+  "next": "Complete rank/condition quality-gate specification and production process/RSS/time accounting, then resolve the development competition-gap/baseline gates before calibration.",
+  "remaining": [
+    "positive global competition margin and final quality/certificate gates",
+    "rank/condition gate specification and frozen thresholds",
+    "resource-isolated production execution and end-to-end time/RSS accounting",
+    "complete F16 pose search/adaptation",
+    "M0 reference recovery",
+    "32-scene development gate",
+    "method/threshold freezing",
+    "calibration",
+    "heldout test",
+    "v4 image frontend"
+  ],
+  "final_verification_at": "2026-11-18T19:42:40.381857+08:00",
+  "reproducibility_verification": {
+    "historical_b1_suite": {
+      "root_passed": 320,
+      "snapshot_passed": 320,
+      "log": "runs/logs/20261118_tca_reproducibility.log"
+    },
+    "coverage_preliminary_snapshot_suite_passed": 331,
+    "coverage_preliminary_snapshot_elapsed_s": 15.24,
+    "coverage_final_snapshot_suite": {
+      "passed": 331,
+      "elapsed_s": 15.11,
+      "log": "runs/logs/20261118_tca_coverage_snapshot_test.log",
+      "log_sha256": "132af5d8d5c0a60b92316200c9517e731fd7a798b2eb018e90b590cf404f730c",
+      "manifest": "reports/reproducibility/20261118_tca_coverage/manifest.json",
+      "historical_source_snapshots": [
+        "reports/reproducibility/20261118_tca_b1/manifest.json",
+        "reports/reproducibility/20261118_tca_foundations/manifest.json",
+        "reports/reproducibility/20261118_tca_coverage_v1/manifest.json"
+      ]
+    },
+    "source_hashes_preserved": true,
+    "pip_check": "passed",
+    "candidate_snapshot_suite": {
+      "passed": 346,
+      "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+      "cwd": "reports/reproducibility/20261118_tca_candidates",
+      "log": "runs/logs/20261118_tca_candidate_v2_snapshot_tests.log",
+      "log_sha256": "724bed58f9584a5f3fdfed31c31444952f85891ea925cd032d07e1d43531cbbb",
+      "elapsed_s": 15.97
+    },
+    "exact_candidate_snapshot_suite": {
+      "passed": 484,
+      "log": "runs/logs/20261118_exact_candidate_v2_snapshot_tests.log",
+      "log_sha256": "916d259e1c883e1a6190960aafa65afdeb7c4f298179e7fc93267df3da6e1f53",
+      "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+      "cwd": "reports/reproducibility/20261118_tca_exact_candidate_v2",
+      "elapsed_seconds": 20.91,
+      "status": "passed"
+    },
+    "exact_coverage_snapshot_suite": {
+      "passed": 570,
+      "status": "passed",
+      "elapsed_seconds": 22.52,
+      "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+      "cwd": "reports/reproducibility/20261118_tca_exact_coverage_v1",
+      "log": "runs/logs/20261118_exact_coverage_v1_snapshot_tests.log",
+      "log_sha256": "25f6e2ea2d91c3e8a11da0cd2e5c89d9e28c1c53b75f35d61a73993747fbae3f"
+    }
+  },
+  "coverage_audit": {
+    "version": "v2",
+    "artificial_scenes": 1,
+    "distinct_dev_parents": 3,
+    "source_hash": "21a3184e26c33b5a1b2b822e113870997a6b8b0825a2e70ca9ab3aa2c9b30e5f",
+    "evidence": "reports/tca_coverage_validation_20261118.json",
+    "evidence_sha256": "a0c19ef9d32713ae1714c46ef29f5af7740500d066505ca017ad3aedc6ce9644",
+    "registered_first_nodes": 40,
+    "registered_final_nodes": 64,
+    "trees_verified": 4,
+    "nodes_replayed": 256,
+    "final_active_frontier_cells_per_scene": 44,
+    "pruned_count": 0,
+    "proven_count": 0,
+    "candidate_mapping": null,
+    "interval_certified": false,
+    "budget": "soft deadline between atomic cell operations; production process/RSS budget not integrated"
+  },
+  "historical_test_results": [
+    {
+      "passed": 331,
+      "status": "passed",
+      "command": "python -m pytest dualstar_assoc/tests",
+      "log": "runs/logs/20261118_tca_coverage_v2.log",
+      "log_sha256": "2aa5a65089368a92e525e4afbd40f6609a4f76eff5d0fe18e50e545f399b0ba0"
+    },
+    {
+      "passed": 342,
+      "status": "passed",
+      "command": "python -m pytest dualstar_assoc/tests -p no:cacheprovider",
+      "log": "runs/logs/20261118_tca_candidate_v2_tests.log",
+      "log_sha256": "79326be18ff9630667c86d6f690d46f389900f683e28ce66250073a70649ca39"
+    },
+    {
+      "passed": 430,
+      "new_tests": 56,
+      "log": "runs/logs/20261118_exact_cell_full_tests.log",
+      "log_sha256": "ff8dfef9b6e1073bc750fa9a9d550c42ed9ed83f81251d66ab32b944c701077f",
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -q",
+      "cwd": "dualstar_assoc",
+      "elapsed_seconds": 20.69,
+      "status": "passed"
+    },
+    {
+      "passed": 484,
+      "new_tests": 54,
+      "log": "runs/logs/20261118_exact_candidate_v2_full_tests.log",
+      "log_sha256": "0f02d91fb8f343991d0e0c6d2fb8e9ebb5b8ecfebcda8d8c643cd0d407b12809",
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -o addopts='' -q",
+      "cwd": "dualstar_assoc",
+      "elapsed_seconds": 20.65,
+      "status": "passed"
+    }
+  ],
+  "candidate_audit": {
+    "version": "v2",
+    "artificial_scenes": 1,
+    "distinct_dev_parents": 3,
+    "candidate_fits": 32,
+    "feasible_upper_bounds": 27,
+    "frontier_cells_replayed": 128,
+    "positive_competing_lower_cells": 0,
+    "evidence": "reports/tca_candidate_validation_20261118.json",
+    "evidence_sha256": "0340c2879682ead27dbf6bdc1de400e730ae18bd283d86ed65fa0da425cd685b",
+    "truth_read": false,
+    "interval_certified": false,
+    "scope": "Staged frozen-tree diagnostic; incumbent updates and competing-candidate refinement are not integrated into the queue."
+  },
+  "requested_screen_session": "shuangxing",
+  "screen_connected": false,
+  "execution_environment": "workspace sandbox; host screen connection unavailable",
+  "snapshot_manifest_sha256": "d1b0f1002af409b1838e526603eba1b2d342c7fd1e4ff65d53d7daf21fbe5053",
+  "previous_validation": "reports/archive/implementation_validation_20261118_exact_candidate_v2_final.json",
+  "persistent_audit": {
+    "evidence": "reports/tca_persistent_validation_20261118.json",
+    "evidence_sha256": "29f313699503d63365835a5b299ce16806fb6312734d30434181de737fc1208f",
+    "route_global_numeric_lower": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "interval_certified": false
+  },
+  "exact_cell_audit": {
+    "evidence": "reports/tca_exact_cell_validation_20261118.json",
+    "evidence_sha256": "df9f2cccdf2dff730087833ac36c7c12e26ffca9ea57b6facbb931ad81a62553",
+    "source_hash": "2a716b36a7332401934720d864a6132e20d46960c6eab77d74e620a917dee4af",
+    "cell_count": 4,
+    "positive_competition_count": 4,
+    "coverage_closed": false,
+    "interval_certified": false
+  },
+  "usage_reconciliation": {
+    "persistent_runs_added": 3,
+    "registered_parent_solver_run_counts": {
+      "061f0a8a68cf59d3": 11,
+      "3f07a7f2ce955a86": 13,
+      "6a5cd909e1b1bc3f": 11
+    },
+    "exact_cell_evaluator_replay_paths_tracked": true,
+    "new_association_solver_runs": 0,
+    "distinct_dev_parents": 11,
+    "historical_usage_before_this_session": "unknown",
+    "exact_candidate_evaluator_replay_paths_tracked": true,
+    "exact_coverage_evaluator_replay_paths_tracked": true
+  },
+  "reproducibility_limitations": [
+    "Historical persistent_v2 retains source hashes but its changed session.py body was not recovered."
+  ],
+  "snapshot_status": "complete_and_snapshot_suite_passed",
+  "exact_candidate_audit": {
+    "evidence": "reports/tca_exact_candidate_validation_20261118.json",
+    "evidence_sha256": "684dced074c6ba5dad8b7399e712528ea54e2fa584421d719bb25c1ef3ebb109",
+    "source_hash": "fcc1b73727e8df535224a4f7866f88aee1f2977cad1280d7a1fbcb1509472630",
+    "candidate_replays": 4,
+    "ray_pair_replays": 52,
+    "all_positive_depth_proved": true,
+    "coverage_closed": false,
+    "interval_certified": false
+  },
+  "record_corrections": [
+    "Previous snapshot_manifest_sha256 still referred to the historical candidate snapshot despite the latest exact-cell path; latest pointer will bind the finalized current snapshot. Historical record archived without modification."
+  ],
+  "anomaly_review": {
+    "status": "no_blocking_anomalies",
+    "previous_candidate_v2_snapshot_files_verified": 205,
+    "current_snapshot_files_verified": 237,
+    "frozen_solver_sources_verified": 27,
+    "current_trees_verified": 4,
+    "archived_trees_verified": 13,
+    "all_epoch_nodes_verified": 10648,
+    "current_frontier_leaf_replays": 3715,
+    "resolved_development_strictness_issues": [
+      "Strict JSON parser rejects finite-looking overflow such as 1e999.",
+      "Boolean/float incumbent and competition versions are rejected.",
+      "Direct zero-witness API validates chart, translation sign and complete integer incumbent permutation."
+    ],
+    "known_limitations": [
+      "Historical persistent_v2 session.py body is unavailable; hashes retained.",
+      "All four global exact competition lower bounds remain zero; rank/condition and production resource gates remain unfinished."
+    ]
+  },
+  "exact_coverage_audit": {
+    "evidence": "reports/tca_exact_coverage_validation_20261118.json",
+    "evidence_sha256": "67538f0f49772193ced9874a4c18c77947d477f0d9ac71b966427f88d8685a3b",
+    "source_hash": "acfb91b6f3c060ea2584de8f5eeef2a0887fe2c0b542cd76d131f921a9f268fb",
+    "current_tree_count": 4,
+    "historical_tree_count": 13,
+    "all_epoch_node_count": 10648,
+    "current_frontier_leaf_replays": 3715,
+    "zero_corner_witness_cells": 3636,
+    "full_rational_fallback_cells": 79,
+    "positive_competition_lower_cells": 63,
+    "global_competition_lower_integer_per_scene": {
+      "artificial_permuted": 0,
+      "061f0a8a68cf59d3": 0,
+      "3f07a7f2ce955a86": 0,
+      "6a5cd909e1b1bc3f": 0
+    },
+    "elapsed_seconds": 132.8790457593277,
+    "interval_certified": false,
+    "coverage_closed": false,
+    "confirmed_match": false,
+    "pruning": false
+  },
+  "exact_replay_precision_mode": "exact_binary_rational_lower_bounds_and_outward_candidate_upper_with_integer_dyadic_sqrt",
+  "formal_bound_validity_scope": "Original solver float64 bounds remain uncertified; exact current-leaf lower bounds were independently reconstructed for the four preregistered inputs.",
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false
+}

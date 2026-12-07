@@ -1,0 +1,123 @@
+{
+  "batch_protocol": "v4-f0-raw-tracklets-v1",
+  "code_sha256": {
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/geometry/__init__.py": "d48a8b1450c26279372cc47337ec845b33302906f4b39d6f6bed84558016d812",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/dualstar/io/v4_tracklets.py": "748b10267b5e209e91edee06f7a19d589424a252e8665b2990a9b7292b7fe239",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/tests/test_v4_tracklets.py": "654263e9cff8c494daf8c0077866a511bb1c79a130806aad4b55374a766aa502",
+    "scripts/run_v4_f0_train.py": "95c6aee6e387cb642abd9dd432325080b0ebbbf4482e582437914a491d91eacb",
+    "scripts/run_v4_tracklets_train.py": "1a521ab7205cc8ceea04e8d5a8f15e003008e54f6797d7ea7af214714f25cf1e",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+    "scripts/v4_tracklets_worker.py": "44a278865c49c555e7ee1fea3343f1b1353ef54a8bc551dcf3b9e49338b49a20"
+  },
+  "configuration": {
+    "epochs": [
+      2,
+      3
+    ],
+    "primary_duration_s": 32.0,
+    "thresholds": [
+      4.0,
+      5.0,
+      6.0
+    ]
+  },
+  "declared_role": "train_only_development",
+  "input_sha256": {
+    "S0018": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "6333aa711f6f3bbcf2e11ba87f01c0e2cdea4b5ca9c89544cf55fcd242474550"
+    },
+    "S0054": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "affe71275d6a0e3fcb2974b01c69fc0d88b9c619c6793d6b48983ca87520cbd0"
+    },
+    "S0193": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "b6688a4216f6499c512276bda036312e13452155ebcc714a52481fa9e72b9fca"
+    },
+    "S0272": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "a6ede645e19b95400939f5f1e1f6534b7dc25eebf6157e1fe43665f17fb472c9"
+    },
+    "S0284": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "e1d8730d1602f48327be85c6bc92364c1a03d72f9f0712bc6b20576e1ede973b"
+    },
+    "S0330": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "b8b0f54b979a7ddcd3492e820b8fbbe69cc5a27edc97127ea24809e8755e4295"
+    },
+    "S0360": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "d14a6a81c65cdea8cbdc08421cd10c5f28479bd9928a259e6615c1b652e5182c"
+    },
+    "S0366": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "3a21edf89caa799c87e9ecc93d90d63ec794202a43ae876a0fc68148897ecbca"
+    },
+    "S0368": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "2563db0f34770078b816c631401b088c1f6021b5be15856dcb476e3ae9d6857f"
+    },
+    "S0369": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "70542d1b984921f21b4784889d60c444e1280564578d8a5cc82fbc52cbb0807b"
+    },
+    "S0372": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "c039b99de87d1b77f3dd58094fee67beaaad23890c02f17a48c6af68415f38b0"
+    },
+    "S0385": {
+      "camera_sha256": "7a2f9066596646116eab82f43d35019739678c19df84907f837f47db6cc99881",
+      "tracking_sha256": "7f2f6d0c6e225a061287fef098b0e5cf016144c0e56ea679aeaa183b16929285"
+    }
+  },
+  "isolation": "bwrap_required_exact_file_mounts",
+  "kind": "v4_train_control_raw_tracklet_batch_v1",
+  "max_parallel_workers": 4,
+  "parent_artifact_sha256": {
+    "reports/20261119_v4_f0_tracking_v1_registration.json": "d9c884d642c147514276e6b097181285dd6b81df8662465226aa988d49a5fab9",
+    "reports/20261119_v4_f0_train_v1_registration.json": "0360967516282557fe0fa13ef75ceafcc2221459909226945a1d35767d63a78b",
+    "reports/v4_f0_tracking_validation_20261119.json": "ee09b1cfb86065984018f30c39346ec3c19013b2bc9f7ecb60d4ee835e7f25ca",
+    "runs/20261119_v4_f0_tracking_v1/audit.json": "1ce5f6b29cb5344038d955417d13cccb442d77fd6a63cf66b1c56a541f053926",
+    "runs/20261119_v4_f0_tracking_v1/config.json": "af2b1af1d5940937f8b6564c6d39b5f63312ad01beb14f1557655c029c1dac5f",
+    "runs/20261119_v4_f0_tracking_v1/launch.json": "7a3253ecfd14f209e41c4842a5eb9bb054f42e4b77b89e42a1ee9db81ec33510"
+  },
+  "quality_policy": "V4_QUALITY_POLICY_UNSET",
+  "roster": {
+    "S0018": 6,
+    "S0054": 8,
+    "S0193": 6,
+    "S0272": 8,
+    "S0284": 8,
+    "S0330": 6,
+    "S0360": 8,
+    "S0366": 8,
+    "S0368": 6,
+    "S0369": 8,
+    "S0372": 6,
+    "S0385": 8
+  },
+  "scope": {
+    "calibration": false,
+    "cross_camera_association": false,
+    "detector_rerun": false,
+    "formal_test": false,
+    "image_reads": false,
+    "solver_calls": 0,
+    "threshold_selection": false,
+    "tracking": false,
+    "tracking_rerun": false,
+    "tracklet_batch": true,
+    "truth_scoring": false,
+    "validation_test_images": false
+  },
+  "wall_timeout_seconds_per_sequence": 30
+}

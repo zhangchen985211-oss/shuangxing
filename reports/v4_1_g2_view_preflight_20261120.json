@@ -1,0 +1,50 @@
+{
+  "anonymous_files": 180,
+  "anonymous_manifest_sha256": "85443832fed8ef172af7945cfc70d93c3ca7b3368910db3f0126bcb602db1a89",
+  "audit_events": [
+    {
+      "network_namespace_unshared": true,
+      "private_and_other_scene_not_mounted": true,
+      "probe_sha256": "2fd399561291cac479bba6a9ced02710d7cb2fde779a6e2fd7aed1553b3909c4",
+      "purpose": "read_anonymous_dev_pixels_for_mount_contract",
+      "role": "dev_only",
+      "same_locked_input_before_and_after": true,
+      "scene_ordinal": 0,
+      "worker_code_sha256": "0fac5b74ef31b4df237b4c192d33cb6e4f550deb1ea9091c0d2000c49da6c08b"
+    },
+    {
+      "network_namespace_unshared": true,
+      "private_and_other_scene_not_mounted": true,
+      "probe_sha256": "2823bfd2538af2ff093f3904b65b0b50cbfadb6065ecc4f8eb53e64a5dae2e72",
+      "purpose": "read_anonymous_dev_pixels_for_mount_contract",
+      "role": "dev_only",
+      "same_locked_input_before_and_after": true,
+      "scene_ordinal": 1,
+      "worker_code_sha256": "0fac5b74ef31b4df237b4c192d33cb6e4f550deb1ea9091c0d2000c49da6c08b"
+    }
+  ],
+  "dev_public_lock_sha256": "36c2f072dcdd2b38c0c857b0402b94695a570dd4364caa1806bb023cfb0b2370",
+  "eligible_for_automatic_score": false,
+  "formal_inputs_mounted_or_read_by_solver": false,
+  "formal_truth_read_for_scoring": false,
+  "generation_receipt_sha256": "1ea23b02d2aaeabe2067d419bd6fe6685ffe53c7d29e093be05c8458daf8415e",
+  "known_scenes": 60,
+  "n_dev_views": 2,
+  "release_authorized": false,
+  "role_counts_per_n": {
+    "6": {
+      "check": 10,
+      "select": 10,
+      "test": 10
+    },
+    "8": {
+      "check": 10,
+      "select": 10,
+      "test": 10
+    }
+  },
+  "scoring_authorized": false,
+  "source_sha256": "34ecbf67480bc82903b2bef0db8298aa7b90706730008a8fe93fd05f7a1938c3",
+  "status": "G2_VIEW_PREFLIGHT_PASSED_NO_FORMAL_GRANT",
+  "unconfined_same_uid_isolation_claimed": false
+}

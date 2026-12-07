@@ -1,0 +1,36 @@
+{
+  "pairs": 400,
+  "families": 50,
+  "raw_frames": 48620,
+  "data_bytes": 14772829734,
+  "events": {
+    "asynchronous_with_shared_identity": 50,
+    "projected_crossing_cases": 102,
+    "designed_crossing_cases": 50,
+    "disjoint_both_nonempty": 50,
+    "earth_clear_recovery_cases": 25,
+    "sunlit_recovery_cases": 44,
+    "fov_recovery_cases": 55
+  },
+  "profiles": {
+    "control": 50,
+    "wide_baseline": 50,
+    "pointing_partial": 50,
+    "identity_negative": 50,
+    "asynchronous": 50,
+    "projected_crossing": 50,
+    "physical_interruption": 50,
+    "sensor_stress": 50
+  },
+  "sensor_stress": {
+    "none": 350,
+    "low_photon": 10,
+    "saturation": 10,
+    "jitter": 10,
+    "missing_frames": 10,
+    "sensor_artifacts": 10
+  },
+  "wide_combinations": 27,
+  "geometric_empty_camera_frames": 2969,
+  "actual_fullwell_pixel_exposures": 17349
+}

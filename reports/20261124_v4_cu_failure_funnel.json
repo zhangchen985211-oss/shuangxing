@@ -1,0 +1,722 @@
+{
+  "association_solver_runs": 0,
+  "formal_assets_accessed": false,
+  "handoff_separate_from_original": {
+    "frozen_winner_J": 748.592044683288,
+    "known_mapping_J": 20.946093337608424,
+    "new_association_FP": 4,
+    "remaining_case": "pilot/S7063",
+    "rows": [
+      {
+        "association_FP": 0,
+        "case": "fresh/S8759",
+        "scene_exact": true
+      },
+      {
+        "association_FP": 4,
+        "case": "pilot/S7063",
+        "scene_exact": false
+      },
+      {
+        "association_FP": 0,
+        "case": "pilot/S4748",
+        "scene_exact": true
+      },
+      {
+        "association_FP": 0,
+        "case": "pilot/S5487",
+        "scene_exact": true
+      }
+    ],
+    "scene_exact": 3
+  },
+  "input_sha256": {
+    "runs/20261124_v4_cu_f0_doublefit_full_u_v1/analysis.json": "a798f1220300f8273927f3982bb5eb386556ba32a81af13a93f608bedd70dc7d",
+    "runs/20261124_v4_cu_f0_doublefit_full_u_v1/verification.json": "086ccd9230a4de138986f7ef70e67a3baaee81f7b884c0b47f9a1c7788935caa",
+    "runs/20261124_v4_cu_outside_mapping_refit_v1/analysis.json": "ff0d5e5d75d1c7ec37ce4ab80075d01f2ab41304af95fdb7096b8f8698983068",
+    "runs/20261124_v4_cu_outside_mapping_refit_v1/verification.json": "a73cc70bdcf3d09a034a826a8766fde0d5044152cdc6da6d42ffa18c5d49cfdc",
+    "runs/20261124_v4_cu_s7063_refit_v1/analysis.json": "609ed58eaa64aaeb195e5c9619d3af2f6b5f4236b3e4ee785d49c12338b941a3",
+    "runs/20261124_v4_cu_s7063_refit_v1/verification.json": "a04b749fd5ffd4b2b10376ed96d2401f2e755cab0b853e4c694efb3c7f295ef0",
+    "runs/20261124_v4_cu_shortlist_rank_diagnostics_v1/analysis.json": "9e780dffa6a2ee276fb26a9e5d9975160bc426b4a35ec2d9fa3a5591617eee6f",
+    "runs/20261124_v4_cu_shortlist_rank_diagnostics_v1/verification.json": "30512d9ed4b67489b09f7d4633f5ec404c10307fc95f384f35e0b8ebecbfc073"
+  },
+  "locked_development_receipts_read": true,
+  "original": {
+    "by_batch": {
+      "fresh": {
+        "admitted_subset_only": 0,
+        "families": 32,
+        "in_top32_wrong": 1,
+        "not_admitted": 5,
+        "outside_top32": 6,
+        "scene_exact": 20
+      },
+      "pilot": {
+        "admitted_subset_only": 1,
+        "families": 32,
+        "in_top32_wrong": 0,
+        "not_admitted": 6,
+        "outside_top32": 3,
+        "scene_exact": 22
+      }
+    },
+    "combined": {
+      "admitted_subset_only": 1,
+      "families": 64,
+      "in_top32_wrong": 1,
+      "not_admitted": 11,
+      "outside_top32": 9,
+      "scene_exact": 42
+    },
+    "rows": [
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S1000",
+        "chosen_mapping_diagnostic": {
+          "comparison": "higher_J",
+          "delta_J": 0.405562761630641
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 62
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S1003",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -285.95240197660894
+        },
+        "design_n": 8,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 272
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S1062",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S1254",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S1495",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S1858",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -7624.529372004008
+        },
+        "design_n": 8,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 250
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S2116",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 4
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S2391",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S2689",
+        "design_n": 8,
+        "first_stage": "in_top32_wrong",
+        "true_mapping_rank": 11
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S2691",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S2706",
+        "design_n": 8,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [
+          "MISSING_OBSERVATION",
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S3136",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S3198",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S3249",
+        "design_n": 8,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S3814",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S4901",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 3
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S5112",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S5189",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -3015.9059126363527
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 49
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S6095",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 9
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S6138",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S6767",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 29
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S7206",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S7414",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 3
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S7991",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S8051",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 3
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S8346",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 25
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S8656",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S8759",
+        "design_n": 8,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S8877",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -13478.118187435608
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 41
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "fresh",
+        "case": "fresh/S9308",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "MISSING_OBSERVATION",
+          "TRACK_COUNT_MISMATCH",
+          "N_UNSUPPORTED"
+        ],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S9400",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "fresh",
+        "case": "fresh/S9978",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -22998.729907427867
+        },
+        "design_n": 8,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 99
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S0530",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -69.21961317772173
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 84
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S0714",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S0819",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -35.83784404674468
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 62
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S0834",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "MISSING_OBSERVATION",
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S1219",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S1500",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S1670",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "MISSING_OBSERVATION",
+          "TRACK_COUNT_MISMATCH",
+          "N_UNSUPPORTED"
+        ],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S3017",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S3053",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 3
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S3163",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 31
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S3426",
+        "chosen_mapping_diagnostic": {
+          "comparison": "lower_J",
+          "delta_J": -5358.761787088885
+        },
+        "design_n": 6,
+        "first_stage": "outside_top32",
+        "true_mapping_rank": 51
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S3768",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S4454",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S4579",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S4748",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S4939",
+        "design_n": 6,
+        "first_stage": "admitted_subset_only",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S5151",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S5481",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S5487",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S5994",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 17
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S6024",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 25
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S6033",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 20
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S6053",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S6798",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S7063",
+        "design_n": 6,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S7100",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S7522",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S7657",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 16
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S8312",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [
+          "MISSING_OBSERVATION",
+          "TRACK_COUNT_MISMATCH"
+        ],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S8815",
+        "design_n": 8,
+        "first_stage": "not_admitted",
+        "true_mapping_rank": null
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 3.0,
+        "batch": "pilot",
+        "case": "pilot/S8913",
+        "design_n": 8,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 1
+      },
+      {
+        "admission_reasons": [],
+        "baseline_km": 0.3,
+        "batch": "pilot",
+        "case": "pilot/S9695",
+        "design_n": 6,
+        "first_stage": "scene_exact",
+        "true_mapping_rank": 2
+      }
+    ]
+  },
+  "out_of_list_diagnostic": {
+    "lower_J_than_frozen_winner": 8,
+    "specified_correct_mappings": 9
+  },
+  "raw_images_or_label_archives_read": false,
+  "scope": "two_original_frozen_U_development_cohorts_not_an_independent_validation",
+  "source_sha256": "1e6077da8bada3c2797e521f784889976daf9929df2f0ae936349e01dc7ad6b8"
+}

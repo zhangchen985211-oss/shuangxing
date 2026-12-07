@@ -1,0 +1,47 @@
+{
+  "registered_at": "2026-11-18T10:25:01.500619+08:00",
+  "purpose": "First B1 float64 numerical audit; independent SciPy/cross-product sample geometry and exact assignment DP.",
+  "scope": "One artificial scene, then the same three previously selected dev parents. No truth, calibration, or test.",
+  "dev_scene_ids": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "dev_tasks": "tasks/tca_foundations_dev.csv",
+  "dev_task_sha256": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5",
+  "artificial_input": "runs/artificial_g0_input2/public",
+  "manifest": "runs/20261117_phase1_verified/eval/core_manifest_v1.csv",
+  "seed": 20261118,
+  "halfwidths": [
+    1.0,
+    0.5,
+    0.25,
+    0.0625,
+    0.00390625,
+    0.000244140625,
+    0.0
+  ],
+  "samples_per_cell": 8,
+  "deterministic_samples": [
+    "center",
+    "lower corner",
+    "upper corner",
+    "five seeded uniform samples"
+  ],
+  "root_count": 24,
+  "expected_cells_per_scene": 168,
+  "expected_samples_per_scene": 1344,
+  "relative_cost_tolerance": 1e-09,
+  "polynomial_tolerance": 1e-12,
+  "assignment_scale_bits": 32,
+  "precision_mode": "prototype_float64",
+  "formal_bound_validity_established": false,
+  "source_hash": "6dbe3556cc0e6e64ae2813ebf5a5d4d859488282ff6c1a66a23462914eeb03fd",
+  "script_sha256": "5020e7a62c027b0c93ddaf833a3470e247928394885842280742df328a3b2a0d",
+  "assignment_verifier_sha256": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+  "stop_on_counterexample": true,
+  "outputs": [
+    "runs/20261118_tca_b1/artif",
+    "runs/20261118_tca_b1/dev"
+  ]
+}

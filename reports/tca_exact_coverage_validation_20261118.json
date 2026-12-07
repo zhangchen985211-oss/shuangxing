@@ -1,0 +1,175 @@
+{
+  "recorded_at": "2026-11-18T19:36:55.819798+08:00",
+  "status": "full_coverage_rational_replay_validated_competition_gap_open",
+  "registration": "reports/20261118_tca_exact_coverage_v1_registration.json",
+  "registration_sha256": "bfb8357006e60ad9c3d311705c3b45edeff7cd47058d6a2a17e7a8fcbe731859",
+  "audit": "runs/20261118_tca_exact_coverage_v1/audit.json",
+  "audit_sha256": "35b909def5e88ddd9e1189636af8a22ab1c683bffa5e6f0da4c5abc057b2caf6",
+  "source_hash": "acfb91b6f3c060ea2584de8f5eeef2a0887fe2c0b542cd76d131f921a9f268fb",
+  "source_files": {
+    "scripts/audit_tca_exact_coverage.py": "f11116d4c314e443a93dc653440d6e548a86b0f86ed21a80e44b7b54890750ef",
+    "dualstar_assoc/dualstar/evaluation/exact_coverage_replay.py": "04b260d843805667946d241330a9ecca736a5c0b3fa4f337876ae66d278b2f39",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208"
+  },
+  "test_source_files": {
+    "dualstar_assoc/tests/test_exact_coverage_structure.py": "e70a186ad5ec0660dbbae9c1dbef47c880389407aa90568b9a1a7e37b19378d3",
+    "dualstar_assoc/tests/test_exact_coverage_witness.py": "a3b944a8d33d0674a5261a20ae36ccbcc3b06f33fd4dbaf560ef22fe61e2488d",
+    "dualstar_assoc/tests/test_exact_coverage_audit.py": "2d4134e84ad4dd1ad662f2a39a2110fc16c32560f9c83e77069f918dfafb89c9"
+  },
+  "current_tree_count": 4,
+  "historical_tree_count": 13,
+  "all_epoch_tree_count": 17,
+  "all_epoch_node_count": 10648,
+  "current_frontier_leaf_replays": 3715,
+  "zero_corner_witness_cells": 3636,
+  "full_rational_fallback_cells": 79,
+  "positive_competition_lower_cells": 63,
+  "global_competition_lower_integer_per_scene": {
+    "artificial_permuted": 0,
+    "061f0a8a68cf59d3": 0,
+    "3f07a7f2ce955a86": 0,
+    "6a5cd909e1b1bc3f": 0
+  },
+  "incumbent_candidate_evidence": "runs/20261118_tca_exact_candidate_v2/audit.json",
+  "incumbent_candidate_evidence_sha256": "eb2c444efacd836dd29bf50e7b82a6c564587e941bdbc1096759aecc3497b7fa",
+  "candidate_evidence_reused_by_hash": true,
+  "fresh_candidate_replays_this_stage": 0,
+  "all_current_and_archived_structures_verified": true,
+  "all_current_frontier_leaves_replayed": true,
+  "all_current_frontier_ledger_ids_and_digests_verified": true,
+  "elapsed_seconds": 132.8790457593277,
+  "scenes": {
+    "artificial_permuted": {
+      "current_frontier_count": 1057,
+      "archived_tree_count_structurally_verified": 1,
+      "all_epoch_tree_count_structurally_verified": 2,
+      "all_epoch_node_count_structurally_verified": 2114,
+      "zero_corner_witness_cells": 1032,
+      "full_rational_fallback_cells": 25,
+      "positive_competition_lower_cells": 25,
+      "minimum_current_leaf_competition_lower_integer": 0,
+      "candidate_exact_upper": {
+        "numerator": "410180068572876039087131005851491",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      },
+      "competition_gap_lower_exact": {
+        "numerator": "-410180068572876039087131005851491",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      },
+      "elapsed_seconds": 32.16693006828427,
+      "frontier_ledger_sha256": "a093e653734acd080f099e1c01f767462eefb9f0a729e69df2fed705b06f5a70",
+      "previously_unevaluated_leaf_replays": 1,
+      "new_positive_previously_unevaluated_cells": []
+    },
+    "061f0a8a68cf59d3": {
+      "current_frontier_count": 1085,
+      "archived_tree_count_structurally_verified": 1,
+      "all_epoch_tree_count_structurally_verified": 2,
+      "all_epoch_node_count_structurally_verified": 2170,
+      "zero_corner_witness_cells": 1053,
+      "full_rational_fallback_cells": 32,
+      "positive_competition_lower_cells": 22,
+      "minimum_current_leaf_competition_lower_integer": 0,
+      "candidate_exact_upper": {
+        "numerator": "2987257320652860197308436043414588584872188423274957360237",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      },
+      "competition_gap_lower_exact": {
+        "numerator": "-2987257320652860197308436043414588584872188423274957360237",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      },
+      "elapsed_seconds": 40.979508644901216,
+      "frontier_ledger_sha256": "320cc1d63d917f4c92080bf03ebb46092104f9e566be2da1183383000c6ed4b9",
+      "previously_unevaluated_leaf_replays": 2,
+      "new_positive_previously_unevaluated_cells": []
+    },
+    "3f07a7f2ce955a86": {
+      "current_frontier_count": 787,
+      "archived_tree_count_structurally_verified": 5,
+      "all_epoch_tree_count_structurally_verified": 6,
+      "all_epoch_node_count_structurally_verified": 3158,
+      "zero_corner_witness_cells": 777,
+      "full_rational_fallback_cells": 10,
+      "positive_competition_lower_cells": 10,
+      "minimum_current_leaf_competition_lower_integer": 0,
+      "candidate_exact_upper": {
+        "numerator": "55151674125894914851752074186719051747863308506715018856067",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      },
+      "competition_gap_lower_exact": {
+        "numerator": "-55151674125894914851752074186719051747863308506715018856067",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      },
+      "elapsed_seconds": 26.27693900745362,
+      "frontier_ledger_sha256": "0d04ae105ca24b1f6cd14d5efea4f964c5083ef5a8ae4e0d7fce0b30d9b79977",
+      "previously_unevaluated_leaf_replays": 1,
+      "new_positive_previously_unevaluated_cells": [
+        "r0_t0_+1d01d10d20d31d40d01"
+      ]
+    },
+    "6a5cd909e1b1bc3f": {
+      "current_frontier_count": 786,
+      "archived_tree_count_structurally_verified": 6,
+      "all_epoch_tree_count_structurally_verified": 7,
+      "all_epoch_node_count_structurally_verified": 3206,
+      "zero_corner_witness_cells": 774,
+      "full_rational_fallback_cells": 12,
+      "positive_competition_lower_cells": 6,
+      "minimum_current_leaf_competition_lower_integer": 0,
+      "candidate_exact_upper": {
+        "numerator": "49969603869427261597911976868241151786653450165493512747647",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      },
+      "competition_gap_lower_exact": {
+        "numerator": "-49969603869427261597911976868241151786653450165493512747647",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      },
+      "elapsed_seconds": 32.78573134820908,
+      "frontier_ledger_sha256": "f349b0cc92170a9cf26a030134ef8fd36b9ee1a0f8dd6cf42c62cf5d6dc91bd9",
+      "previously_unevaluated_leaf_replays": 2,
+      "new_positive_previously_unevaluated_cells": []
+    }
+  },
+  "workspace_tests": {
+    "passed": 570,
+    "new_tests": 86,
+    "status": "passed",
+    "elapsed_seconds": 22.68,
+    "log": "runs/logs/20261118_exact_coverage_v1_full_tests.log",
+    "log_sha256": "36a22891e3f9520886fed981f15fc97bc765c2162367271d200c84d38e899203"
+  },
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_coverage_v1/manifest.json",
+  "snapshot_verification_record": "reports/reproducibility_validation_20261118.json",
+  "usage_ledger": "reports/usage_events_20261117.jsonl",
+  "usage_ledger_sha256": "f9a2e34bbc83aa4aedb5aa32298dce93d3e78cd6242eb4eaea118c0282ffb67b",
+  "consumption_manifest": "reports/session_consumption_manifest_20261117.csv",
+  "consumption_manifest_sha256": "a745ad6ff4708ce30532af7b42d9083891348f313c6b8e3ee50bc64181074b74",
+  "association_solver_runs": 0,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "interval_certified": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false,
+  "limitations": [
+    "All four global competition lower bounds are exactly zero; no positive exclusion margin or closed certificate exists.",
+    "A corner witness zeroes a local relaxation; it does not assert one shared pose jointly zeroes every residual.",
+    "Archived epochs were structurally verified only; competition bounds use the final incumbent and current leaves only.",
+    "The exact candidate upper bound/depth evidence is reused by digest from the completed v2 audit, not recomputed in this stage.",
+    "Independent audit time is additional to the frozen route search and is not a 60-second end-to-end result.",
+    "Rank/condition gates, production resource isolation, remaining baselines and the 32-scene gate remain unfinished."
+  ],
+  "next": "Complete rank/condition quality-gate specification and production process/RSS/time accounting, then resolve the development competition-gap/baseline gates before calibration.",
+  "snapshot_suite": {
+    "passed": 570,
+    "status": "passed",
+    "elapsed_seconds": 22.52,
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+    "cwd": "reports/reproducibility/20261118_tca_exact_coverage_v1",
+    "log": "runs/logs/20261118_exact_coverage_v1_snapshot_tests.log",
+    "log_sha256": "25f6e2ea2d91c3e8a11da0cd2e5c89d9e28c1c53b75f35d61a73993747fbae3f"
+  },
+  "snapshot_status": "complete_source_and_evidence_snapshot_suite_passed"
+}

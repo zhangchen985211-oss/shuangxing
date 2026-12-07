@@ -1,0 +1,12 @@
+{
+  "purpose": "Development-only G0 throughput diagnostic to test whether reduced five-point subset count closes N5 discrete enumeration under the ordinary budget.",
+  "selected_at": "2026-11-17T22:31:00+08:00",
+  "selection": "Same pre-registered pilot-rank-1 dev scene used by the previous smoke; no new scene selected based on results.",
+  "input_scene": "061f0a8a68cf59d3",
+  "method_id": "g0-exhaustive",
+  "config": "configs/v3_g0_dev_diag_n5_1subset.yaml",
+  "changed_parameter": "seeds.five_point_subsets: 16 -> 1; all returned roots, deterministic seed family, objective and optimizer tolerances unchanged.",
+  "budget": {"wall_time_s": 60, "verify_reserve_s": 10, "max_rss_mib": 2048, "workers": 1, "blas_threads": 1},
+  "state": "candidate_only",
+  "limit": "This is a dev tuning diagnostic. It does not establish that one subset is adequate for accuracy, nor is it calibration or a main result."
+}

@@ -1,0 +1,36 @@
+{
+  "admission": {
+    "version": "v4-candidate-admission-v1",
+    "f0_threshold": 5.0,
+    "center_s": 60.0,
+    "duration_s": 32.0,
+    "k": 2,
+    "target_tolerance_s": 1.0,
+    "sync_tolerance_s": 0.05,
+    "supported_actual_n": [5, 6, 7, 8],
+    "motion_policy": "diagnostic_only",
+    "basis_atol": 1e-10,
+    "covariance_symmetry_rtol": 1.7763568394002505e-15,
+    "covariance_provenance_rtol": 1e-8
+  },
+  "solver": {
+    "method": "g0-v4-covariant-beam-v1",
+    "objective_version": "objective_v2",
+    "v_floor": 1e-24,
+    "confirmation_policy": "candidate_only",
+    "seed": 20261119,
+    "seed_family": "g0-v4-covariant-beam-v1",
+    "five_point_subsets": 1,
+    "beam_width": 32,
+    "refine_seeds": 4,
+    "max_nfev": 80,
+    "ftol": 1e-10,
+    "xtol": 1e-10,
+    "gtol": 1e-10,
+    "budget_s": 60.0,
+    "ranking": "linear_essential_seed_then_objective_v2_all_mappings",
+    "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+    "refinement": "so3_s2_local_trf_2point_objective_v2",
+    "stopping": "mapping_seed_and_residual_monotonic_deadline_checks"
+  }
+}

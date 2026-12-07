@@ -1,0 +1,43 @@
+{
+  "decision": "must_match_every_background_bitwise_and_speedup_is_component_only",
+  "dev_public_lock_sha256": "36c2f072dcdd2b38c0c857b0402b94695a570dd4364caa1806bb023cfb0b2370",
+  "f0_median_window": 31,
+  "files_sha256": {
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/f0_background_exact.py": "6292d3e87f45cedbed3c4e11d806e34647a5178ceb377c1797e0e4018d4f856d",
+    "dualstar_assoc/tests/test_f0_background_exact.py": "1c749d912f06445b4c53d7bf2c52aa3c3d07722c5872f9613bb8992226a72134",
+    "scripts/benchmark_v4_1_dev_f0_background.py": "23b2ca1afdeab9f9902618dafe0a2647e2b8184ecd9df494b69a282188214fb2"
+  },
+  "frame_indices_each_camera": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "id": "20261120_v4_1_dev_f0_background_v1",
+  "opencv_threads": 1,
+  "runtime": {
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.0.0.93",
+    "scipy": "1.18.1"
+  },
+  "scope": "two_previously_used_dev_scenes_only",
+  "thread_counts": [
+    1,
+    1,
+    1
+  ]
+}

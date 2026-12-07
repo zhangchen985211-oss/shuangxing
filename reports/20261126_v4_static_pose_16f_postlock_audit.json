@@ -1,0 +1,93 @@
+{
+  "batch": "20261126_v4_static_pose_dev_v1",
+  "changed_mapping_when_both_returned_candidate": [
+    {
+      "edges": [
+        {
+          "FN": 2,
+          "FP": 2,
+          "TP": 6
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 8
+        }
+      ],
+      "fates": [
+        "outside_shortlist",
+        "selected"
+      ],
+      "opaque_id": "S4078"
+    }
+  ],
+  "commit_s_paired_delta_median": 0.0500789200887084,
+  "families": 16,
+  "fate_transitions": [
+    {
+      "C": "feasible_not_selected",
+      "S": "feasible_not_selected",
+      "families": 1
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "feasible_not_selected",
+      "families": 1
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "outside_shortlist",
+      "families": 1
+    },
+    {
+      "C": "outside_shortlist",
+      "S": "selected",
+      "families": 1
+    },
+    {
+      "C": "refused",
+      "S": "refused",
+      "families": 8
+    },
+    {
+      "C": "selected",
+      "S": "selected",
+      "families": 4
+    }
+  ],
+  "finite_local_truth_pose_not_selected": {
+    "C": [
+      {
+        "opaque_id": "S4383",
+        "truth_fit_J": 10124.061278623234,
+        "truth_rank": 1,
+        "winner_J": 1858.916848222357
+      }
+    ],
+    "S": [
+      {
+        "opaque_id": "S7922",
+        "truth_fit_J": 1607.0764259652772,
+        "truth_rank": 29,
+        "winner_J": 108.86980849989578
+      },
+      {
+        "opaque_id": "S4383",
+        "truth_fit_J": 10124.061278623234,
+        "truth_rank": 1,
+        "winner_J": 1858.916848222357
+      }
+    ]
+  },
+  "formal_data_read": false,
+  "role": "post_lock_development_aggregate_only",
+  "same_candidate_mapping_when_both_returned_candidate": 7,
+  "solvers_invoked": false,
+  "truth_reopened": false,
+  "verified_sha256": {
+    "evaluation": "2334cbe76f9d7cf86f18d4741bbed586ec1bc4a5c34a585da6c97210c33a9e49",
+    "prediction_lock": "0e986fa09d39a443388d93a5206e5bf94fc50d989673cd6df33d3b80222134b2",
+    "scoring_replay": "7e78ab6a60e07a82bd171fbae0821ae41bd86bdec9b08e9c810df2568913b1fd",
+    "summary": "3698dfa3917581ac2ea71b9cc8e9de2e6e0ac2d499759aaa43ead517711845bf"
+  }
+}

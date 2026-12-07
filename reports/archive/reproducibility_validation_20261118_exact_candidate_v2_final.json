@@ -1,0 +1,34 @@
+{
+  "recorded_at": "2026-11-18T18:33:32.588024+08:00",
+  "status": "source_snapshot_replay_passed",
+  "previous_validation": "reports/archive/reproducibility_validation_20261118_exact_cell_v1.json",
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_candidate_v2/manifest.json",
+  "snapshot_manifest_sha256": "183ea6751037ee47f9e3325868ee1e77ebd8d8951a441fbc0aaa7b1ff8b0e584",
+  "solver_source_hash": "f296d4b4b2391dc9fb6e151a2b98b96a175fd1da0c33329fad1b28c56d666450",
+  "exact_candidate_source_hash": "fcc1b73727e8df535224a4f7866f88aee1f2977cad1280d7a1fbcb1509472630",
+  "snapshot_file_count": 205,
+  "snapshot_suite": {
+    "passed": 484,
+    "log": "runs/logs/20261118_exact_candidate_v2_snapshot_tests.log",
+    "log_sha256": "916d259e1c883e1a6190960aafa65afdeb7c4f298179e7fc93267df3da6e1f53",
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+    "cwd": "reports/reproducibility/20261118_tca_exact_candidate_v2",
+    "elapsed_seconds": 20.91,
+    "status": "passed"
+  },
+  "workspace_suite": {
+    "passed": 484,
+    "new_tests": 54,
+    "log": "runs/logs/20261118_exact_candidate_v2_full_tests.log",
+    "log_sha256": "0f02d91fb8f343991d0e0c6d2fb8e9ebb5b8ecfebcda8d8c643cd0d407b12809",
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -o addopts='' -q",
+    "cwd": "dualstar_assoc",
+    "elapsed_seconds": 20.65,
+    "status": "passed"
+  },
+  "route_source_and_registration_hashes_preserved": true,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "interval_certified": false,
+  "confirmed_match": false
+}

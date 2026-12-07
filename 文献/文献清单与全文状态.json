@@ -1,0 +1,495 @@
+{
+  "generated": "2026-11-27",
+  "initial_inventory_date": "2026-11-17",
+  "last_verified_on": "2026-11-27",
+  "scope": "The copied PDF records retain the initial themed archive. The supplemental full-text records and local inventory reflect the current project copy.",
+  "local_pdf_inventory": {
+    "root": "文献",
+    "file_count": 42,
+    "distinct_sha256_count": 39,
+    "themed_archive_file_count": 34,
+    "receive_folder_file_count": 7,
+    "incoming_copy_file_count": 1
+  },
+  "copied_pdf_count": 34,
+  "files": [
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\research_sources\\satellite_matching\\Nister_2004_five_point.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Nister_2004_five_point.pdf",
+      "sha256": "30410b593fe951f7caa8610ff2a81b9e82c7f168cb0fbbd389b3e597540ddcd3",
+      "bytes": 924984,
+      "pages": 8,
+      "pdf_title_or_first_page": "An Efﬁcient Solution to the Five-Point Relative Pose Problem David Nist´er Sarnoff Corporation CN5300, Princeton, NJ 08530 dnister@sarnoff.com Abstract An efﬁcient algorithmic solution to the classical ﬁve-point relative",
+      "note": "经典五点相对位姿；TPAMI 2004。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\research_sources\\satellite_matching\\Fredriksson_2016.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+      "sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+      "bytes": 7226548,
+      "pages": 9,
+      "pdf_title_or_first_page": "Optimal Relative Pose with Unknown Correspondences Johan Fredriksson1,Viktor Larsson1, Carl Olsson 1 and Fredrik Kahl 1,2 1Lund University, Sweden 2 Chalmers University of Technology, Sweden {johanf, viktorl, calle}@math",
+      "note": "未知对应相对位姿；CVPR 2016。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\research_sources\\satellite_matching\\HZepipolar.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Hartley_Zisserman_Epipolar_Geometry_chapter.pdf",
+      "sha256": "3850535d062d5fe5b989f4c124d7f7fe9019dad58214972230ffeb1103b43e8b",
+      "bytes": 265125,
+      "pages": 23,
+      "pdf_title_or_first_page": "9 Epipolar Geometry and the Fundamental Matrix The epipolar geometry is the intrinsic projective geometry between two views. It is independent of scene structure, and only depends on the came ras’ internal parameters and",
+      "note": "多视几何/极线几何书章，非期刊论文。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\fred_thesis.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Fredriksson_PhD_thesis_Robust_Relative_Pose.pdf",
+      "sha256": "5c7e2a71253fa31da99dc11024d9ccb9497ccf9d0529323daeb89c65b198c286",
+      "bytes": 17624190,
+      "pages": 151,
+      "pdf_title_or_first_page": "ROBUST ROTATION AND TRANSLATION ESTIMATION IN STRUCTURE FROM MOTION JOHAN FREDRIKSSON Faculty of Engineering Centre for Mathematical Sciences Mathematics",
+      "note": "学位论文；补充算法背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\research_sources\\satellite_matching\\StarFOX_2024.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\StarFOX_2024_formation_flying_optical_experiment.pdf",
+      "sha256": "ab41829056fedfdf67b6c12513df513bcd42792ad9dd0d8b2adb26804497bbd5",
+      "bytes": 4410294,
+      "pages": 20,
+      "pdf_title_or_first_page": "[SSC24-XI-01] Starling Formation-Flying Optical Experiment: Initial Operations and Flight Results Justin Kruger, Simone D’Amico Stanford University 496 Lomita Mall, Stanford, CA 94305 jjkruger@stanford.edu Soon S. Hwang ",
+      "note": "编队飞行光学实验/飞行结果；背景证据。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\文献\\_incoming\\Tirado-Garin_2024_CVPR_From_Correspondences_to_Pose.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Tirado-Garin_Civera_2024_CVPR_certifiable_relative_pose.pdf",
+      "sha256": "24acca347d3b99d396b6dba874c7d2627aafdf1bfd9456d8f8ab19d6bb7ff1bc",
+      "bytes": 1657968,
+      "pages": 10,
+      "pdf_title_or_first_page": "From Correspondences to Pose: Non-minimal Certifiably Optimal Relative Pose without Disambiguation Javier Tirado-Gar´ın Javier Civera I3A, University of Zaragoza {j.tiradog,jcivera}@unizar.es Abstract Estimating the rela",
+      "note": "CVPR 2024；核对10页，假设已知2D-2D对应，作为位姿估计补充而非未知关联基线。",
+      "duplicate_source_aliases": [],
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Tirado-Garin_From_Correspondences_to_Pose_Non-minimal_Certifiably_Optimal_Relative_Pose_without_CVPR_2024_paper.pdf",
+      "source_type": "official CVF Open Access PDF; downloaded 2026-11-16"
+    },
+    {
+      "category": "01_几何与未知对应",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\sdc7_651.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\01_几何与未知对应\\Tomori_stereo_vision_in_orbit_space_debris.pdf",
+      "sha256": "5ee77af498af80064233e6fc25cfc510c1b84ede052ea9a90b505d45c3768007",
+      "bytes": 4008552,
+      "pages": 6,
+      "pdf_title_or_first_page": "AN EXPERIMENT OF MEASURING POSITION AND ATTITUDE OF SPACE DEBRIS BY STEREO-VISION IN ORBITAL OPTICAL CONDITION Shoya TOMORI(1), Satomi KA W AMOTO(2), Masato HA Y ASHI(2), Yasuhiro KATA Y AMA(2), Shingo YOSHINAGA(3), and ",
+      "note": "在轨立体视觉测量航天器/碎片；会议论文，双目几何背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\yhxb.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Zhao_2026_Journal_of_Astronautics_dual_satellite_multi_target_tracking.pdf",
+      "sha256": "1aa830b70b6e17a24f9ee208e118ba1dfc2d77be06611c824876f4175f8de84b",
+      "bytes": 6229321,
+      "pages": 14,
+      "pdf_title_or_first_page": "第 47 卷第 5 期 2026 年 5 月 宇 航 学 报 Journal of Astronautics No . 5 2026May Vol . 47 一种基于双星光学观测的空间多目标跟踪方法 赵高鹏 1 ， 王云泽 1 ， 薛小龙 1 ， 顾冬晴 2 （ 1 . 南京理工大学自动化学院 ， 南京 210094 ； 2 . 上海宇航系统工程研究所 ， 上海 201109 ） 摘 要 ： 针对天基光学监视中空间多目标运动特性复杂 、",
+      "note": "宇航学报2026；双星光学多目标跟踪，先验和模型与本项目不完全相同。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\harris2024.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Harris_2024_multiframe_observation_to_orbit_association.pdf",
+      "sha256": "b14c0962ebd5153e0ad821324caa8889df1a8bdf371bd57738af0a4578d1c7f0",
+      "bytes": 2110767,
+      "pages": 10,
+      "pdf_title_or_first_page": "Multi-frame Observation-to-Orbit Association for Angles-Only Measurements Cameron Harris, Marco Kobayashi, Jeff Houchard, Daron Nishimoto EO Solutions Corp Jonathan Kadan Space Systems Command September 2024 ABSTRACT Wit",
+      "note": "角度观测多帧观测-轨道关联；会议/技术论文。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\issfd2024.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Herzog_2024_pseudo_probability_tracklet_object_association.pdf",
+      "sha256": "5c39035ba97f4551bb7fe6fc96bc496d88c916e9a38c3a9b70f1999c2e5af9b0",
+      "bytes": 278911,
+      "pages": 4,
+      "pdf_title_or_first_page": "29th International Symposium on Space Flight Dynamics 22 - 26 April 2024 at ESOC in Darmstadt, Germany. A Novel Approach for Tracklet-Object Association Using a Pseudo-Probability Metric Johannes Herzog(1), Hauke Fiedler",
+      "note": "ISSFD 2024；tracklet-object 伪概率关联。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\dao2016.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Dao_2016_GEO_satellite_association_mistagging.pdf",
+      "sha256": "7ed7b867de6304448e0ba79b656c43d88158be43694fac73f04eef388f9fa3a5",
+      "bytes": 1405028,
+      "pages": 13,
+      "pdf_title_or_first_page": "Automated Algorithms to Identify Geostationary Satellites and Detect Mistagging using Concurrent Spatio-Temporal and Brightness Information Phan Dao1 Air Force Research Laboratory 1Correspondence Elisabeth Heinrich-Josti",
+      "note": "GEO 光学观测时空与亮度关联。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\dao_geo_photometric.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Dao_GEO_metric_photometric_association.pdf",
+      "sha256": "77ec72b74ca5dc1ac650378a6c7f26a875cccd8eb49f6efd5f33e06222e050bb",
+      "bytes": 976924,
+      "pages": 8,
+      "pdf_title_or_first_page": "GEO Optical Data Association with Concurrent Metric and Photometric Information Phan Dao1 and Dave Monet2 1 Air Force Research Laboratory, Kirtland AFB 2 US Naval Observatory, Flagstaff Station Abstract Data association ",
+      "note": "GEO 观测几何/光度关联。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\icatt_corr.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Pastor_Rodriguez_ICATT_space_object_catalogue_correlation.pdf",
+      "sha256": "8787217f6231d83790b36849e4480b84cb9741a9e9cc84560958303b121d210d",
+      "bytes": 1012868,
+      "pages": 10,
+      "pdf_title_or_first_page": "CORRELATION TECHNIQUES TO BUILD-UP AND MAINTAIN SPACE OBJECTS CATALOGUES Alejandro Pastor-Rodríguez a, Diego Escobar a, Manuel Sanjurjo-Rivo b, Alberto Águeda a a GMV, Calle Isaac Newton 11, Tres Cantos, 28670, Spain b D",
+      "note": "空间目标编目关联技术；会议论文。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\ickowicz.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Ickowicz_data_contamination_track_purity.pdf",
+      "sha256": "f5cdd78d57e9f5db5bf267f83ce63f892eba6ab09a3a5c0a4241741ceeb827e4",
+      "bytes": 753961,
+      "pages": 15,
+      "pdf_title_or_first_page": "On the Effect of Data Contamination on Track Purity Adrien Ickowicz∗, and J.-Pierre Le Cadre † ∗ CSIRO Mathematics, Informatics, Statistics, Locked Bag 17, North Ryde 1670 NSW, Australia † IRISA/CNRS, Campus de Beaulieu,",
+      "note": "数据污染与航迹纯度分析；通用跟踪方法背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\siminski_assoc.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Siminski_best_hypotheses_track_association.pdf",
+      "sha256": "1cf305faa5609db2ea3951a776ce67d439a1881df9248886d1e3d61c3ace98c4",
+      "bytes": 448382,
+      "pages": 6,
+      "pdf_title_or_first_page": "TRACK ASSOCIA TION PERFORMANCE OF THE BEST HYPOTHESES SEARCH METHOD J. A. Siminski (1), H. Fiedler (1), and T. Schildknecht(2) (1)Space Situational Awareness, German Space Operations Center, Deutsches Zentrum f¨ur Luft- ",
+      "note": "最佳假设搜索的航迹关联性能。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\siminski2017_sfm.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Siminski_2017_observation_correlation_orbit_recovery_maneuvers.pdf",
+      "sha256": "36ca84ff61ee334c64482a7b9bae3c941fdc1f4eaf02a6fe51aa40f133b4dc35",
+      "bytes": 580836,
+      "pages": 11,
+      "pdf_title_or_first_page": "(Preprint) AAS 17-310 CORRELATION OF OBSERVATIONS AND ORBIT RECOVERY CONSIDERING MANEUVERS J.A. Siminski∗, H. Fiedler†, and T. Flohrer ‡ Optical tracklets collected after or during a maneuver phase cannot be directly ass",
+      "note": "观测关联与机动后轨道恢复；AAS预印本。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\neosst1_429.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Rodriguez_Fernandez_NEOSST_multiple_hypothesis_catalogue_correlation.pdf",
+      "sha256": "1a27a98d37406f66acd49214898a9af770c3b1763199d065db88c3c6a365717b",
+      "bytes": 551031,
+      "pages": 8,
+      "pdf_title_or_first_page": "CORRELATION OF OPTICAL OBSERV ATIONS TO CATALOGUED OBJECTS USING MULTIPLE HYPOTHESIS FILTERS O. Rodriguez Fernandez(1), J. Utzmann(1), and U. Hugentobler(2) (1)Aribus Defence and Space GmbH, Friedrichshafen, Germany, Ema",
+      "note": "多假设滤波的光学观测-目录关联。",
+      "duplicate_source_aliases": [
+        "E:\\harness\\AB卫星调研\\pdfs\\neosst_mht.pdf"
+      ]
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\neosst1_7.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Siminski_NEOSST_expectation_maximization_track_association.pdf",
+      "sha256": "6557127711c29b11fe4b207cc2256ebca7ca27d29e7e5932bdaebcef3598d373",
+      "bytes": 750217,
+      "pages": 5,
+      "pdf_title_or_first_page": "RESOLUTION OF TRACK ASSOCIATION AMBIGUITIES USING EXPECTATION-MAXIMIZATION ALGORITHM J.A. Siminski(1) and B. Jilete (2) (1)IMS Space Consultancy, Space Debris Office (SDO), ESA/ESOC, Darmstadt, Germany, Email: jan.simins",
+      "note": "EM方法解析航迹关联歧义。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\sdc5_virtual.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Tommei_virtual_debris_algorithm_observation_correlation.pdf",
+      "sha256": "bd9c51d9b40e1387104b19f7ad6924bc5ffeedaf0485d2621e8f9f65dd4d488f",
+      "bytes": 619926,
+      "pages": 6,
+      "pdf_title_or_first_page": "CORRELATION OF SPACE DEBRIS OBSERV ATIONS BY THE VIRTUAL DEBRIS ALGORITHM G. Tommei1, A. Milani1, D. Farnocchia1, and A. Rossi2 1 Department of Mathematics, University of Pisa, Largo Pontercorvo 5, Pisa, Italy 2ISTI-CNR,",
+      "note": "Virtual Debris 算法的空间碎片观测关联。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\sdc6_panstarrs.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Kelecy_PanSTARRS_optical_data_association.pdf",
+      "sha256": "c3ca33d687230be0e014505e0c9e13c38e90178384e4c92a3d6f4f3dd8cd49f7",
+      "bytes": 685106,
+      "pages": 8,
+      "pdf_title_or_first_page": "ANA LYSIS OF PAN-STARRS PHOTOMETRIC AND ASTROMETRIC DATA FOR DATA ASSOCIATION AND PHYSICAL CONSISTENCY ASSESSMENT Tom Kelecy(1), Moriba Jah(2 ), Paul Sydney(3 ), Paul Kervin(4) (1) The Boeing Company, 5555 Tech Center Dr",
+      "note": "Pan-STARRS 光学数据关联与物理一致性。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\sdc7_925.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Vananti_tracklet_tracklet_correlation_radar_angles.pdf",
+      "sha256": "1e5ec4da79a28b3a34f790cd3f9d39a5af3df6982e2918939b4fbdd7f3e77588",
+      "bytes": 213348,
+      "pages": 7,
+      "pdf_title_or_first_page": "TRACKLET -TRACKLET CORRELATION METHOD FOR RADAR AND ANGLE OBSERVATIONS A.Vananti (1) , T. Schildknecht (1), J. Siminski (2), B. Jilete (3), T. Flohrer (2) (1) Astronomical Institute, University of Bern, Sidlerstrasse 5, ",
+      "note": "雷达与角度观测的 tracklet-tracklet 关联。",
+      "duplicate_source_aliases": [
+        "E:\\harness\\AB卫星调研\\pdfs\\sdc7_tracklet.pdf"
+      ]
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\sdc9_335.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Argiro_2024_space_based_optical_triangulation.pdf",
+      "sha256": "0a4ba46858145a419cbb9bd29d9c3f3547854a1d84498923acb76443162471a2",
+      "bytes": 951796,
+      "pages": 11,
+      "pdf_title_or_first_page": "TRIANGULATION OF SPACE -BASED OPTICAL MEASUREMENTS FOR IMPROVED SPACE SURVEILLANCE AND TRACKING Annarita Argirò (1) , Giorgio Isoletta (1) , Roberto Opromolla (1) , Giancarmine Fasano (1) (1) , Department of Industrial E",
+      "note": "空间光学测量三角化；关联/几何背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\maruskin.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Maruskin_optical_observation_correlation_orbit_determination.pdf",
+      "sha256": "425d9925ab40823096f008bfd81a3a769e6deeb63c542aab5c0b01c547c96e07",
+      "bytes": 2494246,
+      "pages": 10,
+      "pdf_title_or_first_page": "Orbit Determination of Space Debris: Correlation of Optical Observations J.M. Maruskin Department of Mathematics The San Jose State University D.J. Scheeres Department of Aerospace Engineering Sciences The University of ",
+      "note": "光学观测相关与轨道确定。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\milani2008.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Milani_topocentric_orbit_determination_next_generation_surveys.pdf",
+      "sha256": "18ae33431c7d0bdb1e2db2ef54c67916cc41b50c3d2dccdb452c0059395b4a6a",
+      "bytes": 641616,
+      "pages": 66,
+      "pdf_title_or_first_page": "HAL Id: hal-00499085 https://hal.science/hal-00499085v1 Submitted on 9 Jul 2010 HAL is a multi-disciplinary open access archive for the deposit and dissemination of scientific re- search documents, whether they are publi",
+      "note": "测角观测/轨道确定方法背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\yorku_thesis.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Kunalakantha_resident_space_object_tracking_thesis.pdf",
+      "sha256": "93fc57bd5be3cb8c695a66806ec9edab77fed95370a9edf7c3e3ca8550ebc430",
+      "bytes": 4570902,
+      "pages": 201,
+      "pdf_title_or_first_page": "RESIDENT SPACE OBJECT TRACKING FOR SPACE SITUATIONAL AWARENESS PERUSHAN KUNALAKANTHA A THESIS SUBMITTED TO THE FACULTY OF GRADUATE STUDIES IN PARTIAL FULFILLMENT OF THE REQUIREMENTS FOR THE DEGREE OF MASTER OF SCIENCE GR",
+      "note": "RSO 跟踪学位论文，补充背景。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\fusion07_bounds.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Boers_Driessen_tracking_accuracy_detection_probability_bounds.pdf",
+      "sha256": "761449f1e11bd851c80659fe92951e477368f7f695b5fdee79aa9d2c722729d3",
+      "bytes": 77936,
+      "pages": 7,
+      "pdf_title_or_first_page": "Bounds For Target Tracking Accuracy With Probability of Detection Smaller Than One Yvo Boers and Hans Driessen THALES Nederland B.V . Haaksbergerstraat 49, 7554 PA Hengelo, The Netherlands Email: {yvo.boers,hans.driessen",
+      "note": "低探测概率下跟踪精度界；漏检统计补充。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\iac24_brief.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Jiang_2024_IAC_tracklet_association_spatiotemporal_calibration_abstract.pdf",
+      "sha256": "ed369b648f1fce250f5b281540c84424cc505fdaf24bfbf88211d9fe8548693c",
+      "bytes": 37600,
+      "pages": 1,
+      "pdf_title_or_first_page": "75th International Astronautical Congress 2024 22nd IAA SYMPOSIUM ON SPACE DEBRIS (A6) Interactive Presentations - 22nd IAA SYMPOSIUM ON SPACE DEBRIS (IPB) Author: Mr. Yihang Jiang Beijing Institude of technology, China ",
+      "note": "IAC 2024 一页互动摘要，不是完整论文；只作线索。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\文献\\待补全文\\1-s2.0-S1000936125006454-main.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Jiang_2026_CJA_joint_tracklet_association_spatial_calibration.pdf",
+      "sha256": "7ea1dab52167a6bc841e7a9d7f672218c9b2920edc5b3444789468aead0c8d57",
+      "bytes": 2567711,
+      "pages": 15,
+      "pdf_title_or_first_page": "Joint tracklet association and spatial calibration for space-based optical observations",
+      "note": "CJA 39(7), 104039 (2026), DOI 10.1016/j.cja.2025.104039；用户补齐正式全文；已核读并纳入方案。依赖观测器轨道状态及参考传感器，不是无星场未知相对相机位姿方法。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "02_航天轨迹关联与跟踪",
+      "source": "E:\\harness\\AB卫星调研\\文献\\待补全文\\1-s2.0-S0273117726004916-main.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\02_航天轨迹关联与跟踪\\Shen_2026_ASR_dual_satellite_dense_target_association.pdf",
+      "sha256": "00dafa09ce4a209c182251618264b965439c7213e06e30982bcf41783263788f",
+      "bytes": 3212035,
+      "pages": 19,
+      "pdf_title_or_first_page": "Robust association method for short-term sequences of space non-maneuvering dense cluster targets under dual-satellite observation",
+      "note": "ASR 77, 12202–12220 (2026), DOI 10.1016/j.asr.2026.04.024；用户补齐正式全文；已核读并纳入方案。依赖星历/相对轨道几何，含时序融合和双分位剪枝。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "03_图像前端与数据集",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\dust.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\03_图像前端与数据集\\Suthakar_2026_DUST_on_orbit_star_tracker_benchmark.pdf",
+      "sha256": "d8f6963d598ed13f9afea5e9cbc3d73daf1957446bac61e7f5f4ffa2bb421d0b",
+      "bytes": 1687968,
+      "pages": 19,
+      "pdf_title_or_first_page": "ARTICLE IN PRESS https://doi.org/10.1038/s41597-026-07736-9 Received: 17 December 2025 Accepted: 23 June 2026 Cite this article as: Suthakar, V., Kunalakantha, P ., Lee, R.S. et al. An On-Orbit Star Tracker Benchmark for",
+      "note": "Scientific Data 2026；真实在轨星跟踪器图像基准。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "03_图像前端与数据集",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\nstp.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\03_图像前端与数据集\\Liu_2025_synthetic_space_target_perception_benchmark.pdf",
+      "sha256": "97b79d50c29c55337dd31a14a8449b1a66ff39460fdbdd44b59ccf82a069e8f9",
+      "bytes": 2027425,
+      "pages": 13,
+      "pdf_title_or_first_page": "1Scientific Data | (2025) 12:1780 | https://doi.org/10.1038/s41597-025-06056-8 www.nature.com/scientificdata a Large-Scale Synthetic Benchmark Dataset for Non-Cooperative Space t arget Perception Yuxuan Liu1,2 ✉, Chunjia",
+      "note": "Scientific Data 2025；合成非合作空间目标感知基准。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "03_图像前端与数据集",
+      "source": "E:\\harness\\AB卫星调研\\pdfs\\baton_en.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\03_图像前端与数据集\\BatonTrack_1.0_cooperative_multi_sensor_tracking_benchmark.pdf",
+      "sha256": "08995f6622944fbbe70711170d4f7af1a0dcc7593ba159d8f32ebabe474c3586",
+      "bytes": 1645985,
+      "pages": 14,
+      "pdf_title_or_first_page": "JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG JIG ",
+      "note": "多传感器协同跟踪基准；PDF有效，但中文字形文本提取异常，需人工核对。",
+      "duplicate_source_aliases": []
+    },
+    {
+      "category": "04_项目内部材料",
+      "source": "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\TwinSatAssoc_paper.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\04_项目内部材料\\TwinSatAssoc_project_draft_unreviewed.pdf",
+      "sha256": "a3745723ab743e591f83ff67d603e399fadf6ec51541616aeab9812122c70f05",
+      "bytes": 680678,
+      "pages": 17,
+      "pdf_title_or_first_page": "TwinSatAssoc: A Synthetic Benchmark for Cross-Satellite Track Association from Monocular Point-Source Sequences Chengxi Zhang Jiangnan University dongfangxy@163.com Research draft — 3 November 2026 Repository, archival D",
+      "note": "项目内部论文草稿，未发表、未同行评审，不作为外部证据。",
+      "duplicate_source_aliases": [
+        "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\TwinSatAssoc_paper\\TwinSatAssoc_paper.pdf",
+        "E:\\harness\\AB卫星调研\\双星视觉目标匹配方案\\交付\\TwinSatAssoc_paper\\build\\main.pdf"
+      ]
+    },
+    {
+      "category": "04_项目内部材料",
+      "source": "E:\\双卫星光点目标同物判定\\调研文档_20261028\\双卫星单目图像中物理目标跨视角关联调研报告.pdf",
+      "destination": "E:\\harness\\AB卫星调研\\文献\\04_项目内部材料\\project_literature_survey_report_20261028.pdf",
+      "sha256": "f6414ba9ee54e2d3072bde449c3f439ec28f632a24b85ed6867d57d757b8a403",
+      "bytes": 1924200,
+      "pages": 20,
+      "pdf_title_or_first_page": "双卫星单目图像中物理目标跨视角关联调研 调研截至 2026 年 10 月 28 日 | 1 / 20 双卫星单目图像中 物理目标跨视角关联 调研报告 恒星可选条件下的可实现性 相对姿态获取 多帧轨迹关联 版本 1.0 整理日期 2026 年 10 月 28 日 调研结论 本问题可以实现。推荐将任务定义为双平台对共同物理目标的跨视角与跨时间关联，输出 A 端目标轨迹 和 B 端目标轨迹的对应关系。恒星识别、目标名称和目标星历均可作为可选信",
+      "note": "项目内部调研报告，不是外部论文。",
+      "duplicate_source_aliases": []
+    }
+  ],
+  "excluded_invalid_related_files": [
+    {
+      "path": "E:\\harness\\AB卫星调研\\pdfs\\cja_tracklet.pdf",
+      "bytes": 1209823,
+      "reason": "starts with <!DOCTYPE html>; PDF parser fails, not a usable article PDF"
+    },
+    {
+      "path": "E:\\harness\\AB卫星调研\\pdfs\\cja2.pdf",
+      "bytes": 253,
+      "reason": "starts with HTML document declaration; not a usable article PDF"
+    }
+  ],
+  "online_full_text_without_local_pdf": [
+    {
+      "title": "A data association algorithm based on the minimal angular distance sum for angle-only measurements with the sensor position unknown",
+      "authors": "Feng Ma, Huanzhang Lu, Xinglin Shen",
+      "venue": "IET Radar, Sonar & Navigation 19(1) (2025)",
+      "doi": "10.1049/rsn2.12696",
+      "status": "publisher_full_text_read_online_not_locally_archived",
+      "note": "Publisher full text is available online. It assumes sensor attitudes can transform bearings to a common coordinate frame; this does not directly meet the project's unknown relative camera attitude. Preliminary task-scope review only; see reports/20261127_文献补全与关联优化复核.md."
+    }
+  ],
+  "requested_full_texts": [],
+  "received_full_texts": [
+    {
+      "title": "Optical tracklet association with a defined probabilistic correlation measure",
+      "authors": "Pei Chen, Zihan Zhou, Xuejian Mao",
+      "venue": "Advances in Space Research 76(9), 5327–5344 (2025)",
+      "doi": "10.1016/j.asr.2025.08.007",
+      "path": "E:\\harness\\AB卫星调研\\文献\\待补全文\\1-s2.0-S0273117725008695-main.pdf",
+      "pages": 18,
+      "bytes": 4555207,
+      "sha256": "8cd5841552fe1bb1305d6daea422b1c9158fbd55e43a0e7980beabdb79fb2325",
+      "status": "local_full_text_read",
+      "verified_on": "2026-11-17",
+      "counted_in_copied_pdf_count": false,
+      "note": "正式全文已在本地并完成核读，按输入、未知量、关联单元、代价、搜索、保证和实验写入审查修订版。原文件保留在待补全文目录，不重复归档；不再属于 requested_full_texts。"
+    },
+    {
+      "title": "Too-Short-Arc Association and Clustering Method for Space-Based Optical Observations",
+      "authors": "Jiasheng Li, Zhen Yang, Yazhong Luo",
+      "venue": "Journal of Guidance, Control, and Dynamics 48(1), 84–97 (2025)",
+      "doi": "10.2514/1.G008069",
+      "path": "文献/待补全文/li-et-al-2024-too-short-arc-association-and-clustering-method-for-space-based-optical-observations (1).pdf",
+      "pages": 14,
+      "bytes": 2851162,
+      "sha256": "7ce74b8a4292e86080fa15858adfb753c0630c71f077cdbce5f70c503142b295",
+      "status": "local_full_text_read",
+      "verified_on": "2026-11-27",
+      "counted_in_copied_pdf_count": false,
+      "note": "正式期刊版；表 5 平均短弧对 TPR 0.85018、TNR 0.96715，不与未知位姿双机整景双射直接比较。"
+    },
+    {
+      "title": "Probabilistic Tracklet Clustering Based on Association Probability",
+      "authors": "Yihang Jiang, Han Cai, Jingrui Zhang, Yang Yang, Xiucong Sun",
+      "venue": "Journal of Guidance, Control, and Dynamics 49(7), 2211–2219 (2026)",
+      "doi": "10.2514/1.G009470",
+      "path": "文献/待补全文/probabilistic-tracklet-clustering-based-on-association-probability.pdf",
+      "pages": 9,
+      "bytes": 2188622,
+      "sha256": "5c071efb9dd1ad2b8cdc9e37377c847579d4e2327beb4b0896091eadeddf2c6a",
+      "status": "local_full_text_read",
+      "verified_on": "2026-11-27",
+      "counted_in_copied_pdf_count": false,
+      "note": "正式期刊版；表 5 Case 2 聚类 purity 0.9964、F1 0.9926。第 IV 节假设观测星 GNSS 轨道状态误差可忽略，不是图像端到端双射基线。"
+    },
+    {
+      "title": "A Data Association Approach Based on Pseudo Baseline Direction Consistency for Angle-Only Measurements With Unknown Sensor Positions",
+      "authors": "Feng Ma, Huanzhang Lu, Xinglin Shen, Xiaojun Xu, Hui Luo",
+      "venue": "IEEE Transactions on Aerospace and Electronic Systems 62, 153–169 (2026)",
+      "doi": "10.1109/TAES.2025.3621576",
+      "path": "文献/待补全文/A_Data_Association_Approach_Based_on_Pseudo_Baseline_Direction_Consistency_for_Angle-Only_Measurements_With_Unknown_Sensor_Positions.pdf",
+      "pages": 17,
+      "bytes": 2625469,
+      "sha256": "e16ce5efc27b647788facf1bff5b62513b9084e88b5f7be725561025c813a68e",
+      "status": "local_full_text_read",
+      "verified_on": "2026-11-27",
+      "counted_in_copied_pdf_count": false,
+      "note": "正文、同一时刻输入假设、实验姿态/世界坐标转换与 ACC 定义已核读。未知传感器位置不等于未知相机姿态；任务为角度测量层关联，结果 ACC 为试次层完整关联正确率，不与本项目的配对 precision/recall 或整景图像指标横比。"
+    },
+    {
+      "title": "Multi-target bearing-only measurement association and IOD method for pseudo-coplanar orbits in dual-satellite systems",
+      "authors": "Hongyuan Zhang, Baichun Gong",
+      "venue": "Acta Astronautica 236, 1236–1248 (2025)",
+      "doi": "10.1016/j.actaastro.2025.08.013",
+      "path": "文献/待补全文/1-s2.0-S0094576525005144-main.pdf",
+      "pages": 13,
+      "bytes": 4713644,
+      "sha256": "0e1df6cc8127482103a2413d96d4afa5f10f199697538c1fb816bd27b3dacfc6",
+      "status": "local_full_text_read",
+      "verified_on": "2026-11-27",
+      "counted_in_copied_pdf_count": false,
+      "note": "正文及假设已核读：J2000 惯性系，观测器位置/速度按已知量使用，基于轨道动力学联合 bearing-only 关联与 IOD；限伪共面轨道场景，假设目标数已知且不显式处理虚警/漏检。评价以全局假设权重、位置/速度 MAE 为主，不是本项目无星历整景双射口径。"
+    }
+  ]
+}

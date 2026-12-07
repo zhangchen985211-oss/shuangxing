@@ -1,0 +1,32 @@
+{
+  "purpose": "Diagnostic of whether fixed beam truncation causes the N7 dev miss; the registered G0-beam-v1 excludes the true mapping at linear rank 296.",
+  "registered_at": "2026-11-17T23:02:29.513858+08:00",
+  "input_scene": "3f07a7f2ce955a86",
+  "selection": "Reuse the already registered N7/K2 pilot-rank-1 development parent; selected before this run.",
+  "method_id": "g0-beam512-dev-v1",
+  "new_method_reason": "The plan requires a new method version when beam width changes. This diagnostic preserves the prior g0-beam width=128 result as its own version.",
+  "config": "configs/g0_dev_n7_beam512_v1.yaml",
+  "beam_width": 512,
+  "five_point_subsets": 1,
+  "fixed_contract": {
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective": "objective_v1",
+    "max_nfev": 200,
+    "ftol": 1e-10,
+    "xtol": 1e-10,
+    "gtol": 1e-10
+  },
+  "budget": {
+    "wall_time_s": 300,
+    "verify_reserve_s": 10,
+    "max_rss_mib": 2048,
+    "workers": 1,
+    "blas_threads": 1
+  },
+  "confirmation_policy": "candidate_only",
+  "scope": "Development diagnostic only. No calibration or test data are used; a single dev scene cannot validate general performance.",
+  "config_hash": "70f06214562b024c869afae4a1ad6fc0fb51e7159ea53a1094bfa31547c81546",
+  "task_sha256": "0c82b5c92c2126fcd4cab58ccf69d1159e93dfb3acab6b5fcc040f2d60c732ce",
+  "source_hash": "13eb312e8d3583693a1fc1bc60b13da4abf28cde320ab0798f5260c63ae9ea1e"
+}

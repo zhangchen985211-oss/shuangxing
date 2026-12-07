@@ -1,0 +1,32 @@
+{
+  "protocol": "v4-candidate-eval-v1",
+  "role": "train_only_development",
+  "scene_denominator": "full_registered_roster",
+  "f0_threshold": 5.0,
+  "k": 2,
+  "confirmation_policy": "candidate_only",
+  "common_ids": "visible_geometry_intersection_at_all_selected_original_exposures",
+  "historical_view": {"min_expected_e_on_sensor": 20.0, "min_nearest_visible_px": 4.0},
+  "detection": {
+    "max_distance_px": 1.5,
+    "eligible": "status_ok_with_score_at_least_f0_threshold",
+    "order": ["maximum_cardinality", "minimum_exact_squared_distance", "lexicographic_detection_and_truth_ids"]
+  },
+  "track": {
+    "minimum_matched_purity": 0.95,
+    "same_label_required_at_all_selected_frames": true,
+    "conflicting_detection_reference": "ambiguous",
+    "loss_eligible": "truth_labeled_and_front_end_stable"
+  },
+  "empty_common_set": "not_exact",
+  "no_pair_window": "NA_and_not_exact",
+  "required_before_truth_access": "complete_roster_and_frozen_public_inputs_predictions_and_failures_sha256",
+  "invalid_batch": ["integrity_failure", "association_without_admission", "any_confirmation"],
+  "stage_order": ["input_or_time", "front_end", "admission", "solver"],
+  "stage_reason_order": [
+    ["INPUT_INVALID", "NO_COMPLETE_PAIRING", "TIME_OFF_TARGET", "TIME_NOT_ALIGNED"],
+    ["NO_COMPLETE_TRACKS", "MISSING_OBSERVATION", "TRACK_COUNT_MISMATCH"],
+    ["N_UNSUPPORTED"],
+    ["WORKER_ERROR", "WORKER_TIMEOUT", "SOLVER_TIMEOUT", "NO_FEASIBLE_CANDIDATE"]
+  ]
+}

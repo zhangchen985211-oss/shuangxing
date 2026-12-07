@@ -1,0 +1,42 @@
+{
+  "registered_at": "2026-11-18T11:06:04.665877+08:00",
+  "purpose": "First non-pruning numerical TCA queue/coverage/checkpoint-resume diagnostic.",
+  "scope": "Artificial fixture, then same three preselected dev parents; no truth loaded.",
+  "dev_scene_ids": [
+    "061f0a8a68cf59d3",
+    "3f07a7f2ce955a86",
+    "6a5cd909e1b1bc3f"
+  ],
+  "dev_tasks": "tasks/tca_foundations_dev.csv",
+  "dev_task_sha256": "7ffc88f577b2e96acf64079554565be7aa31018437e95d01755df57fe46df5d5",
+  "artificial_input": "runs/artificial_g0_input2/public",
+  "manifest": "runs/20261117_phase1_verified/eval/core_manifest_v1.csv",
+  "first_node_limit": 40,
+  "final_node_limit": 64,
+  "min_halfwidth": 0.25,
+  "soft_max_seconds_per_call": 60.0,
+  "max_nodes_meaning": "Total recorded nodes including parents and leaves; final frontier has 44 cells after 20 splits.",
+  "queue_order": "integer_L_all_then_evaluation_flag_then_depth_then_cell_id",
+  "resume": "Same scene/input/task/source/bound identity; increase node budget from 40 to 64.",
+  "checkpoint": "Node contents hash plus complete 24-root split-tree coverage. Soft deadline between atomic operations, no hard resource runner integration.",
+  "fresh_input_replay": "Re-read public input; rebuild B0/B1 from endpoints and compare exact integer objective/canonical mapping with evaluator bitmask DP.",
+  "pruning": false,
+  "candidate_mapping": null,
+  "proven_count": 0,
+  "confirmed_match": false,
+  "precision_mode": "prototype_float64",
+  "formal_bound_validity_established": false,
+  "source_hash": "826b3810bd569f7aa89c69e70b0206a8a11119fcef53e627e72868f45e688d94",
+  "script_sha256": "c7c8c1b93fb8594bef6d0590a62c1bac31088046a131c450bc68c64bb5323460",
+  "assignment_verifier_sha256": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+  "outputs": [
+    "runs/20261118_tca_coverage/artif",
+    "runs/20261118_tca_coverage/dev"
+  ],
+  "expected_first_frontier_count": 32,
+  "expected_final_frontier_count": 44,
+  "expected_recorded_nodes_per_scene": 64,
+  "expected_replayed_nodes_per_scene": 64,
+  "registration_finalized_before_execution_at": "2026-11-18T11:08:03.961942+08:00",
+  "pre_execution_finalization": "Script CLI/first-frontier checks completed before any audit output exists; solver source unchanged."
+}

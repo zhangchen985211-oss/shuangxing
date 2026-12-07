@@ -1,0 +1,91 @@
+{
+  "registered_at": "2026-11-17T22:50:53.551592+08:00",
+  "purpose": "Development stratified N6/N8 first-parent throughput and numerical reference diagnostic",
+  "selection_source": "runs/20261117_phase1_verified/eval/pilot_selection.csv",
+  "selection_rule": "pilot_rank=1 in the N6/K2 and N8/K2 nominal static strata; source selection fixed before their predictions",
+  "experiments": [
+    {
+      "label": "n6_k2_s1_60",
+      "opaque_id": "f8a01aa862515fda",
+      "stratum": "N6_K2_s2_B100_R800_d480_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "wall_time_s": 60,
+      "verify_reserve_s": 10,
+      "config": "configs/g0_dev_stage2_n6_k2_s1_60.yaml",
+      "config_hash": "7c2d13ba6b7db0d209a2109238c448510b3d63a1b21513bef22e760c4afe45e3",
+      "tasks": "tasks/g0_dev_n6_k2_first_opaque.csv",
+      "task_sha256": "1ad00ad1ffba3c26e8730ccc674fec0df3d7ac51117bb986e76ee14893599723",
+      "run": "runs/20261117_g0_dev_stage2/n6_k2_s1_60"
+    },
+    {
+      "label": "n6_k2_s4_60",
+      "opaque_id": "f8a01aa862515fda",
+      "stratum": "N6_K2_s2_B100_R800_d480_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 4,
+      "wall_time_s": 60,
+      "verify_reserve_s": 10,
+      "config": "configs/g0_dev_stage2_n6_k2_s4_60.yaml",
+      "config_hash": "a4b3ac7e50c42b44640daf5356ea5229ec3487196877ab5e972c83782d3bd301",
+      "tasks": "tasks/g0_dev_n6_k2_first_opaque.csv",
+      "task_sha256": "1ad00ad1ffba3c26e8730ccc674fec0df3d7ac51117bb986e76ee14893599723",
+      "run": "runs/20261117_g0_dev_stage2/n6_k2_s4_60"
+    },
+    {
+      "label": "n8_k2_s1_60",
+      "opaque_id": "7f0e407e66d1b766",
+      "stratum": "N8_K2_s2_B100_R800_d480_static",
+      "method": "g0-beam",
+      "five_point_subsets": 1,
+      "wall_time_s": 60,
+      "verify_reserve_s": 10,
+      "config": "configs/g0_dev_stage2_n8_k2_s1_60.yaml",
+      "config_hash": "1cf1d5cb4388ed1c77ca6642130a9825b4059d72bb1e7318d9ba29dc37738518",
+      "tasks": "tasks/g0_dev_n8_k2_first_opaque.csv",
+      "task_sha256": "455462b6b42688720558be49e196969b7f1f2db0311466f000bbe1e9796cd9c8",
+      "run": "runs/20261117_g0_dev_stage2/n8_k2_s1_60"
+    },
+    {
+      "label": "n8_k2_s4_60",
+      "opaque_id": "7f0e407e66d1b766",
+      "stratum": "N8_K2_s2_B100_R800_d480_static",
+      "method": "g0-beam",
+      "five_point_subsets": 4,
+      "wall_time_s": 60,
+      "verify_reserve_s": 10,
+      "config": "configs/g0_dev_stage2_n8_k2_s4_60.yaml",
+      "config_hash": "bd262ad5d1eb8a2f345c84264eac419b25a731f96240f166c036ed84885c3c8e",
+      "tasks": "tasks/g0_dev_n8_k2_first_opaque.csv",
+      "task_sha256": "455462b6b42688720558be49e196969b7f1f2db0311466f000bbe1e9796cd9c8",
+      "run": "runs/20261117_g0_dev_stage2/n8_k2_s4_60"
+    },
+    {
+      "label": "n6_k2_s1_300",
+      "opaque_id": "f8a01aa862515fda",
+      "stratum": "N6_K2_s2_B100_R800_d480_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "wall_time_s": 300,
+      "verify_reserve_s": 10,
+      "config": "configs/g0_dev_stage2_n6_k2_s1_300.yaml",
+      "config_hash": "f4739f7d1a835be125f38a578c104d202a291de3f870433682375d4112364ce6",
+      "tasks": "tasks/g0_dev_n6_k2_first_opaque.csv",
+      "task_sha256": "1ad00ad1ffba3c26e8730ccc674fec0df3d7ac51117bb986e76ee14893599723",
+      "run": "runs/20261117_g0_dev_stage2/n6_k2_s1_300"
+    }
+  ],
+  "source_hash": "1d2d5fd347b10ee8678b7d65bdca3f5e1f7f68a652b165a97c42bdfd2b3575b1",
+  "fixed": {
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective_version": "objective_v1",
+    "max_nfev": 200,
+    "beam_width": 128,
+    "workers": 1,
+    "blas_threads": 1,
+    "max_rss_mib": 2048,
+    "confirmation_policy": "candidate_only"
+  },
+  "limitations": "Development diagnostics only; the 300 second N6 run has separate timing and is not compared as ordinary-budget performance; no calibration or test runs."
+}

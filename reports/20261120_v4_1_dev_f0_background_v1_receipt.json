@@ -1,0 +1,24 @@
+{
+  "backend_counts": {
+    "cv2_uint8_checked_inverse": 68
+  },
+  "component_total_speed_ratio": 502.03230087634995,
+  "dev_truth_read": false,
+  "end_to_end_budget_validated": false,
+  "exact_frames": 68,
+  "formal_payload_read": false,
+  "frames": 68,
+  "median_frame_s": {
+    "cv2_or_exact_fallback": 0.0029464378021657467,
+    "scipy": 1.4717439846135676
+  },
+  "registration_sha256": "c6c1ae777eb62dcdbcbe32222ff46be40fbe4b6ed3311594eb6662bf464b3b9a",
+  "release_authorized": false,
+  "scoring_authorized": false,
+  "screen": "940525.shuangxing_v41_dev_f0_background_20261120",
+  "status": "DEV_MEDIAN_COMPONENT_EXACT_NO_METHOD_FREEZE",
+  "totals_s": {
+    "cv2_or_exact_fallback": 0.19934534188359976,
+    "scipy": 100.0778006548062
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "20261122_f16_native_wedge_n5_comparison_v1",
+  "method": "f16-artificial-wedge-bound-posthoc-v1",
+  "trial": "n5_first_epoch_queue",
+  "scope": "Post-hoc pairing of interval wedge exclusions with an already frozen artificial N5 first-epoch nested-search trace. No new search, project observation, truth, calibration, or test access.",
+  "parent_search": "runs/20261122_f16_nested_bound_search_n5_v1/n5_first_epoch_queue/worker/draft/search.json",
+  "files": {
+    "configs/f16_bound_search_n5_20261122.json": "4d55f6c4a17dc7476f54fc7d1281b342db7c182fc63d75b699b92ef3d2fbf3f6",
+    "reports/20261122_f16_nested_bound_search_n5_v1_registration.json": "bc4526fc809e87c717b2c68d74e9bd3ec88eae1a1b5e1a562fbae28f3ce2c5b6",
+    "runs/20261122_f16_nested_bound_search_n5_v1/n5_first_epoch_queue/worker/draft/search.json": "8b34fbcddae5ce31502f6c02b90f326ece56744791a4b4c8529d5f38251ab703",
+    "reports/f16_native_wedge_n5_comparison_20261122.py": "ca5ecb05395d7430e0dfb7d4eb2c1d13615526b5b34bb7763e9a9a594fe3eee8",
+    "reports/test_f16_native_wedge_n5_comparison_20261122.py": "7c77e017883296c8c4c2025fdc3016f61b44555d1ba5c08a2f28e9a4d107549e",
+    "reports/f16_bound_search_n5_contract_20261122.py": "ab4f6968eea393c875c13b188f8d46c0c75369d6c6d60c8a54ad3c4020abbbf8",
+    "reports/f16_bound_search_n5_replay_20261122.py": "84543ac30eb99d89b72cc7c51e43b04bd7e19a9356d39d35c66e5f2a477c8b5f",
+    "reports/f16_bound_matching_n5_20261122.py": "7c2a6d14aec20270888cbc0cf80025cb8d0a31dbe1a3f8d49b0064c48113ef36",
+    "reports/f16_wedge_bracket_20261121.py": "23216b4dd3f9c6b7082c7d4f57460c2b9e290c980f9be940c9eeca9f4e94a366",
+    "reports/f16_exact_wedge_cell_20261121.py": "c129f890ef691af51fb00e20357584cbe8b201f79cb5c325cf79bbe8666394f6",
+    "reports/f16_bound_search_contract_20261121.py": "1c66b7311daa340b1768a992a92fd4dbf0fdd007d0ac3f98434e35b1b6fa0887",
+    "reports/f16_bound_search_replay_20261121.py": "3f459bf4c5e8e4f340568c7ca624a82199dfb7289d94c1594705202d382a6165",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/evaluation/f16_coverage_replay.py": "cc81ca21c8745e5dcde7f16bd2c7e7dc169428cf5adba4e2558b45596a932aa4",
+    "runs/20261121_f16_original_wedge_v2/public/cases.jsonl": "6aee71ee87e88b103c39a07eaa08fdc0f7c0f44282bcd85bfc71687bd47957a9",
+    "reports/run_f16_native_wedge_n5_comparison_20261122_screen.sh": "4e103b2c9f12dc506caf5df55c14c5bb9855ae2f2b754a0cd524c14cdc7b5309"
+  },
+  "acceptance": {
+    "probe_count": 65,
+    "wedge_supported_probe_count": 30,
+    "wedge_disjoint_edge_decisions": 179,
+    "new_edge_exclusions": 0,
+    "matching_upper_improved_probes": 0,
+    "center_witness_conflicts": 0,
+    "formal_reference_admitted": false
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "artifact_sha256": {
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v2/configs/freeze.json": "234f01498ff96975023d42ef414afa81ccdc6d28b4509bd6d38e1e426e1b3da5",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/reports/preflight/archive_list.txt": "9df19ff3c9c8544019ee33e8447d817954dd22b0fb49e922b21ab4365ce94da5",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/reports/session_consumption_manifest_20261117.csv": "bc8993161f3de4a3c4f0bbdc5640202db6d300eb3f6a5e70a57c60cec9ef0084",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/audit_v3_source_receipt.py": "8c5ec5b5ab6b9cf2553647d7f177a9dad4133d241cea8013543ce4601cb7a81d",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/TwinSatAssoc_arxiv_source_v0.1.zip": "12c5f18bc2c18e682ee50331f2469c1b2315f25ee5e197a203894ae322397e93",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_Threejs\u793a\u610f\u56fe\u8865\u5145\u5305.zip": "fcdebe83e4dbfa296873d07424d1da3c1c3d512376f37676442e2b13a54bc69a",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip": "e2ab1576a801360ed42f7c9f42ee6dfe2793d8f46374845fdfad98c2727d2ddc"
+  },
+  "date": "2026-11-21",
+  "dependency_versions_from_freeze": {
+    "numpy": "2.3.5",
+    "python": "3.12.14"
+  },
+  "entries": [
+    {
+      "candidates": [],
+      "expected_sha256": "f1757d58a9caba9b122bb0f2995267cb2c09092c838ee11b6a3ab343de93703e",
+      "file": "scenegen.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "40d24a7d97812962f40e6ecd167780c0b7fa76ba4ff1490bd4f6b166c9093949",
+      "file": "certifier.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "62498700e029b95380d069d912a49e433e8f0c8751f4b9ad3ecd2eb89329da23",
+      "file": "exporter.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "003cce28bc30b3ca43bbca8a28120e24890154ce208d20a44cdf673b19fb93c2",
+      "file": "core3.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "404e672a7ffaf96fd2f4075f822a908ec931163a8175a1f7f1abefafc4f5366f",
+      "file": "parallel_export.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "4e8db841ff3db27284ffb35f40cb21bb8e625000b3f83bb81a45f26457fed13c",
+      "file": "make_splits.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "3eaed9bbbc8c3ea5a64725da07183ab80f7e28b50192f785aa4691eedc4292ba",
+      "file": "export_h0.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "dcde725c1374f37e8be6bbc5e623259ba4a193f2b3e388dbcdc59a04a87a825f",
+      "file": "export_v3_split.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "6198b29add1c021dbe74d5d45b86203e232dbf963f2aec70f01c0d879752f705",
+      "file": "export_degraded.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "a81cd445f2adb84193ace46e4212aaf61c19408221674dff1b64f665f845c094",
+      "file": "export_m1.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "a7ab26c6721e37f4de6b96adf7a38f2eed033c1826636bbf8a35990b3af73a56",
+      "file": "degrade.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "6effd923f07de89ea39aad3208774ae62116f1d4922c2b2352c7d0519751816f",
+      "file": "degraded_certify.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "770d5fbe1718323bea8416489f78c8ecbe117fb1fe70cc31d2d610433331eb5d",
+      "file": "add_target_labels.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "35d8a303c95681db33acff10410858cb4f100bfa8dc00bcffdad0554b07bd83d",
+      "file": "add_evidence_level.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "aefce87069afc860ac7654c25111d0eae93f0276cd6ecac5a19c96a8802d2f53",
+      "file": "check_splits.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "28d80cefac5b9889ea27bb8c644a8dd6a9ab19d7958b024f9e4236ce1c25ceee",
+      "file": "check_u0.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "f4254d340fa00af87039ed69aab5a21cefef26150c9958b5de4ba2a47229057f",
+      "file": "validate_v3.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "2f3a91f20c41ae30138c010b222c0bcfb87a86c0107cc96412ad17cefdbb8d7a",
+      "file": "regress_bitexact.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "5c6a26ae83c7418311ffaa82f0dfa4ca79eb1ef46a495b2cb867577291e0cfd0",
+      "file": "run_gates.py",
+      "table": "source_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "1a5190595f394bdf1cea4346af56b06a625207496e509d93d169985d1d84a8ad",
+      "file": "recert2.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "b4eb8d1bddaec38b9ee6faa1cc26aedcdb66eb4a29cbb348cf56bf251dd3bc1a",
+      "file": "repair_counters.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "524842aa673df4d145bcb4276a902d1ccfea26c69f74a7c79025d889b3075c21",
+      "file": "fix_notes.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [
+        {
+          "basename": "validate.py",
+          "location": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py",
+          "matches": false,
+          "sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4"
+        },
+        {
+          "basename": "validate.py",
+          "location": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py",
+          "matches": false,
+          "sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4"
+        },
+        {
+          "basename": "validate.py",
+          "location": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip::\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py",
+          "matches": false,
+          "sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4"
+        }
+      ],
+      "expected_sha256": "b253310bae3d7544b07d2c9f64597feb369864cb7fd69dabcf2307a4dcdda8ec",
+      "file": "validate.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "80f3a3c333c3eb2002208a705dbc02a2567709ddfc82dae0091f57de5205c616",
+      "file": "recert_h0.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "a0667574ea7763a204cdab6cd423dd5e003167fdfc9a393b684e4206cd393694",
+      "file": "sync_cert_fields.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    },
+    {
+      "candidates": [],
+      "expected_sha256": "770d5fbe1718323bea8416489f78c8ecbe117fb1fe70cc31d2d610433331eb5d",
+      "file": "add_target_labels.py",
+      "table": "label_repair_sha256",
+      "verified": false
+    }
+  ],
+  "loose_roots": [
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v2",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v3",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/reports/reproducibility",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848"
+  ],
+  "main_calibration_nominal": {
+    "check": {
+      "rows": 958,
+      "unique_parent_scenes": 958,
+      "usage_status": {
+        "unknown": 958
+      }
+    },
+    "select": {
+      "rows": 1053,
+      "unique_parent_scenes": 1053,
+      "usage_status": {
+        "unknown": 1053
+      }
+    }
+  },
+  "prior_tar_index_matching_names_not_verified_from_tar": [
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py"
+  ],
+  "release_authorized": false,
+  "requested_from_data_owner": [
+    "matching proto source snapshot and license",
+    "locked dependencies",
+    "generation, certification, label repair and export commands",
+    "parent seed lineage and historical access evidence"
+  ],
+  "role_upgrade_performed": false,
+  "scope": "local_source_and_history_metadata_intake_only",
+  "source_entries": 26,
+  "source_unique_basenames": 25,
+  "status": "SOURCE_CHAIN_NOT_RECOVERED",
+  "v3_history_rows": 17200,
+  "v3_usage_status": {
+    "unknown": 17200
+  },
+  "verified_entries": 0,
+  "zip_sources": [
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/TwinSatAssoc_arxiv_source_v0.1.zip",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_Threejs\u793a\u610f\u56fe\u8865\u5145\u5305.zip",
+    "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip"
+  ]
+}

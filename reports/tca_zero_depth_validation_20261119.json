@@ -1,0 +1,71 @@
+{
+  "schema_version": "tca-zero-depth-validation-v1",
+  "recorded_at": "2026-11-19T00:07:02.347608+08:00",
+  "status": "synthetic_queue_integrity_passed_no_global_gap_gain",
+  "run_id": "20261118_tca_zero_depth_v1",
+  "scope": "One artificial fixture, 72 search operations per session, exact replay outside the search budget. Queue integrity and resume determinism only; no end-to-end time or dev generalization claim.",
+  "registration": "reports/20261118_tca_zero_depth_v1_registration.json",
+  "registration_sha256": "78a2d0b697b1c39d13c53cdbe4d72517bfaacf3c12c5c48960179d1689cd389c",
+  "source_hash": "f61341a623562b568577eceea7f8df0d808c658a3051dc6b1ab740843f608693",
+  "solver_source_hash": "64ca1d8daa1c9933ec387a32631c80c572823f6de30929a3d87a1e0c8a64bb55",
+  "test_source_hash": "dddacdc08fd9d5026b207d89d1392c9674b2a49289b81f7fde2f654955bf4573",
+  "public_input": "runs/artificial_g0_input2/public/solver_input/artificial_permuted.jsonl",
+  "public_input_sha256": "42ccab81758b6c10ed8fffb6d2460bad54830c7be8c883cd35e8b4fc4572abb6",
+  "audit": "runs/20261118_tca_zero_depth_v1/audit.json",
+  "audit_sha256": "3c1e6b34e8d8cc347cf485f5ca922344e7bef6150abc774b725a8675b79732ff",
+  "run_meta": "runs/20261118_tca_zero_depth_v1/run_meta.json",
+  "run_meta_sha256": "2a56de3509c02f8f881927441dec30da8043f097679f0848a11075cbe63b4598",
+  "audit_log": "runs/logs/20261119_tca_zero_depth_audit.log",
+  "audit_log_sha256": "373c9a7ae98781a170b5d5149f067cd3e08758b201e4c3c8786b6d8eeedf49b1",
+  "source_archive": "reports/reproducibility/20261118_tca_zero_depth_v1.tar.gz",
+  "source_archive_sha256": "78e9f51c774dccd53ca2ca2c8ba6f3d1171aeef5be11713f78db5a3fe4754e6a",
+  "source_archive_registered_files_and_evidence_hash_verified": true,
+  "tests": {
+    "status": "passed",
+    "passed": 707,
+    "new_tests": 12,
+    "elapsed_seconds": 27.31,
+    "log": "runs/logs/20261119_tca_zero_depth_full_tests.log",
+    "log_sha256": "85a0a1ee8bc30c65bade944348bc133305557c43f560de767c7756ddcf84e033"
+  },
+  "comparison": {
+    "baseline_vs_depth_probe_trace_differs": true,
+    "baseline_selected_depth_sum": 32,
+    "depth_probe_selected_depth_sum": 41,
+    "baseline_probe_selections": 0,
+    "depth_probe_selections": 2,
+    "baseline_exact_competition_lower_integer": 0,
+    "depth_probe_exact_competition_lower_integer": 0,
+    "baseline_exact_gap_lower": {
+      "numerator": "-1494166246964570289399838725615281",
+      "denominator": "6277101735386680763835789423207666416102355444464034512896"
+    },
+    "depth_probe_exact_gap_lower": {
+      "numerator": "-1494166246964570289399838725615281",
+      "denominator": "6277101735386680763835789423207666416102355444464034512896"
+    },
+    "positive_exact_gap_with_depth_probe": false
+  },
+  "coverage": {
+    "registered_roots_per_tree": 24,
+    "trees": 8,
+    "nodes": 320,
+    "exact_frontier_leaves": 160,
+    "uninterrupted_and_resumed_match": true
+  },
+  "association_solver_runs": 4,
+  "search_entry_calls_including_resume": 6,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "usage_ledger": "reports/usage_events_20261117.jsonl",
+  "usage_ledger_sha256_at_acceptance": "f3d4a781c2fd8527bd73be68e05d7ae1876c037a7ad701b90700b60956f15846",
+  "usage_events_added": 8,
+  "pruning": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "interval_certified": false,
+  "expand_this_variant_to_dev": false,
+  "pilot32_started": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

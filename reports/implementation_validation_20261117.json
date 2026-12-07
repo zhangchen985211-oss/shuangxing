@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-11-18T00:09:37.753374+08:00",
+  "tests": {
+    "passed": 140,
+    "command": "python -m pytest dualstar_assoc/tests",
+    "status": "passed"
+  },
+  "full_data_audit": "passed",
+  "data_files_hashed": 34400,
+  "public_scenes_scanned": 17200,
+  "repeat_manifest_and_public_hashes_equal": true,
+  "opaque_tasks_match_verified_audit": true,
+  "dev_runs_validated": 24,
+  "dev_result_rows": 24,
+  "distinct_dev_parents": 11,
+  "all_prediction_score_result_hashes_verified": true,
+  "candidate_replays_passed": 24,
+  "screen_session": "shuangxing",
+  "current_solver_source_hash": "a5f37bf964708f6feb97b220fccae351d35614d95c1541508532df9febe3a40a",
+  "pip_check": "passed",
+  "status": "g0_development_and_p3_baseline_prototypes_validated_not_method_frozen",
+  "remaining": "Freeze G0 candidate strategy only after deciding how to handle beam truncation and zero-motion; implement Epoch-vote/F16/M0/TCA; calibration/test remain untouched.",
+  "comparative_report": "reports/g0_dev_full_comparison_20261117_final/validation.json",
+  "session_consumption_manifest": "reports/session_consumption_manifest_20261117.csv",
+  "p3_tests_passed": 155,
+  "p3_snapshot": "reports/reproducibility/20261118_p3_implementation/manifest.json",
+  "epoch_vote_artificial": {
+    "run": "runs/epoch_vote_artificial_v2",
+    "score": "runs/epoch_vote_artificial_v2/eval/summary.json",
+    "candidate_correct_edges": 3,
+    "candidate_total_edges": 5,
+    "confirmation_policy": "candidate_only"
+  },
+  "f16_status": "fixed_pose_witness_primitive_only"
+}

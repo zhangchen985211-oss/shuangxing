@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "双星光点轨迹关联 · 认证标签",
+  "description": "标签由一个实现（proto/certifier.py）穷举全部错误置换后给出。cert_status=certified 才可用于唯一性结论；inconclusive 只能报搜索覆盖。四态对应项目背景：phys_certified_unique / lin_certified_unique / ambiguous 属可判定，underdetermined 属'无法判定'，true_failed 属'搜索未完成'，null_h0_supported 属'确认未匹配'（零重叠场景，穷举后确认没有任何可采纳配对）。",
+  "type": "object",
+  "required": [
+    "cert_status",
+    "cert_verdict",
+    "cert_claim"
+  ],
+  "properties": {
+    "cert_status": {
+      "type": "string",
+      "enum": [
+        "certified",
+        "inconclusive"
+      ],
+      "description": "certified 才计入唯一性分母"
+    },
+    "cert_verdict": {
+      "type": "string",
+      "enum": [
+        "phys_certified_unique",
+        "lin_certified_unique",
+        "ambiguous",
+        "underdetermined",
+        "true_failed",
+        "null_h0_supported",
+        "partial_unique",
+        "partial_ambiguous",
+        "degraded_unique",
+        "degraded_ambiguous",
+        "underdetermined_coverage",
+        "degraded_infeasible"
+      ],
+      "description": "十二个取值，分属三个假设空间，不能混算。【置换空间·核心与偏移格】phys/lin_certified_unique=存在唯一可容许解释；ambiguous=多种解释同样可容许；underdetermined=方程不足，任何置换都能精确拟合；true_failed=观测足够但真假设未通过拟合门；null_h0_supported=零重叠场景，全部置换精化后均被拒，确认无配对。【注入空间·部分重叠格】partial_unique / partial_ambiguous / partial_infeasible（后者未在本库出现）。【注入空间·前端退化格】degraded_unique / degraded_ambiguous / underdetermined_coverage（共有航迹太少，覆盖不足，不是歧义也不是不可辨识）/ degraded_infeasible（注入空间超过可穷举预算）。2026-11-09 前本 enum 只列了前六个，照它校验会把 434 个真实场景判非法。"
+    },
+    "cert_claim": {
+      "type": "string",
+      "enum": [
+        "physical_reference_unique",
+        "linear_exhaustive_unique",
+        "exact_ambiguous",
+        "no_pairing_supported",
+        "inconclusive",
+        "injection_exhaustive_unique"
+      ],
+      "description": "唯一性结论的强度来源。injection_exhaustive_unique 与 physical_reference_unique 的区别是假设空间不同：前者在注入空间（允许部分匹配）里穷举，后者在置换空间里穷举。两者不能相加减。"
+    },
+    "cert_model": {
+      "type": "string",
+      "enum": [
+        "physical_essential",
+        "linear_relaxation",
+        "partial_injection"
+      ],
+      "description": "判定所用的模型标识。physical_essential=用物理本质矩阵残差精化后判定；linear_relaxation=只用到线性层（因此强度更弱）；partial_injection=在注入空间里判定。"
+    },
+    "cert_scope": {
+      "type": "string",
+      "enum": [
+        "complete_permutation",
+        "partial_injection",
+        "injection_space"
+      ],
+      "description": "穷举/采样范围。complete_permutation=穷举全部 N! 置换；partial_injection=穷举部分重叠注入；injection_space=穷举轨迹级退化后的全部注入。三个 scope 的全空间大小公式不同，判'是否已穷举'必须按 scope 分别算。"
+    },
+    "cert_hypotheses_examined": {
+      "type": "integer",
+      "description": "实际检查的竞争置换数；0 表示提前 return（欠定或真假设失败）"
+    },
+    "cert_competing": {
+      "type": "integer",
+      "description": "通过线性筛进入精化的竞争者数；-1 表示未做竞争搜索"
+    },
+    "cert_true_passed": {
+      "type": "boolean",
+      "description": "真假设是否通过拟合门"
+    },
+    "cert_m_lin": {
+      "type": "integer",
+      "description": "线性方程数 m=N*K"
+    },
+    "cert_nullity": {
+      "type": "integer",
+      "description": "按噪声尺度计的设计矩阵零空间维数；>=2 即欠定"
+    },
+    "cert_true_fit": {
+      "type": "number",
+      "description": "真假设残差，归一化为 sigma"
+    },
+    "cert_best_competitor_fit": {
+      "type": "number",
+      "description": "最优竞争置换残差，归一化为 sigma；nan 表示无竞争者过筛"
+    },
+    "cert_notes": {
+      "type": "string",
+      "description": "自由文本备注"
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "dev",
+        "calibration",
+        "test_id",
+        "test_ood",
+        "challenge",
+        "pressure"
+      ],
+      "x-stored-in": "manifest.csv",
+      "description": "该样本所属划分；阈值只能在 calibration 上定。只存在于 manifest.csv，不在 npz 内。"
+    },
+    "scene_family": {
+      "type": "string",
+      "x-stored-in": "manifest.csv",
+      "description": "场景族（见 configs/family_coverage.yaml）。只存在于 manifest.csv，不在 npz 内。压力族的完整清单：pose_drift / partial_overlap / timing_error / spatial_degeneracy / null_correspondence / degraded_detection / continuous_motion —— 这七族绝不能进核心分母。"
+    },
+    "reference_state": {
+      "type": "string",
+      "enum": [
+        "certain_match",
+        "candidate_match",
+        "confirmed_unmatched",
+        "undetermined"
+      ],
+      "description": "场景级四态结论，是 cert_verdict 的纯函数：phys/lin/partial_certified_unique -> certain_match；ambiguous/partial_ambiguous -> candidate_match；underdetermined/true_failed/partial_infeasible -> undetermined。注意 confirmed_unmatched 在本字段上恒为 0：该态是逐目标性质（见 label_state_a/b），一个场景里只要还有别的目标可判，场景本身就不是'未匹配'。G6 已造出 200 个 n_a != n_b 的场景，逐目标的 confirmed_unmatched 由 label_state_a/b 承载。"
+    },
+    "label_state_a": {
+      "type": "array",
+      "description": "A 侧逐目标的四态，长度 n_a。与 label_state_b 用同一套取值。唯一类 verdict 下：共有目标 certain_match、单侧独有目标 confirmed_unmatched；歧义类下：共有目标 candidate_match；其余 verdict 下全部 undetermined。"
+    },
+    "label_state_b": {
+      "type": "array",
+      "description": "B 侧逐目标的四态，长度 n_b（与 label_state_a 同义）。"
+    },
+    "label_match_b": {
+      "type": "array",
+      "description": "A 逐目标应输出的对应答案（不是真值），长度 n_a。>=0 为 B 的行号，仅 certain_match 才写；MATCH_NONE=-1 表示确认 B 中无对应（只有穷举搜索才可能写出）；MATCH_UNKNOWN=-2 表示未确立，包括 candidate_match / undetermined。-1 与 -2 必须分开，否则'确认没有'与'判不了'会被混成一件事。真值另见 label_true_target_a/b。"
+    },
+    "label_ambiguity_a": {
+      "type": "array",
+      "description": "A 逐目标的歧义类型标注，长度 n_a。"
+    },
+    "label_unmatched_reason_a": {
+      "type": "array",
+      "description": "A 逐目标无对应的原因，长度 n_a；非空值目前只有 not_in_other_view。"
+    },
+    "label_observability_a": {
+      "type": "array",
+      "description": "A 逐目标可观测性位掩码，形状 (K, n_a)，等于 quality_flags_a 再或上 0x10 F_NOT_IN_B。"
+    },
+    "label_true_target_a": {
+      "type": "array",
+      "description": "A 各行对应的物理目标编号（真值），长度 n_a。"
+    },
+    "label_true_target_b": {
+      "type": "array",
+      "description": "B 各行对应的物理目标编号（真值），长度 n_b。"
+    }
+  }
+}

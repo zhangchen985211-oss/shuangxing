@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "双星光点轨迹关联 · 观测样本 (one scene/window)",
+  "description": "一个样本 = 一个完整双星观测窗口。va/ub 是 (K, n, 3) 单位视线方向，第 k 个历元第 i 行与 ub 的同一下标指同一物理目标（行号恒等即正确对应，无需 perm_gt）。全部 *_gt 字段是生成真值，不得作为算法输入。",
+  "type": "object",
+  "required": [
+    "va",
+    "ub",
+    "R_k_gt",
+    "b_k_gt",
+    "N",
+    "K",
+    "sig_as",
+    "sig_rad",
+    "B_km",
+    "R_km",
+    "geom",
+    "window_s",
+    "frame_interval_s"
+  ],
+  "properties": {
+    "va": {
+      "type": "array",
+      "description": "A 相机系单位视线方向 (K, n, 3)，float64，行已归一化"
+    },
+    "ub": {
+      "type": "array",
+      "description": "B 相机系单位视线方向 (K, n, 3)，下标与 va 对齐"
+    },
+    "R_k_gt": {
+      "type": "array",
+      "description": "逐历元 A->B 相对旋转 (K,3,3)，正交，det=+1"
+    },
+    "b_k_gt": {
+      "type": "array",
+      "description": "逐历元基线矢量在 A 系 (K,3)，单位 km；尺度不可观测，只有方向有物理意义"
+    },
+    "baseline_km_gt": {
+      "type": "array",
+      "description": "逐历元基线长度 (K,)"
+    },
+    "X_k_gt": {
+      "type": "array",
+      "description": "逐历元目标位置在 A 系 (K,n,3)，km"
+    },
+    "depth_a_gt": {
+      "type": "array",
+      "description": "(K,n) 沿 A 视线深度，km"
+    },
+    "depth_b_gt": {
+      "type": "array",
+      "description": "(K,n) 沿 B 视线深度，km"
+    },
+    "N": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9,
+      "description": "共同可见目标数（核心集 N_joint<=9）。零重叠格 N=0；那些场景每侧仍各有 n_a/n_b 个目标，只是没有共有目标。"
+    },
+    "K": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "历元数"
+    },
+    "sig_as": {
+      "type": "number",
+      "description": "单轴测角误差 1-sigma，arcsec"
+    },
+    "sig_rad": {
+      "type": "number",
+      "description": "同上的弧度值"
+    },
+    "B_km": {
+      "type": "number",
+      "description": "名义基线长度，km"
+    },
+    "R_km": {
+      "type": "number",
+      "description": "名义目标距离，km"
+    },
+    "fov_half_deg": {
+      "type": "number",
+      "description": "单相机半视场角，度"
+    },
+    "geom": {
+      "type": "string",
+      "enum": [
+        "static",
+        "smooth",
+        "free",
+        "m1"
+      ],
+      "description": "几何模型：static 窗口内 (R,b) 恒定；smooth/free 由 pose_change_deg / baseline_drift_frac 参数指定漂移量；m1 由 omega_gt / v_b_gt 按常速模型逐历元解析生成（v2.5 新增，见 proto/export_m1.py）。"
+    },
+    "los_displacement_endpoint_arcsec": {
+      "type": "number",
+      "description": "窗口内目标视线首末角位移，arcsec"
+    },
+    "los_path_length_arcsec": {
+      "type": "number",
+      "description": "窗口内视线累计角路径，arcsec"
+    },
+    "los_displacement_over_sigma": {
+      "type": "number",
+      "description": "上一项 / sig_as，无量纲"
+    },
+    "los_angular_rate_arcsec_per_s": {
+      "type": "number",
+      "description": "视线角速率，arcsec/s"
+    },
+    "relative_pose_change_truth": {
+      "type": "number",
+      "description": "窗口内 A->B 相对旋转总转角，度（已记录的实际值）"
+    },
+    "baseline_drift_frac_truth": {
+      "type": "number",
+      "description": "窗口内基线长度相对漂移（已记录的实际值）"
+    },
+    "window_s": {
+      "type": "number",
+      "description": "观测窗口时长，秒"
+    },
+    "frame_interval_s": {
+      "type": "number",
+      "description": "相邻历元间隔，秒"
+    },
+    "los_per_target_arcsec": {
+      "type": "array",
+      "description": "逐目标视线位移 (n,)，arcsec"
+    },
+    "bearing_cov_a": {
+      "type": "array",
+      "description": "(K,n,3,3) 单条视线一阶协方差 sig_rad^2*(I-vv^T)，是生成器所加各向同性噪声的精确二阶矩而非建模选择"
+    },
+    "bearing_cov_b": {
+      "type": "array",
+      "description": "(K,n,3,3) 同上，B 相机"
+    },
+    "ang_rate_a": {
+      "type": "array",
+      "description": "(K,n) 视线角速率 rad/s，中心差分；K=1 时置 0 并打 F_NO_PAIR"
+    },
+    "ang_rate_b": {
+      "type": "array",
+      "description": "(K,n) 同上，B 相机"
+    },
+    "quality_flags_a": {
+      "type": "array",
+      "description": "(K,n) int64 位标记：0x1 F_NEAR_EDGE（张角>0.9*fov）、0x2 F_SUB_SIGMA（窗口内位移<sigma）、0x4 F_NO_PAIR（K=1）、0x8 F_BEYOND_FOV（张角>fov）"
+    },
+    "quality_flags_b": {
+      "type": "array",
+      "description": "(K,n) 同上，B 相机"
+    },
+    "tracklet_local_a": {
+      "type": "array",
+      "description": "(n,) 轨迹在本场景内的局部编号"
+    },
+    "tracklet_local_b": {
+      "type": "array",
+      "description": "(n,) 同上，B 相机"
+    },
+    "reported_exposure_offset_s": {
+      "type": "number",
+      "description": "配置的 A/B 曝光偏移 dt（秒）。相机 B 在第 k 历元观测的是ts[k]+dt 时刻的目标，A 仍为 ts[k]。全部产出于 G3 之前的场景该值为 0.0，这是真话：它们的 A/B 确实同时刻观测。"
+    },
+    "offset_displacement_arcsec": {
+      "type": "number",
+      "description": "偏移期间同一目标视线实际转过的角度（角秒），由真值轨迹重算，不是由 dt 乘配置档位估出来的。dt=0 时为 0.0。"
+    },
+    "offset_displacement_over_sigma": {
+      "type": "number",
+      "description": "上一项按 sigma 归一化。方案 3.6 的参考分档：<=25 nominal 核心、25-50 同步边界、>50 同步压力（原文注明是参考量级不是物理定理）。超过约 3 时真假设开始不通过拟合门，判 true_failed 是预期现象。"
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "random",
+        "collinear"
+      ],
+      "description": "目标布置方式。random（默认）在视场锥内均匀抽样；collinear 把目标排在同一条大圆弧上且等距，使线性设计矩阵结构性降秩。全部产出于 v2.3 之前的场景该值为 random，这是真话：它们没有施加任何布置约束。"
+    },
+    "collinear_sep_as": {
+      "type": "number",
+      "description": "layout=collinear 时相邻目标的角间距（角秒）；random 时为 0.0，因为该概念不适用。注意：角度共线本身不足以降秩，必须同时等深（本族 depth_jitter=0），否则实测 nullity 会掉到 0~1，与随机布置无法区分。校验器 C2b 直接检查等深。"
+    },
+    "boresight_world": {
+      "type": "array",
+      "description": "(3,) 光轴在世界系的单位向量。目标放置时都在以它为轴、半角 fov_half_deg 的锥内抽样。不落盘它就无法校验'每个方向到光轴的夹角 <= fov'——而这条判据不能用'两两张角 <= fov'代替：实测 epoch-0 最大两两张角可达 16.48 deg 而 fov_half_deg 只有 10.0。"
+    },
+    "boresight_a_body": {
+      "type": "array",
+      "description": "(K,3) 光轴在 A 相机系的表达。A 的姿态取单位阵，故恒等于 boresight_world；保留独立字段是为了让校验器能断言这条恒等关系，而不是靠读者记得 A 系就是世界系。"
+    },
+    "boresight_b_body": {
+      "type": "array",
+      "description": "(K,3) 光轴在 B 相机系的表达，逐历元等于 R_k_gt @ boresight_world。两相机光轴不同，画图或做角度统计时不能当同一个轴。"
+    },
+    "n_a": {
+      "type": "integer",
+      "description": "A 侧轨迹条数。核心格与偏移格没有此字段，那里 n_a == n_b == N；部分重叠、零重叠、退化格有。"
+    },
+    "n_b": {
+      "type": "integer",
+      "description": "B 侧轨迹条数，同上。"
+    },
+    "n_common": {
+      "type": "integer",
+      "description": "两侧共有的物理目标数。零重叠格为 0，部分重叠格小于 min(n_a,n_b)。"
+    },
+    "is_partial": {
+      "type": "boolean",
+      "description": "是否属于部分重叠格。等价于 n_a != n_b，单独存一份是为了让下游能直接过滤而不必两两比较。"
+    },
+    "a_to_target": {
+      "type": "array",
+      "description": "(n_a,) int64，A 各航迹对应的物理目标编号；-1 表示该航迹是前端虚警（不对应任何物理目标）。退化格的 true_rows 依赖它，任何按目标 ID 建索引的代码都必须先过滤掉 -1：numpy 里 a_to[-1] 会静默取到最后一个目标，本项目已因此产生过三个真 bug。"
+    },
+    "b_to_target": {
+      "type": "array",
+      "description": "(n_b,) int64，B 各航迹对应的物理目标编号，-1 含义同上。"
+    },
+    "true_rows": {
+      "type": "array",
+      "description": "(n_a,) int64，退化格里 A 行 -> B 行的正确对应，-1 表示该 A 航迹没有对端。这是退化格唯一能拿到正确对应关系的方法（那些格的布局不是'共有目标占前 n_common 行'，行号恒等在它们身上不成立）。"
+    },
+    "evidence_level": {
+      "type": "string",
+      "description": "把 cert_verdict + cert_claim + cert_scope + 穷举是否完整，折叠成九个等级之一。⚠ 该字段的 numpy dtype 在每个场景里不同（实测七种：<U15 到 <U25，最长取值 25 字符），因为 np.savez 按实际字符数定宽。按定宽 unicode 读并做等值比较会踩截断：一律用 str(z['evidence_level']) 或 .item() 转成 Python 字符串再比。"
+    },
+    "degrade_model": {
+      "type": "string",
+      "description": "'track' = 该场景经过前端退化（按轨迹丢点 + 虚警注入）；'none' = 未经退化。用于区分格族，也是 cell_id 后缀的派生依据。"
+    },
+    "p_d": {
+      "type": "number",
+      "description": "轨迹级检出率。未经退化的场景为 1.0，是真话：它们确实没有丢任何轨迹。"
+    },
+    "lambda_fa": {
+      "type": "number",
+      "description": "每相机每窗口的虚警条数（泊松均值），未退化为 0.0。"
+    },
+    "p_swap": {
+      "type": "number",
+      "description": "轨迹串号概率，未退化为 0.0。注意：在纯方位表述下这个量对求解器不可观测（它收到的是无标号集合），本字段记录的是生成侧实际施加的值，不代表任务难度增加了。"
+    },
+    "deg_kept_a": {
+      "type": "array",
+      "description": "(len_kept_a,) int64，被保留的 A 轨迹在去退化前的原始下标。不变式：n_a == len(deg_kept_a) + deg_n_fa_a（实测 200 场景 0 违例）。"
+    },
+    "deg_kept_b": {
+      "type": "array",
+      "description": "同上，B 侧。"
+    },
+    "deg_n_fa_a": {
+      "type": "integer",
+      "description": "A 侧注入的虚警条数。"
+    },
+    "deg_n_fa_b": {
+      "type": "integer",
+      "description": "B 侧注入的虚警条数。"
+    },
+    "va_clean": {
+      "type": "array",
+      "description": "(K, n_kept_a, 3) 退化前的 A 观测，仅供校验器重建干净射线用，不得作为算法输入。没有它任何独立校验器都无法重建 B 侧干净射线，从而无法把'几何错'与'噪声异常'分开。"
+    },
+    "ub_clean": {
+      "type": "array",
+      "description": "(K, n_kept_b, 3) 退化前的 B 观测，注意事项同上。"
+    },
+    "Xb_k_gt": {
+      "type": "array",
+      "description": "(K, n_targets, 3) B 侧观测时刻的目标位置。曝光偏移格（dt>0）里B 看到的是 ts+dt 时刻的位置，与 X_k_gt 不同；dt=0 时两者逐位相同。缺了它，校验器只能用 X_k_gt 重建 B 干净射线，对 dt>0 必然出现最多 50 sigma 的偏差，把物理正确的数据误报成噪声异常（本项目真踩过：一次报 2507 个 failed）。"
+    },
+    "motion_model": {
+      "type": "string",
+      "enum": [
+        "none",
+        "constant_rate"
+      ],
+      "description": "相对运动模型。'constant_rate' 表示 R(t)=expm((t-t0)[w]_x) R0、b(t)=B_km*unit(b0_hat+(t-t0)v_b) 解析生成；其余场景为 'none'，并且此时 omega_gt/v_b_gt 是零向量——这是真话而非占位符。"
+    },
+    "omega_gt": {
+      "type": "array",
+      "description": "(3,) 相对角速度真值，rad/s，A 系。积分检验见校验器 C2d：Rodrigues 逐历元积分后必须与 R_k_gt 逐元素相等（<=1e-9）。注意它是角速度矢量而不是转角，窗口内总转角约 |w|*window_s。"
+    },
+    "v_b_gt": {
+      "type": "array",
+      "description": "(3,) 基线方向漂移速度真值，1/s（不是 km/s）。b0_hat 的尺度未记录，所以基线幅度只能由 baseline_km_gt 钉住，C2d 只比较方向。"
+    }
+  }
+}

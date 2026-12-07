@@ -1,0 +1,92 @@
+{
+  "created_at_shanghai": "2026-12-07T10:17:21.843163+08:00",
+  "source_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing",
+  "package_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/双星视觉目标匹配方案",
+  "bundle_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/双星视觉目标匹配方案/扩展数据集/论文修订支撑_20261207",
+  "mode": "copy-only; source files preserved",
+  "files": [
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score.json",
+      "bytes": 21978,
+      "source_mtime_ns": 1796409133789516843,
+      "sha256": "92a4cb8313d8070e576dbded46a2997851eef8198f5fb82da70f517a16a28928",
+      "destination_sha256": "92a4cb8313d8070e576dbded46a2997851eef8198f5fb82da70f517a16a28928",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score_verification.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score_verification.json",
+      "bytes": 12463,
+      "source_mtime_ns": 1796409147298097565,
+      "sha256": "11e26d6d99875cc7e90cefb8f01af1ed604554df64cc1316d765a794a12df9df",
+      "destination_sha256": "11e26d6d99875cc7e90cefb8f01af1ed604554df64cc1316d765a794a12df9df",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/prediction_verification_revision_3.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/prediction_verification_revision_3.json",
+      "bytes": 17096,
+      "source_mtime_ns": 1796408563666617894,
+      "sha256": "a58f959a3311b68268c334895b72c43cd7fd69da6fca967c8b63ace214a56bc0",
+      "destination_sha256": "a58f959a3311b68268c334895b72c43cd7fd69da6fca967c8b63ace214a56bc0",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/plan.md",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/plan.md",
+      "bytes": 5177,
+      "source_mtime_ns": 1796405150747962108,
+      "sha256": "127fb384cdd655599502b373834b9cd67c972452c725f897d80d434951df0e37",
+      "destination_sha256": "127fb384cdd655599502b373834b9cd67c972452c725f897d80d434951df0e37",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/source_qualification_revision_2.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/source_qualification_revision_2.json",
+      "bytes": 28092,
+      "source_mtime_ns": 1796449333219402241,
+      "sha256": "dfb8532e243be00c71a2d8268914fff12889f7922f47962f52fa53bac9fe96bd",
+      "destination_sha256": "dfb8532e243be00c71a2d8268914fff12889f7922f47962f52fa53bac9fe96bd",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/validation_preregistration_draft.md",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/validation_preregistration_draft.md",
+      "bytes": 5575,
+      "source_mtime_ns": 1796448713195678008,
+      "sha256": "c21456b6458fc96bcf529c12eec1c94ee2219ff587e58a64475f2d73e59a483f",
+      "destination_sha256": "c21456b6458fc96bcf529c12eec1c94ee2219ff587e58a64475f2d73e59a483f",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261203_v4_psf_multitarget_public_smoke_v1/main_final_review.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261203_v4_psf_multitarget_public_smoke_v1/main_final_review.json",
+      "bytes": 2938,
+      "source_mtime_ns": 1796305008679454017,
+      "sha256": "b4478421750305eef8ecd6830984a61660ade1812314827997526b7a7c2d1e64",
+      "destination_sha256": "b4478421750305eef8ecd6830984a61660ade1812314827997526b7a7c2d1e64",
+      "verified": true,
+      "action": "copied"
+    },
+    {
+      "source_relative_to_project_root": "runs/20261204_v4_psf_internal_filter_covariance_conservative_path_pair_shifted_mechanism_synthetic_v1/main_final_review.json",
+      "destination_relative_to_project_root": "扩展数据集/论文修订支撑_20261207/runs/20261204_v4_psf_internal_filter_covariance_conservative_path_pair_shifted_mechanism_synthetic_v1/main_final_review.json",
+      "bytes": 3895,
+      "source_mtime_ns": 1796364862897231156,
+      "sha256": "6f6d2e93f0d1d3374999f2834b7250afddd8b5a13310c76f41ca743e619dcf19",
+      "destination_sha256": "6f6d2e93f0d1d3374999f2834b7250afddd8b5a13310c76f41ca743e619dcf19",
+      "verified": true,
+      "action": "copied"
+    }
+  ],
+  "count": 8,
+  "bytes": 97214,
+  "sha256_all_match": true
+}

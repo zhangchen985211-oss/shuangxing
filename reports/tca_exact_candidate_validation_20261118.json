@@ -1,0 +1,145 @@
+{
+  "recorded_at": "2026-11-18T18:29:34.660214+08:00",
+  "status": "four_registered_candidate_objective_and_depth_replays_passed",
+  "registration": "reports/20261118_tca_exact_candidate_v2_registration.json",
+  "registration_sha256": "b10fc29a4dac68f9491506060a2367070d4b625794ddc69176fe2b7a5d80346e",
+  "audit": "runs/20261118_tca_exact_candidate_v2/audit.json",
+  "audit_sha256": "eb2c444efacd836dd29bf50e7b82a6c564587e941bdbc1096759aecc3497b7fa",
+  "source_files": {
+    "scripts/audit_tca_exact_candidates.py": "b0f3f9ab8ae40d8390d904d5a716b65cfbb3bbe8dec9ffa79760fc209f87a4ae",
+    "dualstar_assoc/dualstar/evaluation/exact_candidate_replay.py": "ed56421f163d22f9dbe566afd6ff35ef72d16d3a1100cef782e11068061a1c46",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208"
+  },
+  "source_hash": "fcc1b73727e8df535224a4f7866f88aee1f2977cad1280d7a1fbcb1509472630",
+  "route_source_hash": "f296d4b4b2391dc9fb6e151a2b98b96a175fd1da0c33329fad1b28c56d666450",
+  "configuration": {
+    "sqrt_bits": 192,
+    "retry_sqrt_bits": 384,
+    "v_floor": 1e-24,
+    "depth_margin": 1e-09,
+    "parallax_sine_floor": 1e-10
+  },
+  "tests": {
+    "passed": 484,
+    "new_tests": 54,
+    "log": "runs/logs/20261118_exact_candidate_v2_full_tests.log",
+    "log_sha256": "0f02d91fb8f343991d0e0c6d2fb8e9ebb5b8ecfebcda8d8c643cd0d407b12809",
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest -o addopts='' -q",
+    "cwd": "dualstar_assoc",
+    "elapsed_seconds": 20.65,
+    "status": "passed"
+  },
+  "candidate_replays": 4,
+  "ray_pair_replays": 52,
+  "results": [
+    {
+      "scene_id": "artificial_permuted",
+      "attempt_id": 0,
+      "incumbent_version": 1,
+      "n": 5,
+      "k": 2,
+      "route_numeric_J": 3.32403754226725e-25,
+      "safe_J_lower": 1.3069090987024066e-25,
+      "safe_J_upper": 1.3069090987024069e-25,
+      "depth_min_lower": 5.661271941887302,
+      "precision_attempts": [
+        192
+      ],
+      "elapsed_seconds": 0.003931788727641106,
+      "result_sha256": "21bdac7227000c773c88c901ab776c8745adf3f799206ce94c4b93d42e7baf3b"
+    },
+    {
+      "scene_id": "061f0a8a68cf59d3",
+      "attempt_id": 0,
+      "incumbent_version": 1,
+      "n": 5,
+      "k": 2,
+      "route_numeric_J": 0.9517950947993921,
+      "safe_J_lower": 0.9517950948006547,
+      "safe_J_upper": 0.9517950948006548,
+      "depth_min_lower": 5.290544668542832,
+      "precision_attempts": [
+        192
+      ],
+      "elapsed_seconds": 0.0038860077038407326,
+      "result_sha256": "1829dcf981e38c07ee60b41f84ce71860c96023f50f2351e794ef8a3efe39d73"
+    },
+    {
+      "scene_id": "3f07a7f2ce955a86",
+      "attempt_id": 19,
+      "incumbent_version": 5,
+      "n": 7,
+      "k": 2,
+      "route_numeric_J": 8.786168593536532,
+      "safe_J_lower": 8.786168593537614,
+      "safe_J_upper": 8.786168593537615,
+      "depth_min_lower": 5.7064697598668905,
+      "precision_attempts": [
+        192
+      ],
+      "elapsed_seconds": 0.005111132748425007,
+      "result_sha256": "27c5376aac4d847ac3d2045f10721da80c16e22b17b4039a41762c2660b8fe29"
+    },
+    {
+      "scene_id": "6a5cd909e1b1bc3f",
+      "attempt_id": 28,
+      "incumbent_version": 6,
+      "n": 6,
+      "k": 3,
+      "route_numeric_J": 7.960617172685497,
+      "safe_J_lower": 7.960617172687745,
+      "safe_J_upper": 7.960617172687746,
+      "depth_min_lower": 4.969269510061615,
+      "precision_attempts": [
+        192
+      ],
+      "elapsed_seconds": 0.006554679945111275,
+      "result_sha256": "133403893bd5c7f8bcdfc75f9452bb396dbbdfb3e177023d8b1703cffd6efd2b"
+    }
+  ],
+  "scope": "Exact objective upper and oriented-ray LS depths of the fixed binary64 quaternion/translation proposal; no global or calibrated-quality certificate.",
+  "historical_runs": [
+    {
+      "run_id": "20261118_tca_exact_candidate_v1",
+      "registration_sha256": "9a42ede99f8f88bc2074b50aaf707ef939e09bc31ced0cd37d3fb428856f3188",
+      "audit_sha256": "c790847fa9c8fcaef9228c1d1fe7f72a39eb811e8bbedc9264680abbf56d47a5",
+      "source_snapshot": "reports/reproducibility/20261118_tca_exact_candidate_v1/manifest.json"
+    }
+  ],
+  "association_solver_runs": 0,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "distinct_dev_parents_used": 3,
+  "distinct_dev_parents_total": 11,
+  "parent_solver_run_counts": {
+    "061f0a8a68cf59d3": 11,
+    "3f07a7f2ce955a86": 13,
+    "6a5cd909e1b1bc3f": 11
+  },
+  "usage_ledger_sha256": "b87802235f3ae9d266bb4f3b987383b623f75cb93b2e0697d03ccdfcf3d659fc",
+  "consumption_manifest_sha256": "8d9fca32e964ff982711344f67fdc3160c6ebe0818ee4e8a42bc9e1a2e179b23",
+  "snapshot_manifest": "reports/reproducibility/20261118_tca_exact_candidate_v2/manifest.json",
+  "interval_certified": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false,
+  "next": "Independent exact full-cover reconstruction, incumbent-version audit and rational competition replay on all leaves.",
+  "limitations": [
+    "Four current incumbents only; no new accuracy/risk estimate.",
+    "Old numeric J is diagnostic. Proof applies to the recorded exact-normalized q/t proposal.",
+    "Near-parallel or unresolved boundary depths remain NUMERICAL_UNCERTAIN.",
+    "No frozen Jacobian/rank/condition gate, full-cover proof, production hard resource isolation or calibration."
+  ],
+  "snapshot_suite": {
+    "passed": 484,
+    "log": "runs/logs/20261118_exact_candidate_v2_snapshot_tests.log",
+    "log_sha256": "916d259e1c883e1a6190960aafa65afdeb7c4f298179e7fc93267df3da6e1f53",
+    "command": "PYTHONPATH=dualstar_assoc PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q",
+    "cwd": "reports/reproducibility/20261118_tca_exact_candidate_v2",
+    "elapsed_seconds": 20.91,
+    "status": "passed"
+  },
+  "final_verification_at": "2026-11-18T18:33:32.507314+08:00"
+}

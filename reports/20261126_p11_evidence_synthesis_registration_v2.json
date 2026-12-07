@@ -1,0 +1,89 @@
+{
+  "allowed_output_fields": [
+    "source path and SHA-256",
+    "evidence class and experimental role",
+    "sample denominator and effective parent count",
+    "K/N stratum and arm label",
+    "scene-exact count, candidate/coverage count, TP/FP/FN aggregates",
+    "pre-existing stage attribution aggregates",
+    "pre-existing runtime aggregates with their source timing contract",
+    "for v3 heldout only, synthetic pseudonymous parent label, K, G0 stage outcome, endpoint/heldout exact flags, top-2 coverage flag, and transition class",
+    "reference availability status and evidence limitation"
+  ],
+  "allowed_source_content": {
+    "f16_m0": "Existing readiness/reference status and published development summary fields only.",
+    "v3": "Locked run summary.json and registration.json. For per-parent export, only aggregate outcome counts and binary exact/coverage flags from heldout summary.by_parent.",
+    "v3_stability_review": "Existing mechanism conclusion and scope only; quantitative fields are taken from the already registered locked summary.",
+    "v4_1": "Published aggregate select/check/test receipts and stratified audit only. Role and N-stratum fields only.",
+    "v4_cu": "Existing public development result report and aggregate failure-funnel summary only."
+  },
+  "allowed_sources_sha256": {
+    "docs/archive/技术实施方案_从零实现_完整版_20261117_v1.64.md": "58e03ed669ce1f9d2ab47efbd20dc77ed2b86cf12bdb3bd6fae8afae764e4720",
+    "reports/20261120_v4_1_check_test_v1_check_receipt.json": "5ec61972dfe9a20efff48080307947c5ea570f90c83fd21019d42b6d5843435c",
+    "reports/20261120_v4_1_check_test_v1_test_receipt.json": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+    "reports/20261120_v4_1_select_v1_receipt.json": "9988d549abf0376e31831f7781e707247e87b8777a79f13a237da1b28e886573",
+    "reports/20261122_f16_native_epoch_isolated_v3_report.json": "4255c61591fd776db3ec1267eefe0a5b41991e47a0262abc96dbf983b7e06b4e",
+    "reports/20261122_f16_reference_gate_v1.json": "092d64c5c71c00b478d70ab723b579811ca1e254ee6b60b1b0a88c0a1ceba0c3",
+    "reports/20261124_v4_cu_failure_funnel.json": "c06445493f7b87e2db7ab8428853c107adbefebff3437960fbf78f0938e94d28",
+    "reports/m0_reference_status_20261118.json": "321c7d14c1d4cc51bc27562ea15eed4524fbfbb9dd23027b3b23b24da73d5ccc",
+    "reports/v3_rebuild_v1端点中帧稳定性机制对照结果复核与主线下一步判断_20261126.md": "79979a5a4ee7b236ce40d0bd42404fceb194214a5a32c5306404b971cfee6e30",
+    "reports/v4_1_stratified_results_audit_20261122.json": "69ec9129fc67b1fc01417af9a1d18b470791f5f36fac2095125404b0b7fa017a",
+    "reports/v4统一局部重拟合独立开发验证结果_20261124.md": "aef8d3e31a3334eaf7285482c22a65a39ae521d4c83b2581f5fa9b8b84bdfa6c",
+    "runs/20261125_v3_rebuild_v1_completion_dev_v1/registration.json": "e118b1253923540525e2f53c7feb8d88b39cdff32123ede8b49903fbad61bc0a",
+    "runs/20261125_v3_rebuild_v1_completion_dev_v1/summary.json": "db2bfff47001d38947dc5ec06f5e8bd1d314f8a20f8f2461bc8d10437d45e1b3",
+    "runs/20261125_v3_rebuild_v1_geometry_dev_v2/registration.json": "ca6b57f759f87dbe94dc3a6d283a22fa312191d37ff8559bda50a528442ff3e7",
+    "runs/20261125_v3_rebuild_v1_geometry_dev_v2/summary.json": "923252dc90f3de19f555ce718d62ce274d8c5e56511deac18fd7b6cb93d27bb6",
+    "runs/20261125_v3_rebuild_v1_heldout_dev_v1/registration.json": "12fcd8b9062f41a09d8a7b44278e6941399e12e262ada0bea8a483adb44ae3d7",
+    "runs/20261125_v3_rebuild_v1_heldout_dev_v1/summary.json": "3f9c8193acbfa9b5d702f6d25106a7d7c15503e41068736e462b73601bbbf88d",
+    "runs/20261125_v3_rebuild_v1_selective_competition_dev_v1/registration.json": "7ac294e2796d54403ace737eddc6e098b56bbceebb2721af53d604b93eb34cf2",
+    "runs/20261125_v3_rebuild_v1_selective_competition_dev_v1/summary.json": "d729ff056b28578aaa227c9e69f45755e3572a7a713ca8160f3faca584572d5f",
+    "runs/20261126_v3_rebuild_v1_pose_middle_stability_v1/summary.json": "651787f31a39083601d35b9572e8208a699c4f27578313c281f969a99ac29bee"
+  },
+  "amends_draft_registration_path": "reports/20261126_p11_evidence_synthesis_registration.json",
+  "amends_draft_registration_sha256": "000770be398aaeb43e92d1b62fd0dfbfd1fdd7fbc8b45161650f6b52bcc9eacf",
+  "date": "2026-11-26",
+  "explicitly_excluded": [
+    "all v4.1 per-family score rows and contact records",
+    "raw images, observations, original labels, truth archives, correspondence mappings, and target IDs",
+    "per-edge or per-frame evaluation data",
+    "new scoring, solver runs, calibration, or test execution",
+    "pooling select/check/test or combining v3 and v4.1 denominators",
+    "interpreting candidate output as confirmation or risk as zero",
+    "treating F16 prototype as a formal baseline or M0 as reproduced"
+  ],
+  "outputs": [
+    "reports/20261126_p11_evidence_summary.json",
+    "reports/20261126_v3_heldout_failure_stage.csv",
+    "reports/P11论文证据整理与主线复核_20261126.md"
+  ],
+  "plan_binding": {
+    "main_plan_version": "v1.64",
+    "plan_path": "docs/archive/技术实施方案_从零实现_完整版_20261117_v1.64.md",
+    "plan_sha256": "58e03ed669ce1f9d2ab47efbd20dc77ed2b86cf12bdb3bd6fae8afae764e4720",
+    "sections": [
+      "18.3",
+      "19.3",
+      "20"
+    ]
+  },
+  "process_note": "This registration governs evidence derivation after the scope was fixed. The pre-finalization amendment binds the byte-identical v1.64 archive and adds the stability review for cross-checking; it neither expands v4.1 scope nor retroactively authorizes either preliminary access event recorded separately in the usage ledger.",
+  "purpose": "Derive a paper-facing evidence summary and a de-identified parent/K failure-stage table from already-frozen receipts and summaries.",
+  "registration_id": "20261126_p11_locked_evidence_synthesis_v2",
+  "scope_correction_events": [
+    "corrective_audit_v4_1_private_score_artifact_read",
+    "corrective_audit_p11_recursive_json_probe"
+  ],
+  "status": "scope_frozen_before_evidence_derivation",
+  "v3_heldout_table": {
+    "deidentification": "Replace internal parent labels with V3H-001 through V3H-020. Do not export source parent strings or mapping vectors.",
+    "expected_output": "reports/20261126_v3_heldout_failure_stage.csv",
+    "expected_physical_parents": 20,
+    "expected_rows": 40,
+    "row_unit": "one paired K view within one physical parent"
+  },
+  "v4_1_per_family_table": {
+    "decision": "not_in_scope_for_this_synthesis",
+    "reason": "The approved result tables are role- and stratum-level. Per-family detail is not needed to complete this synthesis and remains a separate optional deliverable.",
+    "source_prefix_excluded": "data/.v4_1_role_runs/"
+  }
+}

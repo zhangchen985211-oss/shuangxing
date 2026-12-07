@@ -1,0 +1,168 @@
+{
+  "tool": "Edge CDP Page.captureScreenshot",
+  "browser": "Edg/156.0.4314.50",
+  "three": "0.160.0",
+  "dimensions": [
+    1600,
+    1000
+  ],
+  "generated_utc": "2026-10-31T19:03:00.952Z",
+  "sequence_count": 8,
+  "browser_exceptions": [],
+  "records": [
+    {
+      "sequence_id": "S0005",
+      "path": "data/S0005/visualization/scene.png",
+      "bytes": 457040,
+      "sha256": "1f7321b331aa9703991bc394d98771c2bc3f6573cae78e86118acfebcbd8dd91",
+      "render": {
+        "id": "S0005",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 29,
+        "triangles": 3687
+      }
+    },
+    {
+      "sequence_id": "S0369",
+      "path": "data/S0369/visualization/scene.png",
+      "bytes": 333095,
+      "sha256": "cc4aaf43ed55d4dcecc5b8b73477526f73d976218c363a98e5c3d9bf1b926b28",
+      "render": {
+        "id": "S0369",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      }
+    },
+    {
+      "sequence_id": "S0114",
+      "path": "data/S0114/visualization/scene.png",
+      "bytes": 334614,
+      "sha256": "c4dd39a3afd35479cee6bffa8dd23664522a6ee5c85089f17815a2b7b1931be0",
+      "render": {
+        "id": "S0114",
+        "currentFrameA": 21,
+        "currentFrameB": 21,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      }
+    },
+    {
+      "sequence_id": "S0002",
+      "path": "data/S0002/visualization/scene.png",
+      "bytes": 337171,
+      "sha256": "cda9825dc846a8b15ccae931c18fdddb66c6b070892a83b3a52dec5d7d450085",
+      "render": {
+        "id": "S0002",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      }
+    },
+    {
+      "sequence_id": "S0300",
+      "path": "data/S0300/visualization/scene.png",
+      "bytes": 316573,
+      "sha256": "9a2bf975ddd747a74b4332bfd23be3fb28b07a11d98cd8e773bc2b7c9389a14c",
+      "render": {
+        "id": "S0300",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 53,
+        "triangles": 2776
+      }
+    },
+    {
+      "sequence_id": "S0332",
+      "path": "data/S0332/visualization/scene.png",
+      "bytes": 335146,
+      "sha256": "f3f5351c92236ef957497a67faece0388c44501163b81724878b842be7b81f23",
+      "render": {
+        "id": "S0332",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      }
+    },
+    {
+      "sequence_id": "S0101",
+      "path": "data/S0101/visualization/scene.png",
+      "bytes": 340247,
+      "sha256": "2661e8faf4fb8f19aa5a3a74bb00752eda2a0aa040c58a415fd39e8f967f54c0",
+      "render": {
+        "id": "S0101",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 46,
+        "triangles": 1432
+      }
+    },
+    {
+      "sequence_id": "S0232",
+      "path": "data/S0232/visualization/scene.png",
+      "bytes": 330766,
+      "sha256": "0e58b6cc6326e4d7a982b7246dbdff1826633cb1354c2aaec754502a50c80d57",
+      "render": {
+        "id": "S0232",
+        "currentFrameA": 30,
+        "currentFrameB": 30,
+        "threeRevision": "160",
+        "geometrySource": "evaluation_only truth; km; no random visual positions",
+        "screenshotSize": [
+          1600,
+          1000
+        ],
+        "drawCalls": 40,
+        "triangles": 1096
+      }
+    }
+  ],
+  "renderer_sha256": "424a2543067ab6726f85dc3115cffe7d072a1ec2017d0aa009ae70611581d093",
+  "vendor_sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+}

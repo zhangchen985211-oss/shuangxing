@@ -1,0 +1,29 @@
+{
+  "registered_at": "2026-11-17T22:15:17.611304+08:00",
+  "purpose": "P2 initial execution and resource diagnostics, before TCA or full 32-scene gate",
+  "selection_source": "runs/20261117_phase1_audit/eval/pilot_selection.csv",
+  "rule": "pilot_rank=1 in each specified dev stratum, selected by the previously frozen pilot-v1 parent hash rule; no output-dependent selection",
+  "scenes": [
+    {
+      "opaque_id": "061f0a8a68cf59d3",
+      "stratum": "N5_K2_s2_B100_R800_d480_static",
+      "method": "g0-exhaustive",
+      "config": "configs/v3_g0_smoke_n5.yaml"
+    },
+    {
+      "opaque_id": "3f07a7f2ce955a86",
+      "stratum": "N7_K2_s2_B100_R800_d480_static",
+      "method": "g0-beam",
+      "config": "configs/v3_g0_smoke_n7.yaml"
+    }
+  ],
+  "budget": {
+    "wall_time_s": 60.0,
+    "verification_reserve_s": 10.0,
+    "max_rss_mib": 2048,
+    "workers": 1,
+    "blas_threads": 1
+  },
+  "confirmation_policy": "candidate_only",
+  "limitations": "Two development smoke scenes do not estimate accuracy, uniqueness, risk, or the full pilot gate; exhaustive is valid only if all mappings complete."
+}

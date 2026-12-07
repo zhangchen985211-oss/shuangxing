@@ -1,0 +1,38 @@
+{
+  "sources_sha256": {
+    "reports/20261120_v4_1_select_v1_receipt.json": "9988d549abf0376e31831f7781e707247e87b8777a79f13a237da1b28e886573",
+    "reports/20261120_v4_1_check_test_v1_check_receipt.json": "5ec61972dfe9a20efff48080307947c5ea570f90c83fd21019d42b6d5843435c",
+    "reports/20261120_v4_1_check_test_v1_test_receipt.json": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f"
+  },
+  "configuration": "exact_f0_norm_r2_one_subset_v1",
+  "role_counts": {
+    "select": {
+      "families": 20,
+      "scene_exact": 6,
+      "candidate_outputs": 14
+    },
+    "check": {
+      "families": 20,
+      "scene_exact": 10,
+      "candidate_outputs": 17
+    },
+    "test": {
+      "families": 20,
+      "scene_exact": 7,
+      "candidate_outputs": 19
+    }
+  },
+  "test_fn_attribution": {
+    "front_end": 4,
+    "admission": 5,
+    "association_misses": 30
+  },
+  "script": "reports/plot_candidate_results_20261121.py",
+  "script_sha256": "e8a3211cfb9c0c80b3cf782b70be6534d361737e29d699a8f3c3a610e8cf2e15",
+  "python": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+  "matplotlib": "3.11.2",
+  "figure_sha256": {
+    "reports/figures/v4_1_candidate_summary_20261121.png": "d1599eea5c12b07028b1ce861845e626580599deec36b093f3c15b616bf69109",
+    "reports/figures/v4_1_candidate_summary_20261121.pdf": "9a31b450fd7dcba1958d6dec961dcd7d02dea41302e797f35a0737d355147627"
+  }
+}

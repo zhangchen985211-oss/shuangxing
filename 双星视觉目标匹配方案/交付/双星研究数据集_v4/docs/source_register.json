@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Datasheets for Datasets",
+    "url": "https://arxiv.org/abs/1803.09010",
+    "scope": "Dataset documentation structure; not a certification.",
+    "checked_utc": "2026-10-31T18:19:49.002323+00:00",
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/1803.09010",
+    "response_sha256": "a797ae3b75d7bd60adb85a2175ed4bcac98b8fec91082a37edf5d4f43da2584e",
+    "page_title": "[1803.09010] Datasheets for Datasets",
+    "retrieved": true
+  },
+  {
+    "name": "HOTA: A Higher Order Metric for Evaluating Multi-object Tracking",
+    "url": "https://arxiv.org/abs/2009.07736",
+    "scope": "Future tracking comparison. This release does not implement HOTA.",
+    "checked_utc": "2026-10-31T18:19:49.633528+00:00",
+    "http_status": 200,
+    "final_url": "https://arxiv.org/abs/2009.07736",
+    "response_sha256": "f2e4e8a13cc49a7e918efbf23e63e2d95d299fef344df3c8f5070de36cdd5ef4",
+    "page_title": "[2009.07736] HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking",
+    "retrieved": true
+  },
+  {
+    "name": "EMVA 1288",
+    "url": "https://www.emva.org/standards-technology/emva-1288/",
+    "scope": "Sensor-characterization terminology. No EMVA compliance is claimed.",
+    "checked_utc": "2026-10-31T18:19:50.198608+00:00",
+    "http_status": 200,
+    "final_url": "https://www.emva.org/standards-technology/emva-1288/",
+    "response_sha256": "760b8944f5dcd3f122402d8360bfc0d22098aaecc0e42269c89fa0c6ff0b5ebf",
+    "page_title": "EMVA 1288 &#8211; EMVA",
+    "retrieved": true
+  },
+  {
+    "name": "NIST experimental design",
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm",
+    "scope": "Controlled-factor design background. The 400 cases are not a full factorial.",
+    "checked_utc": "2026-10-31T18:19:51.606583+00:00",
+    "http_status": 200,
+    "final_url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm",
+    "response_sha256": "5cba28a5cd7b21a3f8a75f85ba1c5d084447cb593c2f8e7e099d70d33469c435",
+    "page_title": "5.3. Choosing an experimental design",
+    "retrieved": true
+  },
+  {
+    "name": "Basilisk basic orbit example",
+    "url": "https://hanspeterschaub.info/basilisk/examples/scenarioBasicOrbit.html",
+    "scope": "Possible external propagator cross-check. Basilisk was not run in v4.",
+    "checked_utc": "2026-10-31T18:19:54.114544+00:00",
+    "http_status": 200,
+    "final_url": "https://hanspeterschaub.info/basilisk/examples/scenarioBasicOrbit.html",
+    "response_sha256": "59ab76cff15b95efc04e16249a23e1acd89ce837a136f058af20c47e5e8897a7",
+    "page_title": "scenarioBasicOrbit &mdash; Basilisk 2.4.0 documentation",
+    "retrieved": true
+  }
+]

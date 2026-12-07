@@ -1,0 +1,121 @@
+{
+  "address_space_bytes": 2147483648,
+  "cases": [
+    {
+      "baseline_km": 0.3,
+      "camera_checks": {
+        "A": {
+          "electron_balance_error": 5.820766091346741e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "8c282a80f84db20c4bfdb851e042c455c4ece4aac0ddaa3e5881e51fd17d01ac",
+          "read_calls": 61,
+          "shot_calls": 61
+        },
+        "B": {
+          "electron_balance_error": 5.820766091346741e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "90b70cf855059f187f024875c5664a5bc906431f0bb02c004a71d75b96b104c5",
+          "read_calls": 61,
+          "shot_calls": 61
+        }
+      },
+      "n": 6
+    },
+    {
+      "baseline_km": 3.0,
+      "camera_checks": {
+        "A": {
+          "electron_balance_error": 5.820766091346741e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "c5c146547d69211c5b9f9579162cef18c19e9eaa5d6ae44a3232312eff4b867a",
+          "read_calls": 61,
+          "shot_calls": 61
+        },
+        "B": {
+          "electron_balance_error": 5.820766091346741e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "9269661f23b8e8d112677bde9019aac5202cb320c0334d75e57dfb469346d61b",
+          "read_calls": 61,
+          "shot_calls": 61
+        }
+      },
+      "n": 6
+    },
+    {
+      "baseline_km": 0.3,
+      "camera_checks": {
+        "A": {
+          "electron_balance_error": 6.548361852765083e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "24a9846791a00a7422b86b4ff5db936d6190af31eff539a1d23f0c5f66fac8ab",
+          "read_calls": 61,
+          "shot_calls": 61
+        },
+        "B": {
+          "electron_balance_error": 5.093170329928398e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "0eff046b6f4c53d3572cfed86289e8972c42b7eafc3342623be171a12b36f6a8",
+          "read_calls": 61,
+          "shot_calls": 61
+        }
+      },
+      "n": 8
+    },
+    {
+      "baseline_km": 3.0,
+      "camera_checks": {
+        "A": {
+          "electron_balance_error": 8.731149137020111e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "d534918cf30b8892d191e80deadb2c7c7498100ce1c03b9d3ed5283b603a5db0",
+          "read_calls": 61,
+          "shot_calls": 61
+        },
+        "B": {
+          "electron_balance_error": 5.820766091346741e-11,
+          "frames": 61,
+          "local_id_calls": 1,
+          "pixel_sha256": "0bf41150b0b490d4666d30c0bda0752f6803e4126848cc6d5a39242c70ff6101",
+          "read_calls": 61,
+          "shot_calls": 61
+        }
+      },
+      "n": 8
+    }
+  ],
+  "collision_rejected": true,
+  "component_mutations_verified": true,
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "machine": "x86_64",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "explicit_stream_trace_verified": true,
+  "formal_seeds_or_roster_created": false,
+  "frames_rendered_in_primary_checks": 488,
+  "generation_authorized": false,
+  "images_persisted": 0,
+  "isolated_worker_wall_s": 6.0206379210576415,
+  "mechanism_streams_checked": 240,
+  "no_legacy_seed_or_writer": true,
+  "old_payloads_accessed": false,
+  "registration_sha256": "1a18f8a0634f4f924fc868f3655512cb5d3944660f4d15537e4fd09de3a82120",
+  "release_authorized": false,
+  "scoring_authorized": false,
+  "screen": "3962800.shuangxing_v41_g1_render_wiring_20261120",
+  "source_only_isolation_verified": true,
+  "status": "ARTIFICIAL_RENDER_WIRING_PASSED_NO_AUTHORIZATION",
+  "thread_counts": [
+    1
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "created_at_shanghai": "2026-12-07T10:19:06.988109+08:00",
+  "target_directory": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/双星视觉目标匹配方案",
+  "extension_archive_date": "2026-12-03",
+  "scope": "Dataset payloads and evidence cited by the local dataset-paper revision",
+  "dataset_inventory": {
+    "original_v4": {
+      "relative_path": "交付/双星研究数据集_v4",
+      "exists": true,
+      "regular_files": 6065,
+      "regular_file_bytes": 15309248399,
+      "directories": 1649,
+      "symlinks": 0,
+      "expected_file_count": 6065,
+      "expected_bytes": 15309248399,
+      "matches_recorded_snapshot": true
+    },
+    "v4_1_sealed": {
+      "relative_path": "扩展数据集/项目快照/data/.v4_1_sealed",
+      "exists": true,
+      "regular_files": 462,
+      "regular_file_bytes": 1217276488,
+      "directories": 199,
+      "symlinks": 0,
+      "expected_file_count": 462,
+      "expected_bytes": 1217276488,
+      "matches_recorded_snapshot": true
+    },
+    "v4_1_role_runs": {
+      "relative_path": "扩展数据集/项目快照/data/.v4_1_role_runs",
+      "exists": true,
+      "regular_files": 596,
+      "regular_file_bytes": 47578048,
+      "directories": 169,
+      "symlinks": 0,
+      "expected_file_count": 596,
+      "expected_bytes": 47578048,
+      "matches_recorded_snapshot": true
+    },
+    "v4_1_dev_preflight": {
+      "relative_path": "扩展数据集/项目快照/data/v4_1_dev_preflight",
+      "exists": true,
+      "regular_files": 27,
+      "regular_file_bytes": 2209048,
+      "directories": 15,
+      "symlinks": 0,
+      "expected_file_count": 27,
+      "expected_bytes": 2209048,
+      "matches_recorded_snapshot": true
+    },
+    "v4_1_full_dev": {
+      "relative_path": "扩展数据集/项目快照/data/v4_1_full_dev",
+      "exists": true,
+      "regular_files": 41,
+      "regular_file_bytes": 42150484,
+      "directories": 20,
+      "symlinks": 0,
+      "expected_file_count": 41,
+      "expected_bytes": 42150484,
+      "matches_recorded_snapshot": true
+    },
+    "v4_fresh_dev": {
+      "relative_path": "扩展数据集/项目快照/data/v4_fresh_dev",
+      "exists": true,
+      "regular_files": 2716,
+      "regular_file_bytes": 10636544221,
+      "directories": 1671,
+      "symlinks": 0,
+      "expected_file_count": 2716,
+      "expected_bytes": 10636544221,
+      "matches_recorded_snapshot": true
+    },
+    "dataset_v2": {
+      "relative_path": "扩展数据集/项目快照/dataset_v2",
+      "exists": true,
+      "regular_files": 17296,
+      "regular_file_bytes": 324788139,
+      "directories": 56,
+      "symlinks": 0,
+      "expected_file_count": 17296,
+      "expected_bytes": 324788139,
+      "matches_recorded_snapshot": true
+    },
+    "dataset_v3": {
+      "relative_path": "扩展数据集/项目快照/dataset_v3",
+      "exists": true,
+      "regular_files": 34404,
+      "regular_file_bytes": 415206996,
+      "directories": 4,
+      "symlinks": 0,
+      "expected_file_count": 34404,
+      "expected_bytes": 415206996,
+      "matches_recorded_snapshot": true
+    }
+  },
+  "current_vs_archive_inventory_comparisons": {
+    "v4_1_sealed": {
+      "source": {
+        "regular_files": 462,
+        "regular_file_bytes": 1217276488,
+        "directories": 199,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 462,
+        "regular_file_bytes": 1217276488,
+        "directories": 199,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "v4_1_role_runs": {
+      "source": {
+        "regular_files": 596,
+        "regular_file_bytes": 47578048,
+        "directories": 169,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 596,
+        "regular_file_bytes": 47578048,
+        "directories": 169,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "v4_1_dev_preflight": {
+      "source": {
+        "regular_files": 27,
+        "regular_file_bytes": 2209048,
+        "directories": 15,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 27,
+        "regular_file_bytes": 2209048,
+        "directories": 15,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "v4_1_full_dev": {
+      "source": {
+        "regular_files": 41,
+        "regular_file_bytes": 42150484,
+        "directories": 20,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 41,
+        "regular_file_bytes": 42150484,
+        "directories": 20,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "v4_fresh_dev": {
+      "source": {
+        "regular_files": 2716,
+        "regular_file_bytes": 10636544221,
+        "directories": 1671,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 2716,
+        "regular_file_bytes": 10636544221,
+        "directories": 1671,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "dataset_v2": {
+      "source": {
+        "regular_files": 17296,
+        "regular_file_bytes": 324788139,
+        "directories": 56,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 17296,
+        "regular_file_bytes": 324788139,
+        "directories": 56,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    },
+    "dataset_v3": {
+      "source": {
+        "regular_files": 34404,
+        "regular_file_bytes": 415206996,
+        "directories": 4,
+        "symlinks": 0
+      },
+      "archived": {
+        "regular_files": 34404,
+        "regular_file_bytes": 415206996,
+        "directories": 4,
+        "symlinks": 0
+      },
+      "counts_and_bytes_match": true
+    }
+  },
+  "original_extension_archive_verification": {
+    "record_file": "扩展数据集/复制校验报告.json",
+    "created_at_shanghai": "2026-12-03T21:09:25.326551+08:00",
+    "regular_files": 82662,
+    "bytes": 15957342358,
+    "sha256_mismatches": 0,
+    "independent_copy_verification": "PASS"
+  },
+  "latest_paper_evidence_bundle": {
+    "relative_path": "扩展数据集/论文修订支撑_20261207",
+    "files": 8,
+    "bytes": 97214,
+    "all_sha256_match": true,
+    "source_files": [
+      "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score.json",
+      "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/posthoc_score_verification.json",
+      "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/prediction_verification_revision_3.json",
+      "runs/20261205_v4_m_mapping_seed_subset16_full_cohort_retrospective_v1/plan.md",
+      "runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/source_qualification_revision_2.json",
+      "runs/20261205_v4_m_mapping_seed_subset16_validation_qualification_v1/validation_preregistration_draft.md",
+      "runs/20261203_v4_psf_multitarget_public_smoke_v1/main_final_review.json",
+      "runs/20261204_v4_psf_internal_filter_covariance_conservative_path_pair_shifted_mechanism_synthetic_v1/main_final_review.json"
+    ]
+  },
+  "previous_paper_data_review": {
+    "relative_path": "扩展数据集/项目快照/reports/TwinSatAssoc_数据与论文对照审阅_20261203.md",
+    "sha256_match_current_source": true
+  },
+  "package_regular_files_no_symlink_dereference": {
+    "regular_files": 88788,
+    "regular_file_bytes": 31632107124,
+    "directories": 11486,
+    "symlinks": 9
+  },
+  "archive_note": "The full package contains relative symlinks inside the extension snapshot, including a relative reference to the original v4 delivery. Archive the whole target directory and preserve its directory structure; archiving the extension child alone omits the linked v4 payload. Current byte-for-byte equality was not rehashed for every dataset file on 2026-12-07; dataset-path inventories match by relative file count and byte sizes, while the existing 2026-12-03 full SHA-256 copy report records zero mismatches.",
+  "remote_source_files_modified": false,
+  "missing_paper_dataset_payloads": [],
+  "copy_operations": 8,
+  "new_hash_checks_passed": true
+}

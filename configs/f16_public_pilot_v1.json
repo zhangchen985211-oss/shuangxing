@@ -1,0 +1,10 @@
+{
+  "schema": "f16-v3-public-pilot-v1",
+  "roster": "tasks/tca_foundations_dev.csv",
+  "lambda_ang": 3,
+  "split_budget": 24,
+  "pose_budget": 14,
+  "cell_budget": 16,
+  "wall_seconds": 60,
+  "replay_reserve_seconds": 12
+}

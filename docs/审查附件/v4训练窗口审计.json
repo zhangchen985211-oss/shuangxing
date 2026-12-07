@@ -1,0 +1,53 @@
+{
+  "status": "training_only_geometry_audit_not_frontend_or_association_results",
+  "review_date": "2026-11-17",
+  "sequences": 12,
+  "target_counts": {
+    "n6": 5,
+    "n8": 7
+  },
+  "window_center_s": 60,
+  "windows": [
+    {
+      "window_s": 8,
+      "synchronous": 12,
+      "all_geometrically_visible": 12,
+      "all_frames_historically_scoreable": 7,
+      "relative_R_center_max_arcsec": 5.4607375172247376e-11,
+      "baseline_dir_center_max_arcsec": 0.6611002381770723,
+      "center_E_pixel_lineB_max_px": 1.752186112731246e-05,
+      "center_E_tangent_sampson_max_arcsec": 0.0017596688017953092
+    },
+    {
+      "window_s": 16,
+      "synchronous": 12,
+      "all_geometrically_visible": 12,
+      "all_frames_historically_scoreable": 7,
+      "relative_R_center_max_arcsec": 5.6699414240800425e-11,
+      "baseline_dir_center_max_arcsec": 1.365355292891339,
+      "center_E_pixel_lineB_max_px": 3.617599450478726e-05,
+      "center_E_tangent_sampson_max_arcsec": 0.003633050571311305
+    },
+    {
+      "window_s": 32,
+      "synchronous": 12,
+      "all_geometrically_visible": 12,
+      "all_frames_historically_scoreable": 7,
+      "relative_R_center_max_arcsec": 5.6699414240800425e-11,
+      "baseline_dir_center_max_arcsec": 2.903670432016471,
+      "center_E_pixel_lineB_max_px": 7.688109274083801e-05,
+      "center_E_tangent_sampson_max_arcsec": 0.007720955118093976
+    },
+    {
+      "window_s": 64,
+      "synchronous": 12,
+      "all_geometrically_visible": 12,
+      "all_frames_historically_scoreable": 7,
+      "relative_R_center_max_arcsec": 7.423613612174774e-11,
+      "baseline_dir_center_max_arcsec": 6.502120187959003,
+      "center_E_pixel_lineB_max_px": 0.00017187897762280843,
+      "center_E_tangent_sampson_max_arcsec": 0.017261368872759007
+    }
+  ],
+  "generator_fingerprint": "d7832a5212f81a0f9126bdaa55b809a233294c8cc299185402f7153ae987985f"
+}

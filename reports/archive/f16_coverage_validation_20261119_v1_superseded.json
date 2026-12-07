@@ -1,0 +1,58 @@
+{
+  "status": "artificial_coverage_and_recovery_passed",
+  "scope": "One artificial fixture. Independent replay of the rotation-box and spherical-triangle product partition, cumulative logical budgets, process interruption recovery, and conservative local geometry checks.",
+  "registration": "reports/20261119_f16_coverage_v1_registration.json",
+  "registration_sha256": "fcc8d5317a694464a0bd5f74a2f9a626460eb2526d16c70b2b8339c37d0bd5ea",
+  "audit": "runs/20261119_f16_coverage_v1/audit.json",
+  "audit_sha256": "2c421ab302c4102b3563689d1bf28d660d632e0f85f7ba2757b3bd3755d62624",
+  "fixture": "configs/f16_artificial_coverage.json",
+  "fixture_sha256": "d020b6539056ca464de795ab84b99509d20911003136431274dcdd9b8780e8e3",
+  "reference": "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+  "reference_sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+  "coverage": {
+    "root_count": 8,
+    "operation_budget": 94,
+    "node_budget": 256,
+    "operations_completed": 94,
+    "rotation_splits": 72,
+    "sphere_splits": 22,
+    "sphere_midpoints": 21,
+    "node_count": 240,
+    "frontier_count": 146,
+    "max_depth": 4,
+    "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+    "checkpoint_sha256": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+    "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+  },
+  "byte_identical_paths": [
+    "continuous",
+    "pause_resume",
+    "after_reservation",
+    "after_split_commit",
+    "after_ledger_write"
+  ],
+  "boundary_findings": [
+    "Without a margin for the rational quaternion approximation, the local check falsely rejects an independently witnessed edge at a shared spherical boundary. The certified margin retains it in both cells.",
+    "A rounded vertex can turn a tangent into a strict separation. The rational enclosure rejects that evidence and still accepts a genuinely strict separator."
+  ],
+  "tests": {
+    "status": "passed",
+    "passed": 760,
+    "new_tests": 53,
+    "elapsed_seconds": 92.25,
+    "log": "runs/logs/20261119_f16_coverage_full_tests.log",
+    "log_sha256": "02e896ee1304b51286e74037db9a21aebc73ce36106a16757dff0bc778cc4354",
+    "command": "PYTHONPATH=dualstar_assoc OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q"
+  },
+  "not_accepted": [
+    "global pose search and global cardinality bounds",
+    "identity exclusion",
+    "end-to-end 60-second resource validation",
+    "native or tracklet-adaptation comparison"
+  ],
+  "association_solver_runs": 0,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

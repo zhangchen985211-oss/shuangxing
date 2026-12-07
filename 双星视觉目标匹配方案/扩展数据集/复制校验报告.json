@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "created_at_shanghai": "2026-12-03T21:09:25.326551+08:00",
+  "source_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing",
+  "archive_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/双星视觉目标匹配方案/扩展数据集",
+  "source_roots": [
+    "dataset_v2",
+    "dataset_v3",
+    "data",
+    "configs",
+    "docs",
+    "dualstar_assoc",
+    "env",
+    "reports",
+    "runs",
+    "scripts",
+    "tasks",
+    "项目背景与研究目的_论文导向.md",
+    "技术实施方案_从零实现_完整版_20261117.md"
+  ],
+  "ordinary_files": 82662,
+  "directories": 9818,
+  "source_symlinks": 8,
+  "regular_file_bytes": 15957342358,
+  "hash_algorithm": "SHA-256",
+  "mismatches": [],
+  "source_files_changed_during_hash": [],
+  "checkpoint_reused": 15692,
+  "new_hashes": 66970,
+  "rewritten_internal_symlinks": [
+    {
+      "relative_path": "data/v3_eval/secret_truth",
+      "old_target": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v3/secret_truth",
+      "new_relative_target": "../../dataset_v3/secret_truth"
+    },
+    {
+      "relative_path": "data/v3_eval/source_split_manifest.csv",
+      "old_target": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v2/configs/split_manifest.csv",
+      "new_relative_target": "../../dataset_v2/configs/split_manifest.csv"
+    },
+    {
+      "relative_path": "data/v3_eval/scene_index.csv",
+      "old_target": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v3/scene_index.csv",
+      "new_relative_target": "../../dataset_v3/scene_index.csv"
+    },
+    {
+      "relative_path": "data/v3_public/solver_input",
+      "old_target": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v3/solver_input",
+      "new_relative_target": "../../dataset_v3/solver_input"
+    }
+  ],
+  "internal_symlinks": [
+    {
+      "relative_path": "data/v3_eval/secret_truth",
+      "relative_target": "../../dataset_v3/secret_truth"
+    },
+    {
+      "relative_path": "data/v3_eval/source_split_manifest.csv",
+      "relative_target": "../../dataset_v2/configs/split_manifest.csv"
+    },
+    {
+      "relative_path": "data/v3_eval/scene_index.csv",
+      "relative_target": "../../dataset_v3/scene_index.csv"
+    },
+    {
+      "relative_path": "data/v3_public/solver_input",
+      "relative_target": "../../dataset_v3/solver_input"
+    },
+    {
+      "relative_path": "scripts/audit_v4_loo_rank_resources_20261123.py",
+      "relative_target": "../reports/audit_v4_loo_rank_resources_20261123.py"
+    },
+    {
+      "relative_path": "scripts/audit_v4_k3_incumbent_full_score_20261123.py",
+      "relative_target": "../reports/audit_v4_k3_incumbent_full_score_20261123.py"
+    },
+    {
+      "relative_path": "scripts/audit_v4_loo_rank_artificial_20261123.py",
+      "relative_target": "../reports/audit_v4_loo_rank_artificial_20261123.py"
+    },
+    {
+      "relative_path": "scripts/audit_v4_k3_incumbent_replay_20261123.py",
+      "relative_target": "../reports/audit_v4_k3_incumbent_replay_20261123.py"
+    }
+  ],
+  "remaining_external_symlinks": [],
+  "original_dataset_copied": false,
+  "original_dataset_reference": "项目快照/双星视觉目标匹配方案/交付/双星研究数据集_v4",
+  "fresh_dev_complete_batches": [
+    {
+      "batch": "20261123_v4_fresh_dev_v1",
+      "manifest_entries": 36,
+      "scenes": 12
+    },
+    {
+      "batch": "20261124_v4_fresh_dev_cl_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261124_v4_fresh_dev_cu_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261126_v4_fullwindow_refit_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261126_v4_static_pose_append_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261126_v4_static_pose_dev_v1",
+      "manifest_entries": 48,
+      "scenes": 16
+    },
+    {
+      "batch": "20261126_v4_static_pose_expand_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261126_v4_static_pose_factorial_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "20261126_v4_uf_stratified_v1",
+      "manifest_entries": 144,
+      "scenes": 48
+    },
+    {
+      "batch": "v4_affine_replication_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_affine_trial_v1",
+      "manifest_entries": 48,
+      "scenes": 16
+    },
+    {
+      "batch": "v4_c_ua_gap_validation_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_c_ua_independent_replication_v4",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_c_ua_pair_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_ua_bridge_pair_v1",
+      "manifest_entries": 48,
+      "scenes": 16
+    },
+    {
+      "batch": "v4_ua_uac_adaptive_replication_v1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_ua_uac_uaf_fallback_replication_v1_1",
+      "manifest_entries": 96,
+      "scenes": 32
+    },
+    {
+      "batch": "v4_white_acceleration_validation_v2",
+      "manifest_entries": 96,
+      "scenes": 32
+    }
+  ],
+  "fresh_dev_scenes": 524,
+  "fresh_dev_incomplete_directories": [
+    ".20261126_v4_uf_stratified_v1.interrupted-4108188"
+  ],
+  "source_locations_retained": true,
+  "source_files_modified_by_this_operation": false,
+  "scientific_dataset_acceptance": false,
+  "parent_original_mode": "0o555",
+  "parent_mode_restored": true,
+  "source_updates_resolved": [
+    {
+      "relative_path": "dualstar_assoc/.pytest_cache/v/cache/nodeids",
+      "reason": "源项目测试缓存于初次复制后更新，非数据集内容变动",
+      "initial_copy_bytes": 180195,
+      "latest_source_bytes": 186107,
+      "initial_copy_sha256": "e5f9e2a907ad9b41e5f17a58fecb845967dd8dd40879f7f77164e13d56996e22",
+      "latest_sha256": "5ef263d8a2cfd809bba77d8376c26a31009b4561b3e1907e76a851036b64f6a7",
+      "initial_copy_preserved_as": "中间记录_复制时测试缓存_nodeids.json",
+      "initial_cache_entries": 1707,
+      "latest_cache_entries": 1756
+    }
+  ],
+  "initial_verification_status": "FAILED",
+  "late_copied_supporting_scripts": [
+    "scripts/v4_psf_fit_receipt_20261203.py",
+    "scripts/v4_psf_multitarget_adapter_20261203.py"
+  ]
+}

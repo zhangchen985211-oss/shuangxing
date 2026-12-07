@@ -1,0 +1,51 @@
+{
+  "recorded_at": "2026-11-18T10:30:17.646113+08:00",
+  "status": "passed_with_registered_tolerance",
+  "evidence_hashes_verified": true,
+  "current_solver_source_hash": "6dbe3556cc0e6e64ae2813ebf5a5d4d859488282ff6c1a66a23462914eeb03fd",
+  "current_b1_source_files_match": true,
+  "dev_parent_count": 3,
+  "truth_loaded_by_audits": false,
+  "interval_certified": false,
+  "nonpoint_negative_drift_cells": 0,
+  "b1_negative_drift_cells": 37,
+  "b1_minimum_relative_assignment_slack": -3.0176222767462315e-15,
+  "records": [
+    {
+      "phase": "foundations",
+      "scope": "artif",
+      "audit_path": "runs/20261118_tca_foundations/artif/audit.json",
+      "audit_sha256": "a91a2cfb721aefa8661a906bd83495541828c989e6645606d81ee2568a1283c7",
+      "cells_checked": 120,
+      "pose_samples_checked": 960,
+      "source_hash": "7aa99bd319249700c2531f932a4208698eff09cf83e41e85bcc1f697bffe1c8b"
+    },
+    {
+      "phase": "foundations",
+      "scope": "dev",
+      "audit_path": "runs/20261118_tca_foundations/dev/audit.json",
+      "audit_sha256": "65a72502ba901fc42a5be778bb9b66f9c757503463d94d3d16b4930797df97cf",
+      "cells_checked": 360,
+      "pose_samples_checked": 2880,
+      "source_hash": "7aa99bd319249700c2531f932a4208698eff09cf83e41e85bcc1f697bffe1c8b"
+    },
+    {
+      "phase": "b1",
+      "scope": "artif",
+      "audit_path": "runs/20261118_tca_b1/artif/audit.json",
+      "audit_sha256": "cdc51edc807fb7ef8e4b18ac0a6cc68d7fb3407a974656f61338e08db6ee4f6a",
+      "cells_checked": 168,
+      "pose_samples_checked": 1344,
+      "source_hash": "6dbe3556cc0e6e64ae2813ebf5a5d4d859488282ff6c1a66a23462914eeb03fd"
+    },
+    {
+      "phase": "b1",
+      "scope": "dev",
+      "audit_path": "runs/20261118_tca_b1/dev/audit.json",
+      "audit_sha256": "2b53310f7a493c14cac962b95c700f262fb22f46397769713d10ffa5cb7853d6",
+      "cells_checked": 504,
+      "pose_samples_checked": 4032,
+      "source_hash": "6dbe3556cc0e6e64ae2813ebf5a5d4d859488282ff6c1a66a23462914eeb03fd"
+    }
+  ]
+}

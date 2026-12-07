@@ -1,0 +1,18 @@
+{
+  "schema": "f16-artificial-nested-bound-search-v1",
+  "added_problems": {
+    "shared_pose_tie": {
+      "epsilon_rad": 0.02,
+      "bearing_a": [[[0, 0, 2], [0, 0, 2]], [[2, -1, 3], [2, -1, 3]]],
+      "bearing_b": [[[1, 1, 3], [1, 1, 3]], [[3, 0, 4], [3, 0, 4]]]
+    }
+  },
+  "trials": [
+    {"name": "single_epoch_bound_queue", "problem": "partial", "mode": "first_epoch", "rotations": 14, "probes": 145, "sphere_splits": 3, "rotation_depth": 10},
+    {"name": "single_epoch_early_cutoff", "problem": "partial", "mode": "first_epoch", "rotations": 2, "probes": 6, "sphere_splits": 0, "rotation_depth": 7},
+    {"name": "single_epoch_axis_grid", "problem": "axis_grid", "mode": "first_epoch", "rotations": 0, "probes": 8, "sphere_splits": 0, "rotation_depth": 0},
+    {"name": "all_epoch_ambiguous", "problem": "shared_pose_tie", "mode": "all_epochs", "rotations": 0, "probes": 8, "sphere_splits": 0, "rotation_depth": 0},
+    {"name": "all_epoch_exclusive_cutoff", "problem": "axis_grid", "mode": "all_epochs", "rotations": 0, "probes": 7, "sphere_splits": 0, "rotation_depth": 0, "axis_control": true},
+    {"name": "all_epoch_exclusive_full", "problem": "axis_grid", "mode": "all_epochs", "rotations": 0, "probes": 8, "sphere_splits": 0, "rotation_depth": 0, "axis_control": true}
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "actual_render_calls": 0,
+  "address_space_bytes": 2147483648,
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "machine": "x86_64",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "threadpoolctl": "3.8.0"
+  },
+  "fixture_proposals_sha256": "720f571a0c255caf2ec2bd0aecff037e3224e726d9bf5883e149170f62df9569",
+  "fixture_requirements_sha256": "9417b7cca4609bb5be13b1ce0e7f4698c08bacef96171f5af87c104c43285150",
+  "fixture_stub_calls": 3,
+  "formal_roster_or_seeds_created": false,
+  "generation_authorized": false,
+  "isolated_worker_wall_s": 0.1138839591294527,
+  "old_payloads_accessed": false,
+  "real_catalog_accessed": false,
+  "registration_sha256": "3d68e791a6bfca97e50c45b491075171e13b28711d8c3b2119337025f901b77f",
+  "release_authorized": false,
+  "results": {
+    "batch_stream_overlap": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "EFFECTIVE_STREAM_CONFLICT",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "streams",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "catalog_corruption": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "CATALOG_DIGEST_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "clean": {
+      "archived_families": 4,
+      "generation_authorized": false,
+      "history_family_pairs": 12,
+      "invoke_fixture_stub": true,
+      "proposed_families": 3,
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "single_track_pairs": 1555,
+      "sources": 3,
+      "status": "FIXTURE_EXCLUSION_CHECK_PASSED",
+      "within_batch_family_pairs": 3
+    },
+    "coordinate_mismatch": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "COORDINATES_UNVERIFIED",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "cross_n_target_near_at_both_limits": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "ARCHIVE_ORBIT_CONFLICT",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "orbits",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "cross_n_target_observer_reuse": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "ARCHIVE_ORBIT_CONFLICT",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "orbits",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "cross_role_new_family_conflict": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "WITHIN_BATCH_ORBIT_CONFLICT",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "orbits",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "drop_locked_proposal": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "PROPOSALS_DIGEST_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "proposals",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "duplicate_family": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "DUPLICATE_FAMILY_ROW",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "mechanism_stream_overlap": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "EFFECTIVE_STREAM_CONFLICT",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "streams",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "missing_family": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "FAMILY_COVERAGE_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "missing_source": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "MISSING_SOURCE",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "opaque_id_overlap": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "OPAQUE_ID_REUSED",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "lineage",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "position_close_velocity_outside": {
+      "archived_families": 4,
+      "generation_authorized": false,
+      "history_family_pairs": 12,
+      "invoke_fixture_stub": true,
+      "proposed_families": 3,
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "single_track_pairs": 1555,
+      "sources": 3,
+      "status": "FIXTURE_EXCLUSION_CHECK_PASSED",
+      "within_batch_family_pairs": 3
+    },
+    "provenance_mismatch": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "SOURCE_PROVENANCE_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "reused_ancestor_renamed_family": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "FAMILY_OR_ANCESTOR_REUSED",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "lineage",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "same_count_wrong_family": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "FAMILY_COVERAGE_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "shrink_required_inventory": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "REQUIREMENTS_DIGEST_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "requirements",
+      "status": "STOP_BEFORE_RENDER"
+    },
+    "velocity_close_position_outside": {
+      "archived_families": 4,
+      "generation_authorized": false,
+      "history_family_pairs": 12,
+      "invoke_fixture_stub": true,
+      "proposed_families": 3,
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "single_track_pairs": 1555,
+      "sources": 3,
+      "status": "FIXTURE_EXCLUSION_CHECK_PASSED",
+      "within_batch_family_pairs": 3
+    },
+    "version_mismatch": {
+      "generation_authorized": false,
+      "invoke_fixture_stub": false,
+      "reason": "SOURCE_VERSION_MISMATCH",
+      "release_authorized": false,
+      "scoring_authorized": false,
+      "stage": "catalog",
+      "status": "STOP_BEFORE_RENDER"
+    }
+  },
+  "scoring_authorized": false,
+  "screen": "4020664.shuangxing_v41_g1_exclusion_20261120",
+  "source_only_isolation_verified": true,
+  "status": "ARTIFICIAL_EXCLUSION_GATE_PASSED_NO_AUTHORIZATION",
+  "stopped_cases": 17,
+  "thread_counts": [
+    1
+  ]
+}

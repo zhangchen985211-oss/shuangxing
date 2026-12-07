@@ -1,0 +1,20 @@
+{
+  "registered_at": "2026-11-17T23:28:36.861857+08:00",
+  "purpose": "Public-input zero-motion seed-coverage diagnostic after the single-subset 720-mapping schedule remained incorrect.",
+  "method": "g0-exhaustive",
+  "selection": "Same already selected pilot-rank-1 zero-motion dev parent; no replacement or truth-derived mapping initialization.",
+  "opaque_id": "3afc35b3e490039c",
+  "config": "configs/g0_dev_n6_d0_s4_300.yaml",
+  "config_hash": "4e15a0af055e27c70ba8f2ac3f133a37f86c1bb51b046cea685326bf3f746744",
+  "tasks": "tasks/g0_remaining_strata_layer_06_opaque.csv",
+  "task_sha256": "170c2706701a6c6d11ed3fc6ca7f045046e3dfe802e7e6c2298c7cccd66019fe",
+  "five_point_subsets": 4,
+  "wall_time_s": 300,
+  "verify_reserve_s": 10,
+  "max_nfev": 200,
+  "seed_family": "shared_mapping_fit_v1",
+  "source_hash": "13eb312e8d3583693a1fc1bc60b13da4abf28cde320ab0798f5260c63ae9ea1e",
+  "confirmation_policy": "candidate_only",
+  "run": "runs/20261117_g0_zero_motion_s4_300",
+  "scope": "Development-only. Tests candidate seed coverage; a partial exhaustive result is marked incomplete and never treated as a global reference."
+}

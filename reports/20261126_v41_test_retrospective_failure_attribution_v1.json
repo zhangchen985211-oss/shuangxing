@@ -1,0 +1,96 @@
+{
+  "by_n": {
+    "6": {
+      "admitted": 10,
+      "candidate_outputs": 10,
+      "families": 10,
+      "first_stage": {
+        "admission": 0,
+        "association_misses": 7,
+        "exact": 2,
+        "extra_edges": 0,
+        "front_end": 1,
+        "unresolved_no_recorded_stage": 0
+      },
+      "scene_exact": 2,
+      "with_stage": {
+        "admission": 0,
+        "association_misses": 7,
+        "extra_edges": 7,
+        "front_end": 1
+      }
+    },
+    "8": {
+      "admitted": 9,
+      "candidate_outputs": 9,
+      "families": 10,
+      "first_stage": {
+        "admission": 0,
+        "association_misses": 4,
+        "exact": 5,
+        "extra_edges": 0,
+        "front_end": 1,
+        "unresolved_no_recorded_stage": 0
+      },
+      "scene_exact": 5,
+      "with_stage": {
+        "admission": 1,
+        "association_misses": 4,
+        "extra_edges": 4,
+        "front_end": 1
+      }
+    }
+  },
+  "formal_test_rerun": false,
+  "new_scoring": false,
+  "new_solver_run": false,
+  "overall": {
+    "admitted": 19,
+    "attributed_losses": {
+      "admission": 5,
+      "association_misses": 30,
+      "extra_edges": 30,
+      "family_denominator": 20,
+      "front_end": 4
+    },
+    "candidate_outputs": 19,
+    "edge_counts": {
+      "FN": 39,
+      "FP": 30,
+      "TP": 101,
+      "family_denominator": 20
+    },
+    "families": 20,
+    "first_stage": {
+      "admission": 0,
+      "association_misses": 11,
+      "exact": 7,
+      "extra_edges": 0,
+      "front_end": 2,
+      "unresolved_no_recorded_stage": 0
+    },
+    "more_than_one_positive_stage": 12,
+    "nonexact": 13,
+    "reason_counts": {
+      "MISSING_OBSERVATION": 1,
+      "TRACK_COUNT_MISMATCH": 1
+    },
+    "scene_exact": 7,
+    "terminal_counts": {
+      "candidate": 19,
+      "refused": 1
+    },
+    "with_stage": {
+      "admission": 1,
+      "association_misses": 11,
+      "extra_edges": 11,
+      "front_end": 2
+    }
+  },
+  "pool_membership_or_ranking": "not_observable",
+  "registration": "reports/20261126_v41_test_retrospective_failure_attribution_registration.json",
+  "registration_sha256": "70c683a14bceac6734782530f4a3404c2f3d98c7899d370e76e167b646d592d6",
+  "scene_or_track_identifiers_exported": false,
+  "scope": "retrospective_aggregate_projection_only_not_an_untouched_blind_test",
+  "source_sha256": "42cf04b0f074c7fa816cee356b7e3520d146cd4581e12b8af7097238aca534f9"
+}

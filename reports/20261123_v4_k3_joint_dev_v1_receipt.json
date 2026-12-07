@@ -1,0 +1,240 @@
+{
+  "cohorts": {
+    "v4_1_dev_only": {
+      "admitted": 2,
+      "arms": {
+        "k3_joint": {
+          "correct_in_top32": 1,
+          "correct_mapping_won": 1,
+          "edges": {
+            "FN": 3,
+            "FP": 3,
+            "TP": 11
+          },
+          "failures": 0,
+          "fates": {
+            "outside_beam": 1,
+            "selected": 1
+          },
+          "prediction_present": 2,
+          "proof": {
+            "attempts": 256,
+            "finished": 256,
+            "max_nfev_hits": 20,
+            "numeric_errors": 0,
+            "residual_calls": 29517,
+            "seeds": 1448
+          },
+          "resources": {
+            "peak_rss_kib": {
+              "max": 108660,
+              "median": 104278.0
+            },
+            "rank_s": {
+              "max": 1.9549087807536125,
+              "median": 0.9939521783962846
+            },
+            "solver_s": {
+              "max": 4.209472833201289,
+              "median": 3.380213157273829
+            },
+            "worker_s": {
+              "max": 4.519146455451846,
+              "median": 3.6932930182665586
+            }
+          },
+          "scene_exact": 1,
+          "terminals": {
+            "candidate": 2
+          }
+        },
+        "norm_r2": {
+          "correct_in_top32": 1,
+          "correct_mapping_won": 1,
+          "edges": {
+            "FN": 3,
+            "FP": 3,
+            "TP": 11
+          },
+          "failures": 0,
+          "fates": {
+            "outside_beam": 1,
+            "selected": 1
+          },
+          "prediction_present": 2,
+          "proof": {
+            "attempts": 256,
+            "finished": 256,
+            "max_nfev_hits": 18,
+            "numeric_errors": 0,
+            "residual_calls": 30039,
+            "seeds": 1448
+          },
+          "resources": {
+            "peak_rss_kib": {
+              "max": 108524,
+              "median": 104158.0
+            },
+            "rank_s": {
+              "max": 1.9607907459139824,
+              "median": 0.9969670511782169
+            },
+            "solver_s": {
+              "max": 4.306705227121711,
+              "median": 3.4043281357735395
+            },
+            "worker_s": {
+              "max": 4.619602093473077,
+              "median": 3.7183003230020404
+            }
+          },
+          "scene_exact": 1,
+          "terminals": {
+            "candidate": 2
+          }
+        }
+      },
+      "families": 2,
+      "fp_change": 0,
+      "gains_anonymous": [],
+      "gains_scene_exact": [],
+      "losses_anonymous": [],
+      "losses_scene_exact": [],
+      "middle_complete": 2
+    },
+    "v4_train_control": {
+      "admitted": 7,
+      "arms": {
+        "k3_joint": {
+          "correct_in_top32": 6,
+          "correct_mapping_won": 3,
+          "edges": {
+            "FN": 50,
+            "FP": 11,
+            "TP": 36
+          },
+          "failures": 0,
+          "fates": {
+            "not_admitted": 5,
+            "outside_beam": 1,
+            "positive_depth_not_selected": 3,
+            "selected": 3
+          },
+          "prediction_present": 7,
+          "proof": {
+            "attempts": 896,
+            "finished": 896,
+            "max_nfev_hits": 71,
+            "numeric_errors": 0,
+            "residual_calls": 100463,
+            "seeds": 4696
+          },
+          "resources": {
+            "peak_rss_kib": {
+              "max": 108816,
+              "median": 99988
+            },
+            "rank_s": {
+              "max": 1.9701788518577814,
+              "median": 0.03321460448205471
+            },
+            "solver_s": {
+              "max": 4.512926638126373,
+              "median": 2.3335197623819113
+            },
+            "worker_s": {
+              "max": 4.819783860817552,
+              "median": 2.6173942759633064
+            }
+          },
+          "scene_exact": 2,
+          "terminals": {
+            "candidate": 7,
+            "not_admitted": 5
+          }
+        },
+        "norm_r2": {
+          "correct_in_top32": 6,
+          "correct_mapping_won": 5,
+          "edges": {
+            "FN": 46,
+            "FP": 7,
+            "TP": 40
+          },
+          "failures": 0,
+          "fates": {
+            "not_admitted": 5,
+            "outside_beam": 1,
+            "positive_depth_not_selected": 1,
+            "selected": 5
+          },
+          "prediction_present": 7,
+          "proof": {
+            "attempts": 896,
+            "finished": 896,
+            "max_nfev_hits": 65,
+            "numeric_errors": 0,
+            "residual_calls": 100373,
+            "seeds": 4696
+          },
+          "resources": {
+            "peak_rss_kib": {
+              "max": 108752,
+              "median": 99792
+            },
+            "rank_s": {
+              "max": 1.9990628100931644,
+              "median": 0.03364701382815838
+            },
+            "solver_s": {
+              "max": 4.675479391589761,
+              "median": 2.338195549324155
+            },
+            "worker_s": {
+              "max": 4.969747876748443,
+              "median": 2.617330275475979
+            }
+          },
+          "scene_exact": 4,
+          "terminals": {
+            "candidate": 7,
+            "not_admitted": 5
+          }
+        }
+      },
+      "families": 12,
+      "fp_change": 4,
+      "gains_anonymous": [],
+      "gains_scene_exact": [],
+      "losses_anonymous": [
+        "S0368",
+        "S0372"
+      ],
+      "losses_scene_exact": [
+        "S0368",
+        "S0372"
+      ],
+      "middle_complete": 7
+    }
+  },
+  "confirmation_count": 0,
+  "decision": {
+    "formal_promotion": false,
+    "reasons": [
+      "PRIOR_CORRECT_CASE_REGRESSED",
+      "FP_INCREASED_IN_A_COHORT",
+      "NO_NET_WHOLE_SCENE_GAIN"
+    ],
+    "status": "STOP_VARIANT"
+  },
+  "evaluation_sha256": "1509dfcf3b7514096e887d285b3e249b47467c3e7a7aa6b5c4439bc86f15608f",
+  "formal_roles_opened": false,
+  "independent_locked_score_replay_matched": true,
+  "k2_parity_sha256": "bb00c215065d650d4d7b74c492886a5f32a7370a35b7e15326f0137c3ee69dc8",
+  "prediction_lock_sha256": "fbc4c55a63e1ec6344b1875fb91653d34cad970891b9009420334aeb6603839c",
+  "raw_images_or_truth_archives_opened": false,
+  "registration_sha256": "51ea8b1f6888af23ad30d8a953da323321ff66ca4a54dabed811a3e135b89a62",
+  "screen": "4008459.shuangxing_v4_k3_joint_dev_v1_20261123",
+  "stage_a_prediction_lock_sha256": "e180ff19bf61508b21f78e0fecb4931db0df9f675993dd2c43c1aaa754afe415",
+  "training": false
+}

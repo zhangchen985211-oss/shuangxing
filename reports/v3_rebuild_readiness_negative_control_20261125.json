@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-25",
+  "type": "archived_summary_of_executed_metadata_negative_control",
+  "scope": "A copy of the archive receipt only; audit outputs went to a temporary root, not the positive report.",
+  "control": {
+    "changed_field": "freeze_sha256",
+    "original_value": "234f01498ff96975023d42ef414afa81ccdc6d28b4509bd6d38e1e426e1b3da5",
+    "replacement_value": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "observed": {
+    "audit_exit_code": 1,
+    "audit_status": "FAIL_METADATA_AUDIT",
+    "readiness_status": "HOLD_FOR_METADATA_REVIEW",
+    "create_new_version_under_separate_root_and_manifest": false,
+    "checks_passed": 11,
+    "total_checks": 12,
+    "failed_checks": [
+      "freeze_sha_matches_archive_audit"
+    ]
+  },
+  "digests": {
+    "positive_archive_receipt": {
+      "path": "reports/v3_archive_source_audit_20261125.json",
+      "sha256": "70e8ea7e0ac40be16ffba726d539627e2550e268ceada684cd7af5ca5315ee21"
+    },
+    "positive_readiness_report": {
+      "path": "reports/v3_rebuild_readiness_20261125.json",
+      "sha256": "3817960b4a0b888f393074dd669e7e77bdcc71e20287baa7c601c45c9c7cedf0"
+    },
+    "temporary_tampered_archive_receipt_sha256": "329c45a483b840b4e1e4990540e68ce051fc6fae208e03910d720c69f59ee62e",
+    "temporary_negative_report_sha256": "7fb1ddfad2dd2a1468451cad0562d994acd6de5e9c639e7d26d761093a71e101",
+    "temporary_negative_stdout_sha256": "5adee1b4d301d597a4cd316e1dd6763eb65e22d96d55c767e57731fc13e6b211"
+  }
+}

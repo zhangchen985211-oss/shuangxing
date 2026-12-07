@@ -1,0 +1,11 @@
+{
+  "inventory_files": 4005,
+  "all_inventory_sizes_match": true,
+  "auxiliary_files_SHA256_checked": 709,
+  "raw_data_hash_scope": "All 48,620 frames and sequence files were checked by reports/validation.json; not redundantly reread here.",
+  "baseline_prediction_count_checks_passed": true,
+  "archive_crc_passed": true,
+  "archive_entries": 310,
+  "archive_bytes": 62493391,
+  "archive_sha256": "e2ab1576a801360ed42f7c9f42ee6dfe2793d8f46374845fdfad98c2727d2ddc"
+}

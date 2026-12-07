@@ -1,0 +1,207 @@
+{
+  "aggregate": {
+    "all": {
+      "admitted": 14,
+      "attributed_losses": {
+        "admission": 32,
+        "association_misses": 12,
+        "extra_edges": 12,
+        "family_denominator": 20,
+        "front_end": 12
+      },
+      "candidate_outputs": 14,
+      "common_visible": {
+        "full": 20
+      },
+      "edge_counts": {
+        "FN": 56,
+        "FP": 12,
+        "TP": 84,
+        "family_denominator": 20
+      },
+      "families": 20,
+      "on_time_verified_commit_wall_s": {
+        "max": 6.277171494439244,
+        "median": 3.887022557668388,
+        "min": 1.1489227311685681
+      },
+      "reason_counts": {
+        "MISSING_OBSERVATION": 1,
+        "N_UNSUPPORTED": 1,
+        "TRACK_COUNT_MISMATCH": 4
+      },
+      "scene_exact": 6,
+      "terminal_counts": {
+        "candidate": 14,
+        "refused": 6
+      }
+    },
+    "assigned_role": "select",
+    "baseline_subgroups_descriptive_only": {
+      "0.3": {
+        "admitted": 9,
+        "attributed_losses": {
+          "admission": 14,
+          "association_misses": 12,
+          "extra_edges": 12,
+          "family_denominator": 11,
+          "front_end": 4
+        },
+        "candidate_outputs": 9,
+        "common_visible": {
+          "full": 11
+        },
+        "edge_counts": {
+          "FN": 30,
+          "FP": 12,
+          "TP": 48,
+          "family_denominator": 11
+        },
+        "families": 11,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.268855042755604,
+          "median": 3.8620723765343428,
+          "min": 1.265680997632444
+        },
+        "reason_counts": {
+          "TRACK_COUNT_MISMATCH": 2
+        },
+        "scene_exact": 1,
+        "terminal_counts": {
+          "candidate": 9,
+          "refused": 2
+        }
+      },
+      "3.0": {
+        "admitted": 5,
+        "attributed_losses": {
+          "admission": 18,
+          "association_misses": 0,
+          "extra_edges": 0,
+          "family_denominator": 9,
+          "front_end": 8
+        },
+        "candidate_outputs": 5,
+        "common_visible": {
+          "full": 9
+        },
+        "edge_counts": {
+          "FN": 26,
+          "FP": 0,
+          "TP": 36,
+          "family_denominator": 9
+        },
+        "families": 9,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.277171494439244,
+          "median": 4.011183417402208,
+          "min": 1.1489227311685681
+        },
+        "reason_counts": {
+          "MISSING_OBSERVATION": 1,
+          "N_UNSUPPORTED": 1,
+          "TRACK_COUNT_MISMATCH": 2
+        },
+        "scene_exact": 5,
+        "terminal_counts": {
+          "candidate": 5,
+          "refused": 4
+        }
+      }
+    },
+    "confirmed": 0,
+    "design_strata": {
+      "6": {
+        "admitted": 7,
+        "attributed_losses": {
+          "admission": 12,
+          "association_misses": 8,
+          "extra_edges": 8,
+          "family_denominator": 10,
+          "front_end": 6
+        },
+        "candidate_outputs": 7,
+        "common_visible": {
+          "full": 10
+        },
+        "edge_counts": {
+          "FN": 26,
+          "FP": 8,
+          "TP": 34,
+          "family_denominator": 10
+        },
+        "families": 10,
+        "on_time_verified_commit_wall_s": {
+          "max": 4.169546864926815,
+          "median": 3.7495341058820486,
+          "min": 1.1489227311685681
+        },
+        "reason_counts": {
+          "N_UNSUPPORTED": 1,
+          "TRACK_COUNT_MISMATCH": 2
+        },
+        "scene_exact": 3,
+        "terminal_counts": {
+          "candidate": 7,
+          "refused": 3
+        }
+      },
+      "8": {
+        "admitted": 7,
+        "attributed_losses": {
+          "admission": 20,
+          "association_misses": 4,
+          "extra_edges": 4,
+          "family_denominator": 10,
+          "front_end": 6
+        },
+        "candidate_outputs": 7,
+        "common_visible": {
+          "full": 10
+        },
+        "edge_counts": {
+          "FN": 30,
+          "FP": 4,
+          "TP": 50,
+          "family_denominator": 10
+        },
+        "families": 10,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.277171494439244,
+          "median": 4.817676970269531,
+          "min": 1.207370113581419
+        },
+        "reason_counts": {
+          "MISSING_OBSERVATION": 1,
+          "TRACK_COUNT_MISMATCH": 2
+        },
+        "scene_exact": 3,
+        "terminal_counts": {
+          "candidate": 7,
+          "refused": 3
+        }
+      }
+    },
+    "equal_stratum_scene_exact_rate": 0.3,
+    "public_release": false,
+    "wrong_confirmation_risk": null
+  },
+  "assigned_role_of_all_formal_payload_access": "select",
+  "candidate_id": "exact_f0_norm_r2_one_subset_v1",
+  "candidate_only": true,
+  "check_authorized": false,
+  "dev_acceptance_sha256": "115cdf61ea39a59d6e4eb5056861135be6d8dc546e28e0736dae0cdef70e3a8b",
+  "grant_sha256": "46cecd60f7a247cd469926dd6eff2388002aef1ad51c93e9e3c1ab296c8407ff",
+  "method_comparison": false,
+  "prediction_lock_sha256": "f2287ab039dcd4551a3f704e048075d4fc92626458f9d2c771574d235a5bc019",
+  "private_evaluation_sha256": "dd0ea1947ee2f54b8bd6574d42148506082446eca044ba766af2a0ff7a8fe621",
+  "registration_sha256": "f9639e34454ac03da2c0a38a8cc9c80220ff26c39db91f3d5ae767583ea17e01",
+  "scoring_replay_wall_s": 7.400130291469395,
+  "scoring_wall_s": 7.502587943337858,
+  "screen": "1104764.shuangxing_v41_select_v1_20261120",
+  "selection_disposition": "SEPARATE_CHECK_GATE_ELIGIBLE_NOT_AUTHORIZED",
+  "start_to_prediction_lock_s": 75.32709773723036,
+  "status": "SELECT_COMPLETE_REPLAY_MATCHED",
+  "test_authorized": false,
+  "training": false
+}

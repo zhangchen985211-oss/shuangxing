@@ -1,0 +1,43 @@
+{
+  "run_id": "20261122_f16_wide_rotation_support_v1",
+  "method": "f16-artificial-wide-rotation-support-v1",
+  "fixture": "configs/f16_wide_rotation_support_20261122.json",
+  "sources": {
+    "configs/f16_wide_rotation_support_20261122.json": "7a1897906baba5e39526063f7452c26b13bca50dfb9a5de9cf3db6efd85c2d3b",
+    "reports/f16_wide_rotation_audit_20261122.py": "67525e0f7e6978a7e82220420bcd60d39b58d058fbe2f75a46bb47e3e1446a84",
+    "reports/f16_wide_rotation_support_20261122.py": "42c00d191e7ae9c60f622ee34a7f860ba526b44e7ed29ff45dd4ed554edbd270",
+    "reports/test_f16_wide_rotation_support_20261122.py": "af23aba79b0c1c0834520889e039fa3039b11fd0e157e0763f4ac0d9609d1f64",
+    "reports/run_f16_wide_rotation_support_20261122_screen.sh": "027fe067e5adf446a756c517c21271a04d53b066e1e4a39eeed5b9b1e5d757c6",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+    "dualstar_assoc/dualstar/evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+    "dualstar_assoc/dualstar/evaluation/f16_native_epoch_replay.py": "26f51e4f1da24b848eb244d9e5b71a938e304a160c594a08b206a0f7f784d098",
+    "dualstar_assoc/dualstar/evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+    "dualstar_assoc/dualstar/f16_coverage_contract.py": "021d2f4757aa94929da9417ce04b1dc25cb3d1f9465666882a0250b01ba07fda",
+    "dualstar_assoc/dualstar/f16_native_contract.py": "dba6269c2356d7e5f7d8e6c11475663377117d192ef96794a1d339678ff5cbce",
+    "dualstar_assoc/dualstar/f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208"
+  },
+  "comparison": {
+    "arms": [
+      "radius",
+      "projection"
+    ],
+    "same_normal": true,
+    "parent_caps_per_edge": [
+      0,
+      24,
+      64
+    ],
+    "child_cap_per_edge": 24,
+    "max_internal_depth": 10,
+    "rotation": "R1111",
+    "sphere": "T1",
+    "outer_search_split_cap": 24
+  },
+  "charge_policy": "Internal splits are extra per-edge verification work, not a budget-neutral search change.",
+  "scope": "Artificial integer bearings and an independently verified finite point; no project datasets or labels.",
+  "formal_reference_admitted": false,
+  "recorded_at": "2026-11-22T15:35:27.578937+08:00"
+}

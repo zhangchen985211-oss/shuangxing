@@ -1,0 +1,14 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Python314\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.1"
+  },
+  "generated_utc": "2026-10-31T18:44:22.635737+00:00",
+  "dataset_version": "4.0.0-research",
+  "generator_sha256": "d7832a5212f81a0f9126bdaa55b809a233294c8cc299185402f7153ae987985f"
+}

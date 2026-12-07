@@ -1,0 +1,213 @@
+{
+  "status": "passed",
+  "recorded_at": "2026-11-19T11:17:13.470476+08:00",
+  "registration": "reports/20261119_f16_coverage_v1_registration.json",
+  "registration_sha256": "fcc8d5317a694464a0bd5f74a2f9a626460eb2526d16c70b2b8339c37d0bd5ea",
+  "cases": {
+    "continuous": {
+      "final": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "prior_checkpoint": null,
+      "process_exit_code": null,
+      "sha256": {
+        "checkpoint.json": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+        "coverage_ledger.json": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "elapsed_seconds": 22.010374820791185
+    },
+    "pause_resume": {
+      "final": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "prior_checkpoint": {
+        "root_count": 8,
+        "node_count": 102,
+        "frontier_count": 71,
+        "frontier_sha256": "dd7baf1f101512202c8b237ca8a6833037f9aca9d27956c61d843da01253bbca",
+        "max_depth": 3,
+        "operations_completed": 31,
+        "rotation_splits": 15,
+        "sphere_splits": 16,
+        "sphere_midpoints": 12,
+        "next_operation": {
+          "ordinal": 32,
+          "parent_id": "R00/1/3"
+        },
+        "reservation": null,
+        "ledger_sha256": "26c4c3755a6112faab1ff76fe670e97d66b28281984b30a804fc422ebcfddd5b"
+      },
+      "process_exit_code": null,
+      "sha256": {
+        "checkpoint.json": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+        "coverage_ledger.json": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "elapsed_seconds": 21.226146074011922
+    },
+    "after_reservation": {
+      "final": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "prior_checkpoint": {
+        "root_count": 8,
+        "node_count": 24,
+        "frontier_count": 16,
+        "frontier_sha256": "9abc488495c8fdbf842ee95a97c166031038a47ddf3313e3be7d3b84c09c7a7d",
+        "max_depth": 1,
+        "operations_completed": 8,
+        "rotation_splits": 8,
+        "sphere_splits": 0,
+        "sphere_midpoints": 0,
+        "next_operation": {
+          "ordinal": 9,
+          "parent_id": "R00/0"
+        },
+        "reservation": {
+          "ordinal": 9,
+          "parent_id": "R00/0"
+        },
+        "ledger_sha256": null
+      },
+      "process_exit_code": 86,
+      "sha256": {
+        "checkpoint.json": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+        "coverage_ledger.json": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "elapsed_seconds": 22.972473561763763
+    },
+    "after_split_commit": {
+      "final": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "prior_checkpoint": {
+        "root_count": 8,
+        "node_count": 28,
+        "frontier_count": 19,
+        "frontier_sha256": "fe8fe36706f0e212828400ae3e4529f772e6880c14846af82b8a4baa310743f2",
+        "max_depth": 2,
+        "operations_completed": 9,
+        "rotation_splits": 8,
+        "sphere_splits": 1,
+        "sphere_midpoints": 3,
+        "next_operation": {
+          "ordinal": 10,
+          "parent_id": "R00/1"
+        },
+        "reservation": null,
+        "ledger_sha256": null
+      },
+      "process_exit_code": 86,
+      "sha256": {
+        "checkpoint.json": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+        "coverage_ledger.json": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "elapsed_seconds": 22.92448158748448
+    },
+    "after_ledger_write": {
+      "final": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "prior_checkpoint": {
+        "root_count": 8,
+        "node_count": 240,
+        "frontier_count": 146,
+        "frontier_sha256": "0dfcf6d02b44eefb928a4cb7b724aa5652455f28d68f445ac8638033c0998fe4",
+        "max_depth": 4,
+        "operations_completed": 94,
+        "rotation_splits": 72,
+        "sphere_splits": 22,
+        "sphere_midpoints": 21,
+        "next_operation": null,
+        "reservation": null,
+        "ledger_sha256": null
+      },
+      "process_exit_code": 86,
+      "sha256": {
+        "checkpoint.json": "87c4f5caf5b90eee2d45b9895af11ff6abead8360bb6ab9f1634fbde2e99ff27",
+        "coverage_ledger.json": "d3e2d0caa500995bf7af51fd42a6f4fba032f3b0c5baa832c95d0c654587d5d6"
+      },
+      "elapsed_seconds": 21.006519090384245
+    }
+  },
+  "checkpoint_and_ledger_byte_identical": true,
+  "geometry_boundary": {
+    "shared_vertex_in_both_cells": true,
+    "finite_positive_directional_witness_replays": true,
+    "without_center_error_margin_excludes_witness": true,
+    "certified_margin_retains_witness_in_both_cells": true,
+    "rounded_vertices_exclude_tangent": true,
+    "certified_vertex_enclosure_retains_tangent": true,
+    "certified_strict_separator_succeeds": true,
+    "rotation_halfwidth_upper_rad": [
+      "603571183100481866886368211961515539693568016648208037762612702113453885386630507929843972034242482671804826339306857765033386671555516660176189762848657198860844974698932008374987607405557147829806985980237092311121818228198053998631221",
+      "454336831060941302420721437809309266787772711098667185664679015158239400597799343021056271675186741325732017999648199087334475106394040353372580859881736766714348957857694529617920000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "rotation_center_error_upper_rad": [
+      "132837053140569896749898997112959061772464402085700842258397701193720798188270445140891913342300061888271898214432763685678335171413330607153401969490004282760763951603707896588593934007651804608113176100155746157222394931486958611161285509",
+      "2135383105986424121377390757703753553902531742163735772623991371243725182809656912198964476873377684230940484598346535710472033000051989660851130041444162803557440101931164289204224000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  "pose_search_performed": false,
+  "identity_exclusion_performed": false,
+  "pruned_count": 0,
+  "association_solver_runs": 0,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

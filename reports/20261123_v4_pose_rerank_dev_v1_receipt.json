@@ -1,0 +1,268 @@
+{
+  "cohorts": {
+    "v4_1_dev_only": {
+      "admitted": 2,
+      "arms": {
+        "norm_r2": {
+          "correct_in_original_pool128": 2,
+          "correct_in_top32": 1,
+          "correct_mapping_won": 1,
+          "edges": {
+            "FN": 3,
+            "FP": 3,
+            "TP": 11
+          },
+          "fates": {
+            "outside_beam": 1,
+            "selected": 1
+          },
+          "in_beam_failed": {},
+          "original_norm_r2_in_top32": 1,
+          "prediction_present": 2,
+          "scene_exact": 1,
+          "timing": {
+            "peak_rss_kib": {
+              "max": 106912,
+              "median": 102642.0,
+              "n": 2
+            },
+            "probe_wall_s": {
+              "max": null,
+              "median": null,
+              "n": 0
+            },
+            "rank_wall_s": {
+              "max": 1.9724176255986094,
+              "median": 1.0026038619689643,
+              "n": 2
+            },
+            "refinement_wall_s": {
+              "max": 2.4526734286919236,
+              "median": 2.372353181708604,
+              "n": 2
+            },
+            "solver_wall_s": {
+              "max": 4.264450560323894,
+              "median": 3.3749570436775684,
+              "n": 2
+            },
+            "worker_wall_s": {
+              "max": 4.5691388277336955,
+              "median": 3.668040689546615,
+              "n": 2
+            }
+          }
+        },
+        "norm_r2_pose128_rsv16_v1": {
+          "correct_in_original_pool128": 2,
+          "correct_in_top32": 1,
+          "correct_mapping_won": 1,
+          "edges": {
+            "FN": 3,
+            "FP": 3,
+            "TP": 11
+          },
+          "fates": {
+            "outside_beam": 1,
+            "selected": 1
+          },
+          "in_beam_failed": {},
+          "original_norm_r2_in_top32": 1,
+          "prediction_present": 2,
+          "scene_exact": 1,
+          "timing": {
+            "peak_rss_kib": {
+              "max": 113908,
+              "median": 106058.0,
+              "n": 2
+            },
+            "probe_wall_s": {
+              "max": 0.2414856432005763,
+              "median": 0.23767619347199798,
+              "n": 2
+            },
+            "rank_wall_s": {
+              "max": 2.202423953451216,
+              "median": 1.2349259285256267,
+              "n": 2
+            },
+            "refinement_wall_s": {
+              "max": 2.181910024024546,
+              "median": 2.0196169461123645,
+              "n": 2
+            },
+            "solver_wall_s": {
+              "max": 4.0597778763622046,
+              "median": 3.2545718383044004,
+              "n": 2
+            },
+            "worker_wall_s": {
+              "max": 4.368581667542458,
+              "median": 3.542517291381955,
+              "n": 2
+            }
+          }
+        }
+      },
+      "entered_beam": [],
+      "families": 2,
+      "fp_change": 0,
+      "gains_anonymous": [],
+      "gains_scene_exact": [],
+      "left_beam": [],
+      "losses_anonymous": [],
+      "losses_scene_exact": [],
+      "rank_denominator": 2
+    },
+    "v4_train_control": {
+      "admitted": 7,
+      "arms": {
+        "norm_r2": {
+          "correct_in_original_pool128": 7,
+          "correct_in_top32": 6,
+          "correct_mapping_won": 5,
+          "edges": {
+            "FN": 46,
+            "FP": 7,
+            "TP": 40
+          },
+          "fates": {
+            "not_admitted": 5,
+            "outside_beam": 1,
+            "positive_depth_not_selected": 1,
+            "selected": 5
+          },
+          "in_beam_failed": {
+            "positive_depth_not_selected": 1
+          },
+          "original_norm_r2_in_top32": 6,
+          "prediction_present": 7,
+          "scene_exact": 4,
+          "timing": {
+            "peak_rss_kib": {
+              "max": 106768,
+              "median": 98448,
+              "n": 7
+            },
+            "probe_wall_s": {
+              "max": null,
+              "median": null,
+              "n": 0
+            },
+            "rank_wall_s": {
+              "max": 2.001103786751628,
+              "median": 0.03375250846147537,
+              "n": 7
+            },
+            "refinement_wall_s": {
+              "max": 2.9024938251823187,
+              "median": 2.1240593530237675,
+              "n": 7
+            },
+            "solver_wall_s": {
+              "max": 4.718933039344847,
+              "median": 2.3559122616425157,
+              "n": 7
+            },
+            "worker_wall_s": {
+              "max": 5.019726922735572,
+              "median": 2.616707779467106,
+              "n": 7
+            }
+          }
+        },
+        "norm_r2_pose128_rsv16_v1": {
+          "correct_in_original_pool128": 7,
+          "correct_in_top32": 7,
+          "correct_mapping_won": 5,
+          "edges": {
+            "FN": 43,
+            "FP": 4,
+            "TP": 43
+          },
+          "fates": {
+            "not_admitted": 5,
+            "positive_depth_not_selected": 2,
+            "selected": 5
+          },
+          "in_beam_failed": {
+            "positive_depth_not_selected": 2
+          },
+          "original_norm_r2_in_top32": 6,
+          "prediction_present": 7,
+          "scene_exact": 4,
+          "timing": {
+            "peak_rss_kib": {
+              "max": 114672,
+              "median": 98380,
+              "n": 7
+            },
+            "probe_wall_s": {
+              "max": 0.2403912888839841,
+              "median": 0.23101671412587166,
+              "n": 7
+            },
+            "rank_wall_s": {
+              "max": 2.207606017589569,
+              "median": 0.26669956371188164,
+              "n": 7
+            },
+            "refinement_wall_s": {
+              "max": 2.4365793680772185,
+              "median": 1.8707763375714421,
+              "n": 7
+            },
+            "solver_wall_s": {
+              "max": 4.42202924285084,
+              "median": 2.7033064840361476,
+              "n": 7
+            },
+            "worker_wall_s": {
+              "max": 4.719217519275844,
+              "median": 2.967333554290235,
+              "n": 7
+            }
+          }
+        }
+      },
+      "entered_beam": [
+        "S0018"
+      ],
+      "families": 12,
+      "fp_change": -3,
+      "gains_anonymous": [
+        "S0018"
+      ],
+      "gains_scene_exact": [
+        "S0018"
+      ],
+      "left_beam": [],
+      "losses_anonymous": [
+        "S0372"
+      ],
+      "losses_scene_exact": [
+        "S0372"
+      ],
+      "rank_denominator": 7
+    }
+  },
+  "confirmation_count": 0,
+  "decision": {
+    "formal_rerun_or_promotion": false,
+    "reasons": [
+      "PRIOR_CORRECT_CASE_REGRESSED",
+      "NO_NET_WHOLE_SCENE_GAIN"
+    ],
+    "status": "STOP_VARIANT"
+  },
+  "evaluation_sha256": "bd0fdf1bacb47862b01d46a08931deca3d4e6cf9578516f4f960c9bcf2df0a58",
+  "false_confirmation_risk": null,
+  "formal_roles_opened": false,
+  "independent_locked_score_replay_matched": true,
+  "prediction_lock_sha256": "aad082ff6d87fded3982a67faf18fd14c878f5fdacd40f6d86acd831746fa190",
+  "raw_images_or_truth_archives_opened": false,
+  "registration_sha256": "659f97b482b42aa8823ace42ab17f7331ed55fca7179dbb03037dfbab2869d8f",
+  "scope": "cached_track_geometry_solver_only",
+  "screen": "3443027.shuangxing_v4_pose_rerank_dev_v1_20261123",
+  "training": false
+}

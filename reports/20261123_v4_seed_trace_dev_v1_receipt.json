@@ -1,0 +1,74 @@
+{
+  "candidate_changed": false,
+  "cohorts": {
+    "v4_1_dev_only": {
+      "admitted": 2,
+      "correct_in_top32": 1,
+      "correct_rank_denominator": 2,
+      "edges": {
+        "FN": 3,
+        "FP": 3,
+        "TP": 11
+      },
+      "families": 2,
+      "fates": {
+        "outside_beam": 1,
+        "selected": 1
+      },
+      "original_solver_median_s": 3.4161707824096084,
+      "predictions_present": 2,
+      "scene_exact": 1,
+      "solver_median_s": 3.3701112526468933,
+      "trace_counts": {
+        "attempts": 256,
+        "finished": 256,
+        "max_nfev_hits": 18,
+        "numeric_errors": 0,
+        "residual_calls": 30039,
+        "seeds": 1448
+      },
+      "worker_failures": 0
+    },
+    "v4_train_control": {
+      "admitted": 7,
+      "correct_in_top32": 6,
+      "correct_rank_denominator": 7,
+      "edges": {
+        "FN": 46,
+        "FP": 7,
+        "TP": 40
+      },
+      "families": 12,
+      "fates": {
+        "not_admitted": 5,
+        "outside_beam": 1,
+        "positive_depth_not_selected": 1,
+        "selected": 5
+      },
+      "original_solver_median_s": 2.3409054912626743,
+      "predictions_present": 7,
+      "scene_exact": 4,
+      "solver_median_s": 2.334479523822665,
+      "trace_counts": {
+        "attempts": 896,
+        "finished": 896,
+        "max_nfev_hits": 65,
+        "numeric_errors": 0,
+        "residual_calls": 100373,
+        "seeds": 4696
+      },
+      "worker_failures": 0
+    }
+  },
+  "confirmation_count": 0,
+  "evaluation_sha256": "1f869b84c5497ff3824917d8c1cf2666290253e8bee03144e2461142207fd232",
+  "formal_promotion": false,
+  "formal_roles_opened": false,
+  "independent_locked_score_replay_matched": true,
+  "prediction_lock_sha256": "e180ff19bf61508b21f78e0fecb4931db0df9f675993dd2c43c1aaa754afe415",
+  "raw_images_or_truth_archives_opened": false,
+  "registration_sha256": "4febaad5283fd7f890c0aa803130ca41972a21101162f183b02de97162fa96cc",
+  "screen": "3803478.shuangxing_v4_seed_trace_dev_v1_20261123",
+  "status": "STAGE_A_DIAGNOSTIC_ONLY_BASELINE_PARITY_PASSED",
+  "training": false
+}

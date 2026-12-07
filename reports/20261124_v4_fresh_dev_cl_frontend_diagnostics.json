@@ -1,0 +1,3300 @@
+{
+  "formal_assets_accessed": false,
+  "labels_source": "already_locked_evaluation.json frame detections and track replay; no truth archive access",
+  "prediction_or_solver_rerun": false,
+  "provenance_sha256": {
+    "audit_source": "6cd07e5fc433abb40590d6b6f51775b757438edf9bef4e9c8500387c5413e9eb",
+    "eligibility": "d9660bc8c0fd694d14ece1db666a4fdef776c3ea19bc5b6b21711548800d0ed6",
+    "evaluation": "90bd5de8d8714437dbf39d2c38201ebc8cd239dcb6908749d6678f8006882850",
+    "evaluation_lock": "ffea5f70f49b5ebe20072fadec87b8f5a80e96741f2ba7ae505be93948321507",
+    "prediction_lock": "c12d37283482851911aa3e953ca37c11fe481c7e43fb0711ca165669af0b192b",
+    "registration": "f7968da1da9e9b4ea7101edcb7e4c798b5808775abbf55da647725c8cda4f771"
+  },
+  "raw_images_reopened": false,
+  "role": "used_synthetic_development_only",
+  "roster": [
+    "S1219",
+    "S3017",
+    "S4748",
+    "S5487",
+    "S7063",
+    "S8815",
+    "S4939"
+  ],
+  "scenes": {
+    "S1219": {
+      "admission_actual_track_counts": [
+        6,
+        7
+      ],
+      "admission_complete_track_counts": [
+        6,
+        5
+      ],
+      "admission_reasons": [
+        "MISSING_OBSERVATION",
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "baseline_km": 0.3,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 6
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 6
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              6,
+              6
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_counts": {
+              "birth": 6
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "6,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              102,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "ambiguous": 2,
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    38
+                  ],
+                  "target_frames": 14,
+                  "track_id": 3,
+                  "valid_frames": 14
+                },
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    22
+                  ],
+                  "target_frames": 3,
+                  "track_id": 6,
+                  "valid_frames": 3
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 7
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              7,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ],
+            "event_counts": {
+              "birth": 7,
+              "break:miss_limit": 1,
+              "miss": 3
+            },
+            "rejected_tracks": [
+              {
+                "missing_selected_frames": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "missing_selected_frames": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 6
+              }
+            ],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "miss_limit",
+                "max_consecutive_hits": 14,
+                "observation_count": 14,
+                "selected_frames_missing": [
+                  38
+                ],
+                "selected_frames_present": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 3,
+                "observation_count": 3,
+                "selected_frames_missing": [
+                  22
+                ],
+                "selected_frames_present": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 6
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "6,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              102,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 5,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "3e8932460d779968f7902abe73509894254f1e8de2ddf73efcde9c0108d276d6",
+        "L": "e8b0e397917f8f6a0f1b8d391c3c5ccedb036bb1a91b5def89826b9310468cf3"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    },
+    "S3017": {
+      "admission_actual_track_counts": [
+        5,
+        7
+      ],
+      "admission_complete_track_counts": [
+        5,
+        3
+      ],
+      "admission_reasons": [
+        "MISSING_OBSERVATION",
+        "TRACK_COUNT_MISMATCH",
+        "N_UNSUPPORTED"
+      ],
+      "baseline_km": 3.0,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                1
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                1
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "ambiguous": 1,
+              "stable": 4
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 2,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 1,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 2,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 16,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "1": 16,
+              "5": 1
+            }
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                1
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "ambiguous": 6,
+              "stable": 3
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    38
+                  ],
+                  "target_frames": 7,
+                  "track_id": 4,
+                  "valid_frames": 11
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    38
+                  ],
+                  "target_frames": 11,
+                  "track_id": 1,
+                  "valid_frames": 11
+                },
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    22
+                  ],
+                  "target_frames": 6,
+                  "track_id": 6,
+                  "valid_frames": 6
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    38
+                  ],
+                  "target_frames": 11,
+                  "track_id": 3,
+                  "valid_frames": 11
+                },
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    22,
+                    38
+                  ],
+                  "target_frames": 1,
+                  "track_id": 7,
+                  "valid_frames": 1
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 9
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              7,
+              3
+            ],
+            "eligible_track_ids": [
+              0,
+              2,
+              5
+            ],
+            "event_counts": {
+              "birth": 9,
+              "break:miss_limit": 1,
+              "break:suspected_merge": 4,
+              "miss": 3,
+              "suspected_merge": 5
+            },
+            "rejected_tracks": [
+              {
+                "missing_selected_frames": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "missing_selected_frames": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "missing_selected_frames": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "missing_selected_frames": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 6
+              },
+              {
+                "missing_selected_frames": [
+                  22,
+                  38
+                ],
+                "stable": false,
+                "track_id": 7
+              },
+              {
+                "missing_selected_frames": [
+                  22,
+                  38
+                ],
+                "stable": false,
+                "track_id": 8
+              }
+            ],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "miss_limit",
+                "max_consecutive_hits": 11,
+                "observation_count": 11,
+                "selected_frames_missing": [
+                  38
+                ],
+                "selected_frames_present": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "suspected_merge",
+                "max_consecutive_hits": 11,
+                "observation_count": 11,
+                "selected_frames_missing": [
+                  38
+                ],
+                "selected_frames_present": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "suspected_merge",
+                "max_consecutive_hits": 11,
+                "observation_count": 11,
+                "selected_frames_missing": [
+                  38
+                ],
+                "selected_frames_present": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 6,
+                "observation_count": 6,
+                "selected_frames_missing": [
+                  22
+                ],
+                "selected_frames_present": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 6
+              },
+              {
+                "end_reason": "suspected_merge",
+                "max_consecutive_hits": 1,
+                "observation_count": 1,
+                "selected_frames_missing": [
+                  22,
+                  38
+                ],
+                "selected_frames_present": [],
+                "stable": false,
+                "track_id": 7
+              },
+              {
+                "end_reason": "suspected_merge",
+                "max_consecutive_hits": 1,
+                "observation_count": 1,
+                "selected_frames_missing": [
+                  22,
+                  38
+                ],
+                "selected_frames_present": [],
+                "stable": false,
+                "track_id": 8
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 5,
+              "5,1,1": 5,
+              "6,0,0": 7
+            },
+            "tp_fp_fn_total": [
+              92,
+              5,
+              10
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "1": 9,
+              "5": 1
+            }
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 3,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 3
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "fa4aaa5392eca73684d75533296c818e43b2e480beccbf5c5025593679932752",
+        "L": "6596e8060e15727b7163cbba6b57004df6f859725e56086e45e9033f43d8ea22"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    },
+    "S4748": {
+      "admission_actual_track_counts": [
+        5,
+        6
+      ],
+      "admission_complete_track_counts": [
+        5,
+        6
+      ],
+      "admission_reasons": [
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "baseline_km": 3.0,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                5
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                5
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "5": 17
+            }
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 6
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 6
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              6,
+              6
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_counts": {
+              "birth": 6
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "6,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              102,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 5,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "0945075e4efd1ff5af1b4461586ce8e3953a52a5c649b84abac7d5ea784a80b1",
+        "L": "4a6ed41ded05bb1da85a82efd3d5bb90b9f5b20b81657f2d1d4e08a89b528f79"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    },
+    "S4939": {
+      "admission_actual_track_counts": [
+        5,
+        5
+      ],
+      "admission_complete_track_counts": [
+        5,
+        5
+      ],
+      "admission_reasons": [],
+      "baseline_km": 0.3,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                6
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                6
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "6": 17
+            }
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                6
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                6
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "6": 17
+            }
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 0,
+        "association_misses": 2,
+        "extra_edges": 2,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "candidate",
+        "L": "candidate"
+      },
+      "result_sha256": {
+        "C": "e5a86f0fe769bad263e0c10f0d5bff4fe6c871ef28f384970aa0db359785ead7",
+        "L": "defb03c9eac78785199da05474c1f29807ff62fe26abf4adc3cf939b70ae7eba"
+      },
+      "three_epoch_eligibility": "complete",
+      "tracking_identical_between_arms": true
+    },
+    "S5487": {
+      "admission_actual_track_counts": [
+        6,
+        5
+      ],
+      "admission_complete_track_counts": [
+        6,
+        5
+      ],
+      "admission_reasons": [
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "baseline_km": 3.0,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 6
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 6
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              6,
+              6
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_counts": {
+              "birth": 6
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "6,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              102,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                2
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                2
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "2": 17
+            }
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 5,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "ffaf12c425dfa3bc6950f1a843e2b696f9685ca63c53488f11793d49c7f65a57",
+        "L": "75ce140f88c2d2a25346bf48569ed494225e06d2fd8daf3712533e4563b022af"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    },
+    "S7063": {
+      "admission_actual_track_counts": [
+        5,
+        6
+      ],
+      "admission_complete_track_counts": [
+        5,
+        6
+      ],
+      "admission_reasons": [
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "baseline_km": 3.0,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": [
+                2
+              ]
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 5,
+              "scored_tp_fp_fn": [
+                5,
+                0,
+                1
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": [
+                2
+              ]
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 5
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 5
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              5,
+              5
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "event_counts": {
+              "birth": 5
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "5,0,1": 17
+            },
+            "tp_fp_fn_total": [
+              85,
+              0,
+              17
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {
+              "2": 17
+            }
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 6,
+              "scored_tp_fp_fn": [
+                6,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 6
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 6
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              6,
+              6
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_counts": {
+              "birth": 6
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "6,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              102,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        }
+      },
+      "design_n": 6,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frozen_edge_losses": {
+        "admission": 5,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "0386401980d8d18798294363de63aa0503ca6e2665aea8a415553fab2b9d9726",
+        "L": "c8f489002e630ce955786254d80d3c1dda39fc18bd356cbb9ceb066c5a4d80c7"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    },
+    "S8815": {
+      "admission_actual_track_counts": [
+        8,
+        9
+      ],
+      "admission_complete_track_counts": [
+        8,
+        7
+      ],
+      "admission_reasons": [
+        "MISSING_OBSERVATION",
+        "TRACK_COUNT_MISMATCH"
+      ],
+      "baseline_km": 0.3,
+      "cameras": {
+        "A": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 8,
+              "scored_tp_fp_fn": [
+                8,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 8,
+              "scored_tp_fp_fn": [
+                8,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "stable": 8
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 6,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 7,
+                  "valid_frames": 17
+                }
+              ],
+              "7": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "8": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 8
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              8,
+              8
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_counts": {
+              "birth": 8
+            },
+            "rejected_tracks": [],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 6
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 7
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "8,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              136,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        },
+        "B": {
+          "endpoint_detection": [
+            {
+              "frame": 22,
+              "localized_peaks": 8,
+              "scored_tp_fp_fn": [
+                8,
+                0,
+                0
+              ],
+              "time_s": 44.0,
+              "unmatched_endpoint_common_ids": []
+            },
+            {
+              "frame": 38,
+              "localized_peaks": 8,
+              "scored_tp_fp_fn": [
+                8,
+                0,
+                0
+              ],
+              "time_s": 76.0,
+              "unmatched_endpoint_common_ids": []
+            }
+          ],
+          "scored_track_to_target_replay": {
+            "label_status_counts": {
+              "ambiguous": 2,
+              "stable": 7
+            },
+            "targets": {
+              "1": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 7,
+                  "valid_frames": 17
+                }
+              ],
+              "2": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 1,
+                  "valid_frames": 17
+                }
+              ],
+              "3": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 2,
+                  "valid_frames": 17
+                }
+              ],
+              "4": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 4,
+                  "valid_frames": 17
+                }
+              ],
+              "5": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 0,
+                  "valid_frames": 17
+                }
+              ],
+              "6": [
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    38
+                  ],
+                  "target_frames": 7,
+                  "track_id": 6,
+                  "valid_frames": 7
+                },
+                {
+                  "id_switches": 0,
+                  "label_status": "ambiguous",
+                  "selected_unmatched_frames": [
+                    22
+                  ],
+                  "target_frames": 10,
+                  "track_id": 8,
+                  "valid_frames": 10
+                }
+              ],
+              "7": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 5,
+                  "valid_frames": 17
+                }
+              ],
+              "8": [
+                {
+                  "id_switches": 0,
+                  "label_status": "stable",
+                  "selected_unmatched_frames": [],
+                  "target_frames": 17,
+                  "track_id": 3,
+                  "valid_frames": 17
+                }
+              ]
+            },
+            "tracks": 9
+          },
+          "tracker_handoff": {
+            "admission_actual_complete_counts": [
+              9,
+              7
+            ],
+            "eligible_track_ids": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7
+            ],
+            "event_counts": {
+              "birth": 9,
+              "break:miss_limit": 1,
+              "miss": 3
+            },
+            "rejected_tracks": [
+              {
+                "missing_selected_frames": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 6
+              },
+              {
+                "missing_selected_frames": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 8
+              }
+            ],
+            "tracks": [
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 0
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 1
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 2
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 3
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 4
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 5
+              },
+              {
+                "end_reason": "miss_limit",
+                "max_consecutive_hits": 7,
+                "observation_count": 7,
+                "selected_frames_missing": [
+                  38
+                ],
+                "selected_frames_present": [
+                  22
+                ],
+                "stable": true,
+                "track_id": 6
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 17,
+                "observation_count": 17,
+                "selected_frames_missing": [],
+                "selected_frames_present": [
+                  22,
+                  38
+                ],
+                "stable": true,
+                "track_id": 7
+              },
+              {
+                "end_reason": "end_of_window",
+                "max_consecutive_hits": 10,
+                "observation_count": 10,
+                "selected_frames_missing": [
+                  22
+                ],
+                "selected_frames_present": [
+                  38
+                ],
+                "stable": true,
+                "track_id": 8
+              }
+            ]
+          },
+          "window_detection_counts": {
+            "frames": 17,
+            "per_frame_tp_fp_fn_distribution": {
+              "8,0,0": 17
+            },
+            "tp_fp_fn_total": [
+              136,
+              0,
+              0
+            ],
+            "unmatched_endpoint_common_id_frame_counts": {}
+          }
+        }
+      },
+      "design_n": 8,
+      "endpoint_common_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "frozen_edge_losses": {
+        "admission": 7,
+        "association_misses": 0,
+        "extra_edges": 0,
+        "front_end": 1
+      },
+      "frozen_terminal_status": {
+        "C": "refused",
+        "L": "refused"
+      },
+      "result_sha256": {
+        "C": "a7d4c54c9adf5d583d00be8767e99be3ca267b00c02c700b341b954641e93d84",
+        "L": "42b608eadb36eb0379e5b1878f4241cd73651584839498a2b5c2436b58af45df"
+      },
+      "three_epoch_eligibility": "two_epoch_admission_failed",
+      "tracking_identical_between_arms": true
+    }
+  },
+  "scope": "post_lock_frontend_failure_diagnostics_from_frozen_artifacts",
+  "truth_archives_reopened": false
+}

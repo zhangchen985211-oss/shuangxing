@@ -1,0 +1,16 @@
+{
+  "draft_complete_records": 399,
+  "rejected_sequence": "S0351",
+  "reason": "shared target 1 deposited PSF-tail signal despite disjoint center visibility",
+  "preserved_under": null,
+  "final_data_separate": true,
+  "previously_preserved_under": "provenance/draft01_metadata",
+  "cleanup": {
+    "date": "2026-11-16",
+    "status": "obsolete_draft_payload_removed",
+    "removed_file_count": 419,
+    "removed_uncompressed_bytes": 1954168,
+    "source_report_archive_copy_removed": true,
+    "final_data_unchanged": true
+  }
+}

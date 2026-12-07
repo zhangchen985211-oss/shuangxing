@@ -1,0 +1,4740 @@
+{
+  "run_id": "20261122_f16_native_epoch_isolated_v3",
+  "status": "passed_native_isolated_development_prefix_v2",
+  "recorded_at": "2026-11-22T14:22:18.169427+08:00",
+  "method": "f16-native-epoch-separator-prototype-v2",
+  "formal_reference_admitted": false,
+  "declared_role": "public_development_only",
+  "policy": {
+    "observations_read": true,
+    "truth_read": false,
+    "association_solver_runs": 3,
+    "calibration_or_test_algorithm_runs": 0,
+    "native_solver": true,
+    "independent_replay": true,
+    "file_isolation": "bwrap",
+    "resource_isolation": "systemd cgroup v2"
+  },
+  "cases": {
+    "061f0a8a68cf59d3": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/061f0a8a68cf59d3",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288811496406053"
+        ],
+        "returncode": 0,
+        "started_ns": 8288751497462241,
+        "finished_ns": 8288752021960876,
+        "elapsed_seconds": 0.524498635,
+        "stdout_sha256": "adbe506afd1b42891d48be1d7d1afc21a77f4ae15b1a5b5e8d25680c67ff0cd1",
+        "log_sha256": "2179718dbf1d14b6c4a1c8a5101aac4b91d5e3b7f252c752c242b4e448add800",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+            "published_ns": 8288751937421616
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "pose_budget",
+            "seed_count": 2,
+            "probe_count": 12,
+            "split_count": 7,
+            "artifact_sha256": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+            "finished_ns": 8288751997540863
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_061f0a8a68cf59d3_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/061f0a8a68cf59d3",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288811496406053"
+        ],
+        "returncode": 0,
+        "started_ns": 8288752022352165,
+        "finished_ns": 8288752299174765,
+        "elapsed_seconds": 0.2768226,
+        "stdout_sha256": "6437aea4398c351725485e812fe57939c99c069b1f8db65b4e69db4b6d311911",
+        "log_sha256": "7212b7d5d5ebc2b2a04331cef109197ffeda1793c28b4a4a9d041f1182ccb72c",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "9f7a68200eeb41e4d90a11f0d8a5ed273ea0655cc991e90cbbba10477689caab",
+            "replay_done_ns": 8288752276095680
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "061f0a8a68cf59d3",
+        "contract_sha256": "1852a9c421c2aad60638d8e7b2c2acffa0679eb081f785adb164d7fd68e92686",
+        "search_sha256": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+        "summary_sha256": "9f7a68200eeb41e4d90a11f0d8a5ed273ea0655cc991e90cbbba10477689caab",
+        "summary": {
+          "interval": [
+            1,
+            5
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": "anchor-0",
+          "mapping": [
+            [
+              0,
+              1000
+            ]
+          ],
+          "state": "candidate_match",
+          "confirmed_match": false,
+          "frontier": {
+            "R00": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R10": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R11": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 4,
+          "product_frontier_count": 44,
+          "unchecked_cells": 32,
+          "counts": {
+            "probe": 12,
+            "rotate": 3,
+            "sphere": 4,
+            "seed": 2
+          },
+          "local_verified_exclusions": 0,
+          "midpoints": {
+            "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+              "x-",
+              "y-"
+            ],
+            "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+              "y-",
+              "z-"
+            ],
+            "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+              "x-",
+              "z-"
+            ]
+          },
+          "logical_stop": "pose_budget"
+        },
+        "replay_done_ns": 8288752276095680,
+        "deadline_ns": 8288811496406053,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.779689627,
+      "artifact_sha256": "e0a77dc22d82c732006cf32bdac2b998f53d1afde52a38405c61e1bcb6e26215",
+      "summary": {
+        "interval": [
+          1,
+          5
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": "anchor-0",
+        "mapping": [
+          [
+            0,
+            1000
+          ]
+        ],
+        "state": "candidate_match",
+        "confirmed_match": false,
+        "frontier": {
+          "R00": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R10": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R11": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 4,
+        "product_frontier_count": 44,
+        "unchecked_cells": 32,
+        "counts": {
+          "probe": 12,
+          "rotate": 3,
+          "sphere": 4,
+          "seed": 2
+        },
+        "local_verified_exclusions": 0,
+        "midpoints": {
+          "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+            "x-",
+            "y-"
+          ],
+          "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+            "y-",
+            "z-"
+          ],
+          "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+            "x-",
+            "z-"
+          ]
+        },
+        "logical_stop": "pose_budget"
+      }
+    },
+    "3f07a7f2ce955a86": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/3f07a7f2ce955a86",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288812299544544"
+        ],
+        "returncode": 0,
+        "started_ns": 8288752300332646,
+        "finished_ns": 8288752843201168,
+        "elapsed_seconds": 0.542868522,
+        "stdout_sha256": "a4e44883f901a94659d0f7400bd41cc8419ac09b7d946572707ceac8dbb3a749",
+        "log_sha256": "556f6b6258ae6e5486c86a0ef38c4c19478f7dc2c0de6f93da51b16c358520ba",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+            "published_ns": 8288752761446346
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "pose_budget",
+            "seed_count": 2,
+            "probe_count": 12,
+            "split_count": 7,
+            "artifact_sha256": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+            "finished_ns": 8288752819793038
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_3f07a7f2ce955a86_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/3f07a7f2ce955a86",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288812299544544"
+        ],
+        "returncode": 0,
+        "started_ns": 8288752843526117,
+        "finished_ns": 8288753123184618,
+        "elapsed_seconds": 0.279658501,
+        "stdout_sha256": "73655fc608fbb2bb389921f2228f60c5e9bd81d55b6a328537a365997b53a0e8",
+        "log_sha256": "d584601cda0129970c1b8ffc910d6cae2b27018e88401056352f3f15c7b588cc",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "ad0541d7a652d2aaab8d1f087f15f4a10132ad7302db2c70b16229bb44ccd21a",
+            "replay_done_ns": 8288753099366221
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "3f07a7f2ce955a86",
+        "contract_sha256": "f2efe2ba1a0835400dcebafae610ded6f500dd49245cab70836e9220c3caaf04",
+        "search_sha256": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+        "summary_sha256": "ad0541d7a652d2aaab8d1f087f15f4a10132ad7302db2c70b16229bb44ccd21a",
+        "summary": {
+          "interval": [
+            1,
+            7
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": "anchor-0",
+          "mapping": [
+            [
+              0,
+              1000
+            ]
+          ],
+          "state": "candidate_match",
+          "confirmed_match": false,
+          "frontier": {
+            "R00": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R10": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R11": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 4,
+          "product_frontier_count": 44,
+          "unchecked_cells": 32,
+          "counts": {
+            "probe": 12,
+            "rotate": 3,
+            "sphere": 4,
+            "seed": 2
+          },
+          "local_verified_exclusions": 0,
+          "midpoints": {
+            "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+              "x-",
+              "y-"
+            ],
+            "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+              "y-",
+              "z-"
+            ],
+            "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+              "x-",
+              "z-"
+            ]
+          },
+          "logical_stop": "pose_budget"
+        },
+        "replay_done_ns": 8288753099366221,
+        "deadline_ns": 8288812299544544,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.799821677,
+      "artifact_sha256": "95906fff2b6fdb04ab6b3fcd41be37b40a1e1cd88bb293cc0f6f6160b250aaf1",
+      "summary": {
+        "interval": [
+          1,
+          7
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": "anchor-0",
+        "mapping": [
+          [
+            0,
+            1000
+          ]
+        ],
+        "state": "candidate_match",
+        "confirmed_match": false,
+        "frontier": {
+          "R00": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R10": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R11": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 4,
+        "product_frontier_count": 44,
+        "unchecked_cells": 32,
+        "counts": {
+          "probe": 12,
+          "rotate": 3,
+          "sphere": 4,
+          "seed": 2
+        },
+        "local_verified_exclusions": 0,
+        "midpoints": {
+          "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+            "x-",
+            "y-"
+          ],
+          "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+            "y-",
+            "z-"
+          ],
+          "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+            "x-",
+            "z-"
+          ]
+        },
+        "logical_stop": "pose_budget"
+      }
+    },
+    "6a5cd909e1b1bc3f": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/6a5cd909e1b1bc3f",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288813123551892"
+        ],
+        "returncode": 0,
+        "started_ns": 8288753124405004,
+        "finished_ns": 8288753642424465,
+        "elapsed_seconds": 0.518019461,
+        "stdout_sha256": "def310ffa378162e74447633c547af60e7356061c7a6d86d55f9cf837bf0f82d",
+        "log_sha256": "03c9dead5c2e1b1370ddb7cb04dced4fc385dcd6ddde7e7a51f2e1214016402f",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55",
+            "published_ns": 8288753560482397
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "pose_budget",
+            "seed_count": 2,
+            "probe_count": 12,
+            "split_count": 7,
+            "artifact_sha256": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55",
+            "finished_ns": 8288753619652350
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v3_3398465_6a5cd909e1b1bc3f_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker_v2.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v3/6a5cd909e1b1bc3f",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8288813123551892"
+        ],
+        "returncode": 0,
+        "started_ns": 8288753642754282,
+        "finished_ns": 8288753921253276,
+        "elapsed_seconds": 0.278498994,
+        "stdout_sha256": "6f1b7bee09b979bc5367269d87c46c0329c15537352eb32380e47bc88c3e7e32",
+        "log_sha256": "77990b20450f8f8155fdde51347158274b7e50e06be78d9509ed7a8839e2e861",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "79e07e9fe430149e040a00f81969b3f19de1b1f7376daa3f89869850eb1c94a5",
+            "replay_done_ns": 8288753897831683
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "6a5cd909e1b1bc3f",
+        "contract_sha256": "2f430b61e3b06a9f18c362ba3e229edb36aceced0ad30aaeffc2a36553723ecc",
+        "search_sha256": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55",
+        "summary_sha256": "79e07e9fe430149e040a00f81969b3f19de1b1f7376daa3f89869850eb1c94a5",
+        "summary": {
+          "interval": [
+            1,
+            6
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": "anchor-0",
+          "mapping": [
+            [
+              0,
+              1000
+            ]
+          ],
+          "state": "candidate_match",
+          "confirmed_match": false,
+          "frontier": {
+            "R00": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R10": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R11": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0/0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T0/1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "y-",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                  ]
+                },
+                "T0/2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "z-"
+                  ]
+                },
+                "T0/3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                    "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                    "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 4,
+          "product_frontier_count": 44,
+          "unchecked_cells": 32,
+          "counts": {
+            "probe": 12,
+            "rotate": 3,
+            "sphere": 4,
+            "seed": 2
+          },
+          "local_verified_exclusions": 0,
+          "midpoints": {
+            "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+              "x-",
+              "y-"
+            ],
+            "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+              "y-",
+              "z-"
+            ],
+            "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+              "x-",
+              "z-"
+            ]
+          },
+          "logical_stop": "pose_budget"
+        },
+        "replay_done_ns": 8288753897831683,
+        "deadline_ns": 8288813123551892,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.774279791,
+      "artifact_sha256": "f7238cb83848458269f2cbd2341d73f23311cc6d6046d0f59ea3397200e40d55",
+      "summary": {
+        "interval": [
+          1,
+          6
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": "anchor-0",
+        "mapping": [
+          [
+            0,
+            1000
+          ]
+        ],
+        "state": "candidate_match",
+        "confirmed_match": false,
+        "frontier": {
+          "R00": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R10": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R11": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0/0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T0/1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "y-",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63"
+                ]
+              },
+              "T0/2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "z-"
+                ]
+              },
+              "T0/3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397",
+                  "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63",
+                  "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 4,
+        "product_frontier_count": 44,
+        "unchecked_cells": 32,
+        "counts": {
+          "probe": 12,
+          "rotate": 3,
+          "sphere": 4,
+          "seed": 2
+        },
+        "local_verified_exclusions": 0,
+        "midpoints": {
+          "m_9457ee16e6d8ba9e4b6251c002ef10f40cb72f1d2ff6a475be1be5bd28175397": [
+            "x-",
+            "y-"
+          ],
+          "m_17d124150de72f0189eef91b39a17910203aca3b195b971c9cd53ec7a543da63": [
+            "y-",
+            "z-"
+          ],
+          "m_2dff576de45b4e58813ca5e6992e209d25797557628273a41a79606f7bc34c55": [
+            "x-",
+            "z-"
+          ]
+        },
+        "logical_stop": "pose_budget"
+      }
+    }
+  },
+  "next_action": "Read-only replay, scheduler audit and comparison with the frozen v1 bridge; do not admit the formal reference yet."
+}

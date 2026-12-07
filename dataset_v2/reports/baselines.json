@@ -1,0 +1,204 @@
+{
+  "L8": {
+    "all": {
+      "n": 700,
+      "accept": 15,
+      "abstain": 685,
+      "error": 0,
+      "abstain_reasons": {
+        "fit_gate": 530,
+        "cheirality": 105,
+        "short": 25,
+        "rank": 25
+      },
+      "correct": 9,
+      "wrong_accept": 6,
+      "wrong_accept_rate": 0.4,
+      "coverage": 0.0214,
+      "median_fit": 10.2902
+    },
+    "certified_unique": {
+      "n": 572,
+      "accept": 11,
+      "abstain": 561,
+      "error": 0,
+      "abstain_reasons": {
+        "fit_gate": 492,
+        "cheirality": 69
+      },
+      "correct": 9,
+      "wrong_accept": 2,
+      "wrong_accept_rate": 0.1818,
+      "coverage": 0.0192,
+      "median_fit": 9.1762
+    },
+    "other": {
+      "n": 128,
+      "accept": 4,
+      "abstain": 124,
+      "error": 0,
+      "abstain_reasons": {
+        "fit_gate": 38,
+        "short": 25,
+        "rank": 25,
+        "cheirality": 36
+      },
+      "correct": 0,
+      "wrong_accept": 4,
+      "wrong_accept_rate": 1.0,
+      "coverage": 0.0312,
+      "median_fit": 12.002
+    },
+    "static": {
+      "n": 650,
+      "accept": 15,
+      "abstain": 635,
+      "error": 0,
+      "abstain_reasons": {
+        "fit_gate": 501,
+        "cheirality": 84,
+        "short": 25,
+        "rank": 25
+      },
+      "correct": 9,
+      "wrong_accept": 6,
+      "wrong_accept_rate": 0.4,
+      "coverage": 0.0231,
+      "median_fit": 10.2902
+    },
+    "smooth": {
+      "n": 25,
+      "accept": 0,
+      "abstain": 25,
+      "error": 0,
+      "abstain_reasons": {
+        "fit_gate": 13,
+        "cheirality": 12
+      },
+      "correct": 0,
+      "wrong_accept": 0,
+      "wrong_accept_rate": null,
+      "coverage": 0.0,
+      "median_fit": null
+    },
+    "free": {
+      "n": 25,
+      "accept": 0,
+      "abstain": 25,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 9,
+        "fit_gate": 16
+      },
+      "correct": 0,
+      "wrong_accept": 0,
+      "wrong_accept_rate": null,
+      "coverage": 0.0,
+      "median_fit": null
+    }
+  },
+  "L8R": {
+    "all": {
+      "n": 700,
+      "accept": 476,
+      "abstain": 224,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 105,
+        "fit_gate": 36,
+        "short": 25,
+        "rank": 25,
+        "cheirality_refined": 33
+      },
+      "correct": 438,
+      "wrong_accept": 38,
+      "wrong_accept_rate": 0.0798,
+      "coverage": 0.68,
+      "median_fit": 2.1994
+    },
+    "certified_unique": {
+      "n": 572,
+      "accept": 456,
+      "abstain": 116,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 69,
+        "fit_gate": 20,
+        "cheirality_refined": 27
+      },
+      "correct": 424,
+      "wrong_accept": 32,
+      "wrong_accept_rate": 0.0702,
+      "coverage": 0.7972,
+      "median_fit": 2.1739
+    },
+    "other": {
+      "n": 128,
+      "accept": 20,
+      "abstain": 108,
+      "error": 0,
+      "abstain_reasons": {
+        "short": 25,
+        "rank": 25,
+        "cheirality": 36,
+        "fit_gate": 16,
+        "cheirality_refined": 6
+      },
+      "correct": 14,
+      "wrong_accept": 6,
+      "wrong_accept_rate": 0.3,
+      "coverage": 0.1562,
+      "median_fit": 2.9985
+    },
+    "static": {
+      "n": 650,
+      "accept": 466,
+      "abstain": 184,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 84,
+        "fit_gate": 20,
+        "short": 25,
+        "rank": 25,
+        "cheirality_refined": 30
+      },
+      "correct": 428,
+      "wrong_accept": 38,
+      "wrong_accept_rate": 0.0815,
+      "coverage": 0.7169,
+      "median_fit": 2.1814
+    },
+    "smooth": {
+      "n": 25,
+      "accept": 4,
+      "abstain": 21,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 12,
+        "fit_gate": 8,
+        "cheirality_refined": 1
+      },
+      "correct": 4,
+      "wrong_accept": 0,
+      "wrong_accept_rate": 0.0,
+      "coverage": 0.16,
+      "median_fit": 11.4423
+    },
+    "free": {
+      "n": 25,
+      "accept": 6,
+      "abstain": 19,
+      "error": 0,
+      "abstain_reasons": {
+        "cheirality": 9,
+        "fit_gate": 8,
+        "cheirality_refined": 2
+      },
+      "correct": 6,
+      "wrong_accept": 0,
+      "wrong_accept_rate": 0.0,
+      "coverage": 0.24,
+      "median_fit": 5.5863
+    }
+  }
+}

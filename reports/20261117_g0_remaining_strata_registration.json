@@ -1,0 +1,109 @@
+{
+  "registered_at": "2026-11-17T23:06:46.533381+08:00",
+  "purpose": "Run all seven remaining pilot strata first-parent diagnostics without success-based selection.",
+  "selection_source": "runs/20261117_phase1_verified/eval/pilot_selection.csv",
+  "selection_rule": "pilot_rank=1 for the three K3 strata plus d60,d120,d0 and B24 strata",
+  "experiments": [
+    {
+      "label": "layer_01",
+      "opaque_id": "6a5cd909e1b1bc3f",
+      "stratum": "N6_K3_s2_B100_R800_d480_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_01.yaml",
+      "config_hash": "c48be6a5b378108841755d8ea857b80285b69ce8247f5f5edeb3cbed27beb94f",
+      "tasks": "tasks/g0_remaining_strata_layer_01_opaque.csv",
+      "task_sha256": "87787d07fadff740e66026e735a0039f9a291f82850502c48eb6d2dfadd2c66c",
+      "run": "runs/20261117_g0_remaining_strata/layer_01"
+    },
+    {
+      "label": "layer_02",
+      "opaque_id": "382806eebae3322f",
+      "stratum": "N7_K3_s2_B100_R800_d480_static",
+      "method": "g0-beam",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_02.yaml",
+      "config_hash": "76ca97cb12cb329e714879d10231dd1eebe39cffed8f2a5a736f0843073eb735",
+      "tasks": "tasks/g0_remaining_strata_layer_02_opaque.csv",
+      "task_sha256": "e626bdce14cdd8d21daafad20efc6c3606b7861bd025d482bac2e0a50b1158d8",
+      "run": "runs/20261117_g0_remaining_strata/layer_02"
+    },
+    {
+      "label": "layer_03",
+      "opaque_id": "f3db8f13d55ee0da",
+      "stratum": "N8_K3_s2_B100_R800_d480_static",
+      "method": "g0-beam",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_03.yaml",
+      "config_hash": "c39dc9b452357b8331cad9d746595444abdf96a7b57788cbfc6d015d50f09e50",
+      "tasks": "tasks/g0_remaining_strata_layer_03_opaque.csv",
+      "task_sha256": "9ce847e86a425bac78e271fc26dd7d5d433ef7b542c03bbeecfc1cd13bc61c77",
+      "run": "runs/20261117_g0_remaining_strata/layer_03"
+    },
+    {
+      "label": "layer_04",
+      "opaque_id": "f348935f19526168",
+      "stratum": "N6_K2_s2_B100_R800_d60_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_04.yaml",
+      "config_hash": "c12b85bd88dcc2824ea3f5360aee5efca338018e977ee1b750df533704d4b105",
+      "tasks": "tasks/g0_remaining_strata_layer_04_opaque.csv",
+      "task_sha256": "b3b17fbbeb203867675a3fca7823221a3b2ac100a0d19130a5fca710b758d5f3",
+      "run": "runs/20261117_g0_remaining_strata/layer_04"
+    },
+    {
+      "label": "layer_05",
+      "opaque_id": "511797713bd65401",
+      "stratum": "N6_K2_s2_B100_R800_d120_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_05.yaml",
+      "config_hash": "66c2cd3cf991db1d50f1a1e9f851c24b6a34fa7f51f087c7f2b18cf06b8984fd",
+      "tasks": "tasks/g0_remaining_strata_layer_05_opaque.csv",
+      "task_sha256": "311fe5958335924906eb980d37c5975464f4fe4bd061bbfa0023b906df4c972f",
+      "run": "runs/20261117_g0_remaining_strata/layer_05"
+    },
+    {
+      "label": "layer_06",
+      "opaque_id": "3afc35b3e490039c",
+      "stratum": "N6_K2_s2_B100_R800_d0_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_06.yaml",
+      "config_hash": "af1c487513c206ae409356d6d418be028ed2920d32f4da248e82c975183fa846",
+      "tasks": "tasks/g0_remaining_strata_layer_06_opaque.csv",
+      "task_sha256": "170c2706701a6c6d11ed3fc6ca7f045046e3dfe802e7e6c2298c7cccd66019fe",
+      "run": "runs/20261117_g0_remaining_strata/layer_06"
+    },
+    {
+      "label": "layer_07",
+      "opaque_id": "30e1531fb16f80a1",
+      "stratum": "N6_K2_s2_B24_R800_d480_static",
+      "method": "g0-exhaustive",
+      "five_point_subsets": 1,
+      "config": "configs/g0_remaining_strata_layer_07.yaml",
+      "config_hash": "f8ef111428e482f0b821f85981ec7bde288a87ea0d8640ced016a2d15316f5e1",
+      "tasks": "tasks/g0_remaining_strata_layer_07_opaque.csv",
+      "task_sha256": "15faa6db3dcf3551d686040d19e3a81708efb432ff29aa063c788a15ca53e5ff",
+      "run": "runs/20261117_g0_remaining_strata/layer_07"
+    }
+  ],
+  "source_hash": "13eb312e8d3583693a1fc1bc60b13da4abf28cde320ab0798f5260c63ae9ea1e",
+  "fixed": {
+    "seed": 20261117,
+    "seed_family": "shared_mapping_fit_v1",
+    "objective": "objective_v1",
+    "five_point_subsets": 1,
+    "max_nfev": 200,
+    "beam_width": 128,
+    "wall_time_s": 60,
+    "verify_reserve_s": 10,
+    "workers": 1,
+    "blas_threads": 1,
+    "max_rss_mib": 2048,
+    "confirmation_policy": "candidate_only"
+  },
+  "success_gate": "Record task/result conservation, replay, candidate quality and numerical completion by stratum. Failures remain in the report and no scene is replaced. This is not the full 32-scene TCA gate.",
+  "limits": "Seven dev parents only, no calibration/test, no posthoc confirmation and no general accuracy claim."
+}

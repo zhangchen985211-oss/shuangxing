@@ -1,0 +1,215 @@
+{
+  "aggregate": {
+    "all": {
+      "admitted": 19,
+      "attributed_losses": {
+        "admission": 5,
+        "association_misses": 30,
+        "extra_edges": 30,
+        "family_denominator": 20,
+        "front_end": 4
+      },
+      "candidate_outputs": 19,
+      "common_visible": {
+        "full": 20
+      },
+      "edge_counts": {
+        "FN": 39,
+        "FP": 30,
+        "TP": 101,
+        "family_denominator": 20
+      },
+      "families": 20,
+      "on_time_verified_commit_wall_s": {
+        "max": 6.743437857367098,
+        "median": 4.210912645794451,
+        "min": 1.2191639468073845
+      },
+      "reason_counts": {
+        "MISSING_OBSERVATION": 1,
+        "TRACK_COUNT_MISMATCH": 1
+      },
+      "scene_exact": 7,
+      "terminal_counts": {
+        "candidate": 19,
+        "refused": 1
+      }
+    },
+    "assigned_role": "test",
+    "baseline_subgroups_descriptive_only": {
+      "0.3": {
+        "admitted": 12,
+        "attributed_losses": {
+          "admission": 0,
+          "association_misses": 15,
+          "extra_edges": 15,
+          "family_denominator": 12,
+          "front_end": 1
+        },
+        "candidate_outputs": 12,
+        "common_visible": {
+          "full": 12
+        },
+        "edge_counts": {
+          "FN": 16,
+          "FP": 15,
+          "TP": 68,
+          "family_denominator": 12
+        },
+        "families": 12,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.135581377893686,
+          "median": 4.864839700981975,
+          "min": 3.4704238288104534
+        },
+        "reason_counts": {},
+        "scene_exact": 4,
+        "terminal_counts": {
+          "candidate": 12
+        }
+      },
+      "3.0": {
+        "admitted": 7,
+        "attributed_losses": {
+          "admission": 5,
+          "association_misses": 15,
+          "extra_edges": 15,
+          "family_denominator": 8,
+          "front_end": 3
+        },
+        "candidate_outputs": 7,
+        "common_visible": {
+          "full": 8
+        },
+        "edge_counts": {
+          "FN": 23,
+          "FP": 15,
+          "TP": 33,
+          "family_denominator": 8
+        },
+        "families": 8,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.743437857367098,
+          "median": 4.111126381903887,
+          "min": 1.2191639468073845
+        },
+        "reason_counts": {
+          "MISSING_OBSERVATION": 1,
+          "TRACK_COUNT_MISMATCH": 1
+        },
+        "scene_exact": 3,
+        "terminal_counts": {
+          "candidate": 7,
+          "refused": 1
+        }
+      }
+    },
+    "confirmed": 0,
+    "design_strata": {
+      "6": {
+        "admitted": 10,
+        "attributed_losses": {
+          "admission": 0,
+          "association_misses": 21,
+          "extra_edges": 21,
+          "family_denominator": 10,
+          "front_end": 1
+        },
+        "candidate_outputs": 10,
+        "common_visible": {
+          "full": 10
+        },
+        "edge_counts": {
+          "FN": 22,
+          "FP": 21,
+          "TP": 38,
+          "family_denominator": 10
+        },
+        "families": 10,
+        "on_time_verified_commit_wall_s": {
+          "max": 4.252347717061639,
+          "median": 3.8551091640256345,
+          "min": 3.4704238288104534
+        },
+        "reason_counts": {},
+        "scene_exact": 2,
+        "terminal_counts": {
+          "candidate": 10
+        }
+      },
+      "8": {
+        "admitted": 9,
+        "attributed_losses": {
+          "admission": 5,
+          "association_misses": 9,
+          "extra_edges": 9,
+          "family_denominator": 10,
+          "front_end": 3
+        },
+        "candidate_outputs": 9,
+        "common_visible": {
+          "full": 10
+        },
+        "edge_counts": {
+          "FN": 17,
+          "FP": 9,
+          "TP": 63,
+          "family_denominator": 10
+        },
+        "families": 10,
+        "on_time_verified_commit_wall_s": {
+          "max": 6.743437857367098,
+          "median": 5.704512935131788,
+          "min": 1.2191639468073845
+        },
+        "reason_counts": {
+          "MISSING_OBSERVATION": 1,
+          "TRACK_COUNT_MISMATCH": 1
+        },
+        "scene_exact": 5,
+        "terminal_counts": {
+          "candidate": 9,
+          "refused": 1
+        }
+      }
+    },
+    "equal_stratum_scene_exact_rate": 0.35,
+    "public_release": false,
+    "wrong_confirmation_risk": null
+  },
+  "assigned_role": "test",
+  "candidate_id": "exact_f0_norm_r2_one_subset_v1",
+  "contact_counts": {
+    "locked_replay_labels": 20,
+    "locked_scoring_labels": 20,
+    "public_mount": 20
+  },
+  "contact_ledger_digest": {
+    "replay": "f120c943709beee2358c2a87318bf478c5ede3409cfff9d9a6ff6b4f7e21a525",
+    "score": "72fd3f1a2ca69f2352b78a638831b0779f2b5a71f52dd082fa55345672308b90"
+  },
+  "evaluation_sha256": "42cf04b0f074c7fa816cee356b7e3520d146cd4581e12b8af7097238aca534f9",
+  "grant_sha256": "9ad67a4f36718e7741bd894c293557e9fdb131ee85dd99d203d18285e10282b3",
+  "independent_process_replay_matched": true,
+  "independent_replay_wall_s": 7.941806447692215,
+  "prediction_lock_sha256": "2ad4babc68056d6111c52e1430ec4ca47341cf4e5bcbc05d745273f029479502",
+  "public_release": false,
+  "registration_sha256": "4029c0befbc946dcc0343fbd1a318a11bac36ec56abf0d221cca76c2be2a599b",
+  "scoring_wall_s": 8.084520379081368,
+  "screen": "1237447.shuangxing_v41_check_test_v1_20261120",
+  "start_to_prediction_lock_s": 95.46905395295471,
+  "status": "ROLE_COMPLETE_REPLAY_AND_CONTACT_AUDIT_MATCHED",
+  "test_payload_authorized_by_this_receipt_alone": false,
+  "test_uncertainty": {
+    "assumptions": "within_each_design_stratum_independent_identically_distributed_families_under_frozen_synthetic_generator",
+    "equal_weight_upper": 0.8938516226128841,
+    "estimand": "scene_exact_failure_not_confirmation_risk",
+    "per_stratum_tail": 0.025,
+    "simultaneous_coverage": 0.95,
+    "status": "CONDITIONAL_STRATIFIED_BINOMIAL_UPPER",
+    "upper_by_stratum": {
+      "6": 0.9747892736731667,
+      "8": 0.8129139715526015
+    }
+  }
+}

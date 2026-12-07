@@ -1,0 +1,57 @@
+{
+  "run_id": "20261122_f16_reference_gate_v1",
+  "status": "paper_spec_available_native_not_admitted_m0_unavailable",
+  "scope": "metadata-only gate; public input path inventory; no observation/truth reads",
+  "f16": {
+    "paper_path": "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+    "paper_present": true,
+    "paper_sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+    "spec_path": "docs/f16_spec.md",
+    "spec_present": true,
+    "plan_section_9_5_present": true,
+    "public_dev_audit_present": true,
+    "public_adaptation_audit_present": true,
+    "public_dev_audit_status": "passed_public_development_diagnostic",
+    "public_adaptation_audit_status": "passed_public_development_replay_no_interval_improvement",
+    "formal_reference_admitted": false,
+    "admission_reason": "Existing public runs use f16-inspired development method IDs; native F16 implementation and formal resource gate remain separate."
+  },
+  "m0": {
+    "status": "REFERENCE_UNAVAILABLE_LOCAL_MATERIALS",
+    "method_id": "M0-spec",
+    "g0_is_m0": false,
+    "old_experiment_reproduced": false,
+    "missing_for_reconstruction": [
+      "original objective and units",
+      "candidate generation, ranking, deduplication, and truncation",
+      "pose initialization, refinement, deterministic seeds, and recovery behavior",
+      "positive-depth, degeneracy, rank/conditioning, ambiguity, and reject policies",
+      "threshold provenance and split, resource budget, and terminal states",
+      "versioned source/configuration hashes and a replayable input-output reference"
+    ]
+  },
+  "public_input_inventory": {
+    "roster_path": "tasks/tca_foundations_dev.csv",
+    "scene_ids": [
+      "061f0a8a68cf59d3",
+      "3f07a7f2ce955a86",
+      "6a5cd909e1b1bc3f"
+    ],
+    "input_paths": [
+      "data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+      "data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+      "data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl"
+    ],
+    "missing_paths": [],
+    "contents_read": false,
+    "truth_paths_read": []
+  },
+  "policy": {
+    "observations_read": false,
+    "truth_read": false,
+    "association_solver_runs": 0,
+    "calibration_or_test_algorithm_runs": 0,
+    "production_source_modified": false
+  },
+  "next_action": "Keep M0-spec as REFERENCE_UNAVAILABLE; separately register native F16 public admission only after native method ID, full resource/isolation contract, and independent public replay are bound."
+}

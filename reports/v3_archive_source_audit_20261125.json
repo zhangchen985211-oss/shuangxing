@@ -1,0 +1,47 @@
+{
+  "archive": "双星视觉目标匹配方案.tar",
+  "archive_size_bytes": 15623368192,
+  "freeze_file": "dataset_v2/configs/freeze.json",
+  "freeze_sha256": "234f01498ff96975023d42ef414afa81ccdc6d28b4509bd6d38e1e426e1b3da5",
+  "source_entry_count": 19,
+  "label_repair_entry_count": 7,
+  "archive_member_count": 7765,
+  "regular_member_count": 6107,
+  "candidate_member_count": 1,
+  "matched_frozen_entry_count": 0,
+  "entries": {
+    "scenegen.py": [],
+    "certifier.py": [],
+    "exporter.py": [],
+    "core3.py": [],
+    "parallel_export.py": [],
+    "make_splits.py": [],
+    "export_h0.py": [],
+    "export_v3_split.py": [],
+    "export_degraded.py": [],
+    "export_m1.py": [],
+    "degrade.py": [],
+    "degraded_certify.py": [],
+    "add_target_labels.py": [],
+    "add_evidence_level.py": [],
+    "check_splits.py": [],
+    "check_u0.py": [],
+    "validate_v3.py": [],
+    "regress_bitexact.py": [],
+    "run_gates.py": [],
+    "recert2.py": [],
+    "repair_counters.py": [],
+    "fix_notes.py": [],
+    "validate.py": [
+      {
+        "archive_path": "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/validate.py",
+        "size_bytes": 7589,
+        "sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4",
+        "matches_freeze": false
+      }
+    ],
+    "recert_h0.py": [],
+    "sync_cert_fields.py": []
+  },
+  "read_only_no_extraction_no_code_execution": true
+}

@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-18",
+  "status": "REFERENCE_UNAVAILABLE_LOCAL_MATERIALS",
+  "method_id": "M0-spec",
+  "scope": "Current workspace text, code, available report paths, and listed archived filenames; no observations, truth, scored evaluation outputs, or algorithms were read or run.",
+  "unavailable_legacy_references": [
+    "experiments/dualstar_assoc_v2/results/s4_main_results_20261114.md",
+    "experiments/dualstar_assoc_v2/results/S6_locked_test_20261116.md",
+    "the referenced original M0 mathematical specification and its frozen configuration/source"
+  ],
+  "evidence": [
+    {
+      "path": "项目背景与研究目的_论文导向.md",
+      "lines": "159-160",
+      "finding": "References the legacy S4 and S6 result files by their old Windows workspace paths; their contents are not present in this source file."
+    },
+    {
+      "path": "docs/archive/技术实施方案_从零实现_完整版_20261117_完善前.md",
+      "lines": "807",
+      "finding": "Mentions a saved M0 mathematical specification without including it."
+    },
+    {
+      "path": "双星视觉目标匹配方案/交付/双星研究数据集_v4/docs/基线协议与三态决策.md",
+      "lines": "9-11",
+      "finding": "Describes appearance/motion descriptor baselines, not the legacy geometric M0 relative-pose method."
+    },
+    {
+      "path": "configs/g0_dev_n6_d0_s4_300.yaml",
+      "lines": "69-73",
+      "finding": "The current G0 development run uses four five-point seed subsets; its s4 run label does not identify it as legacy M0."
+    },
+    {
+      "path": "docs/baselines/M0_资料缺失记录.md",
+      "finding": "Previously recorded that the legacy specification/source were unavailable in this workspace."
+    }
+  ],
+  "missing_for_reconstruction": [
+    "original objective and units",
+    "candidate generation, ranking, deduplication, and truncation",
+    "pose initialization, refinement, deterministic seeds, and recovery behavior",
+    "positive-depth, degeneracy, rank/conditioning, ambiguity, and reject policies",
+    "threshold provenance and split, resource budget, and terminal states",
+    "versioned source/configuration hashes and a replayable input-output reference"
+  ],
+  "next_action": "Request the original specification, frozen configuration/source, and a replayable reference case from the legacy project owner. Retain REFERENCE_UNAVAILABLE and limit M0 claims until those inputs are independently reviewed.",
+  "g0_is_m0": false,
+  "old_experiment_reproduced": false,
+  "observations_or_truth_read": false,
+  "algorithm_runs": 0
+}

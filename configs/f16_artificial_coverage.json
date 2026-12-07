@@ -1,0 +1,25 @@
+{
+  "schema": "f16-artificial-coverage-fixture-v1",
+  "operation_budget": 94,
+  "node_budget": 256,
+  "pause_after": 31,
+  "fault_operation": 9,
+  "geometry": {
+    "sphere_cell": "R07/1/1",
+    "sphere_neighbor": "R06/1/1",
+    "rotation_lower": [[-1, 4096], [-1, 4096], [2047, 4096]],
+    "rotation_upper": [[1, 4096], [1, 4096], [2049, 4096]],
+    "bearing_a": [0, 0, 1],
+    "bearing_b": [-1, 1, 1],
+    "exact_pose": [1, 0, 0, 1],
+    "rounded_pose": [0.7071067811865476, 0, 0, 0.7071067811865476],
+    "perturbed_pose": [0.7, 0, 0, 0.714],
+    "baseline_a": [1, 1, 0],
+    "point_a": [0, 0, 1],
+    "epsilon_rad": 0.001,
+    "center_boundary_normal": [1, -1.001, -0.005],
+    "tangent_bearing_b": [0, 1, 0],
+    "tangent_normal": [1, -1, -0.005],
+    "strict_normal": [1, -2, -0.1]
+  }
+}

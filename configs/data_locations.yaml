@@ -1,0 +1,12 @@
+project_root: /home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing
+datasets:
+  v2: dataset_v2
+  v3: dataset_v3
+  v4: 双星视觉目标匹配方案/交付/双星研究数据集_v4
+public_view: data/v3_public
+evaluator_view: data/v3_eval
+public_tasks: tasks
+research_code: dualstar_assoc
+environment: /home/ps/anaconda3/envs/shuangxing
+screen_session: shuangxing
+isolation: same-account public/evaluator directory views; not an OS security boundary

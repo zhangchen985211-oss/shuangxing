@@ -1,0 +1,22 @@
+{
+  "registered_on": "2026-11-18",
+  "status": "registered_before_execution",
+  "run_id": "20261118_f16_local_v1",
+  "scope": "Synthetic component acceptance only: fixed-pose angular edges and a single spherical triangle at a supplied rotation. No pose search or benchmark run.",
+  "reference": "文献/01_几何与未知对应/Fredriksson_2016_CVPR_unknown_correspondences.pdf",
+  "reference_sha256": "66ea8193a6e59520b0755c040d8017099e694ea4cae9bcae49946b10f2fff581",
+  "depth_snapshot": "reports/reproducibility/20261118_tca_depth_v1/manifest.json",
+  "depth_snapshot_sha256": "a3d01dc19c6ae60e61d7114b75e7c292ba823ce99fa95cb4ffde39b73dce361d",
+  "acceptance": [
+    "Use artificial oriented bearing pairs for translation sign, negative z, a changed camera rotation, scale invariance, angular inside/outside, zero point, and parallel or antiparallel rays.",
+    "Accept only finite nonzero two-cone witnesses with a checked positive margin. Failure to find a point is not exclusion.",
+    "Keep unresolved and tangent edges. Every exclusion must replay a cone support normal and a strict sign for the complete triangular cone or fixed baseline.",
+    "Include a triangle that intersects the wedge despite all vertices being outside it, plus a triangle separated by a combination of the two wedge constraints.",
+    "Compare lower and upper graph cardinalities to independent exhaustive partial matching on synthetic cases with at most five tracks, including shared vertices, ties and epoch intersections. Samples can expose a bad bound, never justify one."
+  ],
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "pilot32_started": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

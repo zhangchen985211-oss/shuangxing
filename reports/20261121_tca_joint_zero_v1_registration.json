@@ -1,0 +1,59 @@
+{
+  "acceptance": [
+    "every returned zero edge is zero in the frozen independent rational envelope",
+    "zero competing mapping is excluded from the incumbent",
+    "positive local competing example produces no competing zero witness",
+    "all 24 artificial roots have complete zero witnesses",
+    "fresh-process sign results match; full regression passes"
+  ],
+  "cases": 33,
+  "coverage_closed": false,
+  "gate": "STOP_BEFORE_PILOT32",
+  "generated_input_count": 5,
+  "input_sha256": {
+    "reports/20261121_tca_joint_artificial_v2_registration.json": "c4352dc1f5cc0905bed0efd43c05ec74e2a5abe3e1514f2030f9211d19dec483",
+    "runs/20261121_tca_joint_artificial_v2/audit.json": "12125933b9c5bff6753a45629be7ca4a24acee5630a3a2b979294e676e047496",
+    "runs/20261121_tca_joint_artificial_v2/cases.json": "d90dc78734ddb4d897b8e15356e818eeb99ef1fa08ff4ecb044b97f584307c84",
+    "runs/20261121_tca_joint_artificial_v2/competition_only_k2.jsonl": "b64eb5778e0e4c44595cea43899a17da49df1bfbc65738766cca5200724b629f",
+    "runs/20261121_tca_joint_artificial_v2/seeded_varied_k3.jsonl": "fe496ff8948b30ca3ad235fee31f77965656ddd87ccf7f550c9924df8c6c675a",
+    "runs/20261121_tca_joint_artificial_v2/separated_zeroes_k2.jsonl": "668181535462520e7741bd51aa5caf2fbd5ede43691a4553b0d0af7bc0acb98d",
+    "runs/20261121_tca_joint_artificial_v2/separated_zeroes_k3.jsonl": "7e41ef739d28578b2b17db32bba648a735b3bf3ca20b5c0d24ae209192f4c9d6",
+    "runs/20261121_tca_joint_artificial_v2/verification.json": "dbd7344b80431af144813fb82b1e06fe552e095767fc81b0df4e0606f0d4bac7",
+    "runs/20261121_tca_joint_artificial_v2/zero_fallback_k2.jsonl": "35f172d6fb0e00c85b0f72c7c312c3583a7f09cf48de3d75171aa432d8c9e8dd"
+  },
+  "interval_certified": false,
+  "plan": {
+    "path": "技术实施方案_从零实现_完整版_20261117.md",
+    "sha256": "0c4d5d0f320e083651ce6a867b42ae1f587fa839a6d4540e400a083133d5726f",
+    "version": "v1.30"
+  },
+  "registered_at": "2026-11-21T14:54:53.607343+08:00",
+  "run_id": "20261121_tca_joint_zero_v1",
+  "scale_bits": 32,
+  "scope": "same artificial catalogue, exact sign verifier only",
+  "source_sha256": {
+    "docs/审查附件/TCA双历元联合界设计草案_v0.1.md": "2ee87c4baa8049f3e6390c4174a75e34e45f16878b3fb6270a54b433c57a1920",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/exact_coverage_replay.py": "04b260d843805667946d241330a9ecca736a5c0b3fa4f337876ae66d278b2f39",
+    "dualstar_assoc/dualstar/evaluation/exact_joint_bound.py": "ebba493283c0992ca8e539630ae4c087d1d8b31565ed5e0658f27958a0046067",
+    "dualstar_assoc/dualstar/evaluation/joint_zero_witness.py": "d5c11f919f79d30c6d906014d141b2407e8b6f95059aa60aedd1650108c402aa",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/io/v3_reader.py": "cc25517dc7af4e337d68111a6c1084c298416e920e36f402ea3c4b2b962ed8f6",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+    "dualstar_assoc/dualstar/search/b0.py": "e3717ca21d154ec0a3defa6474cc496e83f045ddbe9148104acd351acaf7006b",
+    "dualstar_assoc/dualstar/search/b1.py": "cfa022c0ca638b9cf4b3c6728f074b2a593bac80ded0c0fc4ec15303775d26e9",
+    "dualstar_assoc/dualstar/search/joint_b1.py": "0d32a917702038823807cba7eeed7c373cfe0992f8cf2e50d057425c5a4bde64",
+    "dualstar_assoc/dualstar/search/pose_charts.py": "161395ab7a6d6800258e416e24ed177e31039e4f9b0720f2f33e53b3c8c3f1ae",
+    "dualstar_assoc/tests/test_tca_b1.py": "d3dcc8c65ae0557dee232260bb7eb5434a620ece41b7f83f60fd115838cb4290",
+    "dualstar_assoc/tests/test_tca_joint_b1.py": "cc4815e4424b699f670d8e5ebd632953b4aa4fcdc79c2eca9095646ac7248313",
+    "dualstar_assoc/tests/test_tca_joint_zero.py": "2753d083bbffcd07e5fcfadbae8330f75429e3754edb2ff9298fd9eb4732aaf9",
+    "scripts/audit_tca_joint_bound.py": "8a3e89f769eaf800944ec10341f213dbb5e6f4ba0cded98892b9a121c87985a1",
+    "scripts/audit_tca_joint_zero.py": "a72a9f5330429a6b5f4778e8cc7481122ff3b3060a37f6ce2530ccbd8798d33e",
+    "scripts/run_tca_joint_artificial_screen.sh": "a79470a24572298bf3c0fc7e2382c477f4e476d7be45f90dc701d989fff5d3f3",
+    "scripts/run_tca_joint_zero_screen.sh": "311ce8c5f50423c646242fce1f30274032676bea5bcd685368df7efc719183f1"
+  },
+  "timing": "cache scene validation per input; every per-cell call rereads its input hash"
+}

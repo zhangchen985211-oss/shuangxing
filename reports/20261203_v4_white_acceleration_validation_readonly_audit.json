@@ -1,0 +1,35 @@
+{
+  "association_solver_runs_by_this_audit": 0,
+  "audit_source_sha256": "6670ca0565355152dc434657a7804cbf3272fe4b658c60fa038bf32a087ddca4",
+  "batch_id": "v4_white_acceleration_validation_v2",
+  "changed_outcomes": [
+    "S3137"
+  ],
+  "changed_tracking": [
+    "S3137",
+    "S8752"
+  ],
+  "evaluation_sha256": "4cd98941c744bcc31d385864cc03ca6720879ef914d72418e6c312d7cec11950",
+  "families": 32,
+  "interpretation": "Passes the declared engineering gate; one discordant scene does not establish a statistically significant general improvement.",
+  "max_verified_commit_wall_s": 48.04377736337483,
+  "paired_exact_two_sided_p": 1.0,
+  "prediction_lock_sha256": "2ab5a4d4edff9cc26b1564ba8effcf3e68a8d449855fd2ada4c3e35ce707a243",
+  "status": "PASS_READONLY_SAVED_LABEL_EDGE_RECOUNT_AND_ARTIFACT_AUDIT",
+  "tasks": 64,
+  "totals": {
+    "UA": {
+      "FN": 42,
+      "FP": 11,
+      "TP": 182,
+      "scene_exact": 22
+    },
+    "WA": {
+      "FN": 36,
+      "FP": 11,
+      "TP": 188,
+      "scene_exact": 23
+    }
+  },
+  "truth_archives_opened_by_this_audit": 0
+}

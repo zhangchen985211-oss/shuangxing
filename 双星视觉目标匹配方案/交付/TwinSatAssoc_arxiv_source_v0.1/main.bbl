@@ -1,0 +1,88 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2021)Chen, Liu, Chin, Rutten, Derksen, M{\"a}rtens, von
+  Looz, L{\'e}cuyer, and Izzo]{chen2021spotgeo}
+Bo~Chen, Daqi Liu, Tat-Jun Chin, Mark Rutten, Dawa Derksen, Marcus M{\"a}rtens,
+  Moritz von Looz, Gurvan L{\'e}cuyer, and Dario Izzo.
+\newblock Spot the {GEO} satellites: From dataset to {Kelvins SpotGEO}
+  challenge.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition Workshops}, pages 2086--2094, 2021.
+\newblock \doi{10.1109/CVPRW53098.2021.00237}.
+
+\bibitem[Gebru et~al.(2021)Gebru, Morgenstern, Vecchione, Vaughan, Wallach,
+  III, and Crawford]{gebru2021datasheets}
+Timnit Gebru, Jamie Morgenstern, Briana Vecchione, Jennifer~Wortman Vaughan,
+  Hanna Wallach, Hal~Daum{\'e} III, and Kate Crawford.
+\newblock Datasheets for datasets.
+\newblock \emph{Communications of the ACM}, 64\penalty0 (12):\penalty0 86--92,
+  2021.
+\newblock \doi{10.1145/3458723}.
+
+\bibitem[Kisantal et~al.(2020)Kisantal, Sharma, Park, Izzo, M{\"a}rtens, and
+  D'Amico]{kisantal2020speed}
+Mate Kisantal, Sumant Sharma, Tae~Ha Park, Dario Izzo, Marcus M{\"a}rtens, and
+  Simone D'Amico.
+\newblock Satellite pose estimation challenge: Dataset, competition design, and
+  results.
+\newblock \emph{IEEE Transactions on Aerospace and Electronic Systems},
+  56\penalty0 (5):\penalty0 4083--4098, 2020.
+\newblock \doi{10.1109/TAES.2020.2989063}.
+
+\bibitem[Luiten et~al.(2021)Luiten, Osep, Dendorfer, Torr, Geiger,
+  Leal-Taix{\'e}, and Leibe]{luiten2021hota}
+Jonathon Luiten, Aljoscha Osep, Patrick Dendorfer, Philip Torr, Andreas Geiger,
+  Laura Leal-Taix{\'e}, and Bastian Leibe.
+\newblock {HOTA}: A higher order metric for evaluating multi-object tracking.
+\newblock \emph{International Journal of Computer Vision}, 129\penalty0
+  (2):\penalty0 548--578, 2021.
+\newblock \doi{10.1007/s11263-020-01375-2}.
+
+\bibitem[Musallam et~al.(2021)Musallam, Ismaeil, Oyedotun, Perez, Poucet, and
+  Aouada]{musallam2021spark}
+Mohamed~Adel Musallam, Kassem~Al Ismaeil, Oyebade Oyedotun, Marcos~Damian
+  Perez, Michel Poucet, and Djamila Aouada.
+\newblock {SPARK}: {SPAcecraft Recognition} leveraging knowledge of space
+  environment.
+\newblock \emph{arXiv preprint arXiv:2104.05978}, 2021.
+\newblock \doi{10.48550/arXiv.2104.05978}.
+
+\bibitem[Park et~al.(2021)Park, M{\"a}rtens, L{\'e}cuyer, Izzo, and
+  D'Amico]{park2023speedplus}
+Tae~Ha Park, Marcus M{\"a}rtens, Gurvan L{\'e}cuyer, Dario Izzo, and Simone
+  D'Amico.
+\newblock {SPEED+}: Next-generation dataset for spacecraft pose estimation
+  across domain gap.
+\newblock \emph{arXiv preprint arXiv:2110.03101}, 2021.
+\newblock \doi{10.48550/arXiv.2110.03101}.
+
+\bibitem[Suthakar et~al.(2026)Suthakar, Kunalakantha, Lee, and
+  Sohn]{suthakar2026dust}
+Vithurshan Suthakar, Perushan Kunalakantha, Regina S.~K. Lee, and Gunho Sohn.
+\newblock An on-orbit star tracker benchmark for resident space object
+  detection and attitude estimation.
+\newblock \emph{Scientific Data}, 2026.
+\newblock \doi{10.1038/s41597-026-07736-9}.
+
+\bibitem[Wu et~al.(2026)Wu, Zuo, Zhao, Luo, Wang, and Wan]{wu2026spacesense}
+Aodi Wu, Jianhong Zuo, Zeyuan Zhao, Xubo Luo, Ruisuo Wang, and Xue Wan.
+\newblock {SpaceSense-Bench}: A large-scale multi-modal benchmark for
+  spacecraft perception and pose estimation.
+\newblock arXiv preprint arXiv:2603.09320, 2026.
+
+\bibitem[Xiao et~al.(2025)Xiao, Zhang, Zhang, Bai, Jia, and
+  Feroskhan]{xiao2025spacedet}
+Jiaping Xiao, Rangya Zhang, Yuhang Zhang, Lu~Bai, Qianlei Jia, and Mir
+  Feroskhan.
+\newblock {SpaceDet}: A large-scale space-based image dataset and {RSO}
+  detection for space situational awareness.
+\newblock In \emph{Proceedings of the Thirty-Fourth International Joint
+  Conference on Artificial Intelligence}, pages 9402--9410, 2025.
+\newblock \doi{10.24963/ijcai.2025/1045}.
+
+\end{thebibliography}

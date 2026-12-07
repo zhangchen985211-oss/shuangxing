@@ -1,0 +1,33 @@
+{
+  "address_space_bytes": 2147483648,
+  "environment": {
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "machine": "x86_64",
+    "numpy": "2.5.5",
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+    "threadpoolctl": "3.8.0"
+  },
+  "fixture_proposals_sha256": "720f571a0c255caf2ec2bd0aecff037e3224e726d9bf5883e149170f62df9569",
+  "fixture_requirements_sha256": "9417b7cca4609bb5be13b1ce0e7f4698c08bacef96171f5af87c104c43285150",
+  "job": {
+    "generation_authorized": false,
+    "kind": "fixture-g1-exclusion-audit-v1",
+    "release_authorized": false,
+    "scoring_authorized": false
+  },
+  "run_id": "20261120_v4_1_g1_exclusion_v1",
+  "scope": "fixture_only",
+  "source_sha256": {
+    "docs/\u5ba1\u67e5\u9644\u4ef6/v4.1\u6b63\u5f0f\u6279\u8bbe\u8ba1\u8349\u6848_v0.1.md": "fa461ead50e2bd1874b7a7a3c4f84d43e0dd696a302fd702825c6b6332fa6947",
+    "dualstar_assoc/tests/test_v4_1_g1_exclusion.py": "3a2a5f2fa8ea3dfd31046442809bb831a05b8b934c712e918d07988245f3dd92",
+    "reports/20261120_v4_1_g1_render_wiring_v1_registration.json": "1a18f8a0634f4f924fc868f3655512cb5d3944660f4d15537e4fd09de3a82120",
+    "reports/v4_1_g1_render_wiring_audit_20261120.json": "39995bdebf706c176ac6dd1a2caa9a13f22d212b4916d96fa7c37a645af2ea48",
+    "scripts/audit_v4_1_g1_exclusion.py": "662b968acd57d2146d0c8f515bbb00f410a1e864098037def81162e71d721c2d",
+    "scripts/run_v4_1_g1_exclusion.py": "cb39701f7552a8e1028a5f90f35dfe9e452edd666f6f953e7e3e6e909ed8fabb",
+    "scripts/run_v4_1_g1_exclusion_screen.sh": "0c13d5b71e1742e03a61df19fde708683a987b37483670c127f514e57dd49865",
+    "scripts/v4_1_g1_exclusion.py": "7ab67cfa3d42af96b95ca655bc31042529a58c92f63a066ed681aa4b17e811ec",
+    "scripts/v4_1_g1_sampling.py": "edb23c060b94e0af9868c05d5bbe857534ec7bb125f709d86427a7a8c688d916",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615"
+  },
+  "timeout_s": 20
+}

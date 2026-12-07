@@ -1,0 +1,948 @@
+{
+  "M128_saved_score_sha256": "2b69747d0c19904bf05739ab733f6f24051782a4010ace330a9db367c8680381",
+  "admitted_count": 27,
+  "baseline_M128": {
+    "FN": 44,
+    "FP": 8,
+    "TP": 180,
+    "families": 32,
+    "precision": 0.9574468085106383,
+    "recall": 0.8035714285714286,
+    "scene_exact": 24
+  },
+  "changed_scenes": [
+    "S1000",
+    "S2689"
+  ],
+  "decision": {
+    "advance_as_candidate_to_new_history_qualified_queue": true,
+    "next_if_not_positive": "stop seed escalation; inspect residual, covariance and identifiability; register robust loss only if high-residual influence is evidenced",
+    "next_if_positive": "audit and use a new history-qualified V4 queue; otherwise report only retrospective development evidence",
+    "no_aggregate_metric_regression": true,
+    "stop_subset_count_escalation_on_this_cohort": true,
+    "strict_gain_in_exact_scenes_or_TP": true
+  },
+  "denominator": 32,
+  "differences_subset16_minus_M128": {
+    "FN": -4,
+    "FP": -4,
+    "TP": 4,
+    "scene_exact": 2
+  },
+  "formal": false,
+  "identity_source_sha256": "ecf1a10f82f56c51fbbc457c3b770b4461e8b997dfa209166bb84a9d099364eb",
+  "independent_confirmation": false,
+  "kind": "postlock_retrospective_v4_m128_full_cohort_subset16_score_revision_7_v1",
+  "oracle_informed_strategy": true,
+  "prediction_lock_sha256": "1e2658975c9a184c51a6a3e25318d10776e09e838d54c7a742ed95b9933ea3b5",
+  "prediction_verification_sha256": "a58f959a3311b68268c334895b72c43cd7fd69da6fca967c8b63ace214a56bc0",
+  "raw_truth_archive_opened": false,
+  "refused_count": 5,
+  "scenes": {
+    "S1000": {
+      "baseline_M128": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "correctness_changed": true,
+      "fit_seconds": 30.511168288066983,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 2
+    },
+    "S1003": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 37.21681538037956,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S1062": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 31.988553071394563,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S1254": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 36.8148644734174,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S1495": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 40.211378986015916,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S1858": {
+      "baseline_M128": {
+        "FN": 4,
+        "FP": 4,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": 34.76622324064374,
+      "subset16_incumbent_union": {
+        "FN": 4,
+        "FP": 4,
+        "TP": 4,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": false,
+      "truth_in_new_merged_candidate_pool": false,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        5
+      ],
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S2116": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 34.035653084516525,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S2391": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 35.95934037491679,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S2689": {
+      "baseline_M128": {
+        "FN": 2,
+        "FP": 2,
+        "TP": 6,
+        "scene_exact": false
+      },
+      "correctness_changed": true,
+      "fit_seconds": 42.873699970543385,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        4,
+        5,
+        6
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 2
+    },
+    "S2691": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 37.89178133383393,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S2706": {
+      "baseline_M128": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": null,
+      "subset16_incumbent_union": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": null,
+      "truth_in_new_merged_candidate_pool": null,
+      "truth_mapping_columns": null,
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S3136": {
+      "baseline_M128": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": null,
+      "subset16_incumbent_union": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": null,
+      "truth_in_new_merged_candidate_pool": null,
+      "truth_mapping_columns": null,
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S3198": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 41.54246789962053,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S3249": {
+      "baseline_M128": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": null,
+      "subset16_incumbent_union": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": null,
+      "truth_in_new_merged_candidate_pool": null,
+      "truth_mapping_columns": null,
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S3814": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 28.592878798022866,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S4901": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 32.9183563683182,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S5112": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 36.03314839489758,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S5189": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 38.25738223455846,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S6095": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 187.97918669693172,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S6138": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 33.624308940023184,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        5,
+        3,
+        2,
+        4,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S6767": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 33.76081266999245,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S7206": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 28.862369121983647,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S7414": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 178.06934244558215,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S7991": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 33.99025692977011,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S8051": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 189.72097314707935,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S8346": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 31.826061515137553,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S8656": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 32.86214807257056,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S8759": {
+      "baseline_M128": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": null,
+      "subset16_incumbent_union": {
+        "FN": 8,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": null,
+      "truth_in_new_merged_candidate_pool": null,
+      "truth_mapping_columns": null,
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S8877": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 176.75954495370388,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 6,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S9308": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 36.082734966650605,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5,
+        6,
+        7
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    },
+    "S9400": {
+      "baseline_M128": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "correctness_changed": false,
+      "fit_seconds": null,
+      "subset16_incumbent_union": {
+        "FN": 6,
+        "FP": 0,
+        "TP": 0,
+        "scene_exact": false
+      },
+      "truth_in_frozen_proposal_union": null,
+      "truth_in_new_merged_candidate_pool": null,
+      "truth_mapping_columns": null,
+      "truth_rank_after_subset16_union": null,
+      "truth_rank_in_M128_candidates": null
+    },
+    "S9978": {
+      "baseline_M128": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "correctness_changed": false,
+      "fit_seconds": 40.657046841457486,
+      "subset16_incumbent_union": {
+        "FN": 0,
+        "FP": 0,
+        "TP": 8,
+        "scene_exact": true
+      },
+      "truth_in_frozen_proposal_union": true,
+      "truth_in_new_merged_candidate_pool": true,
+      "truth_mapping_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ],
+      "truth_rank_after_subset16_union": 1,
+      "truth_rank_in_M128_candidates": 1
+    }
+  },
+  "scope_note": "Post-hoc score on the previously scored V4 development cohort; not an independent accuracy or recall estimate.",
+  "score_lock_sha256": "f2dac90ad80b95e6d0c0669ff2c3c6f7491fa415788b0f27aa1688e029060c53",
+  "strict_correctness_changes": {
+    "improved_scenes": [
+      "S1000",
+      "S2689"
+    ],
+    "regressed_scenes": []
+  },
+  "subset16_incumbent_union": {
+    "FN": 40,
+    "FP": 4,
+    "TP": 184,
+    "families": 32,
+    "precision": 0.9787234042553191,
+    "recall": 0.8214285714285714,
+    "scene_exact": 26
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-11-17T22:16:29.683126+08:00",
+  "platform": "Linux-6.8.0-40-generic-x86_64-with-glibc2.35",
+  "logical_cpus": 28,
+  "disk_project": {
+    "total": 1967713886208,
+    "used": 945427206144,
+    "free": 922256723968
+  },
+  "dataset_locations": {
+    "v2": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v2",
+    "v3": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v3",
+    "v4": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/双星视觉目标匹配方案/交付/双星研究数据集_v4"
+  },
+  "v3_public_files": 17200,
+  "v3_truth_files": 17200,
+  "archive_bytes": 15623368192,
+  "archive_transfer_verified": false,
+  "note": "Local current archive digest is recorded separately. No independent upload-side digest was provided."
+}

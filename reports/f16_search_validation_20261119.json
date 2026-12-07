@@ -1,0 +1,181 @@
+{
+  "status": "artificial_search_and_competition_passed",
+  "run_id": "20261119_f16_search_v1",
+  "scope": "Six artificial cases. Independent replay of shared-pose witnesses, complete product coverage, cardinality bounds and full-bijection competition.",
+  "registration": "reports/20261119_f16_search_v1_registration.json",
+  "registration_sha256": "f6f86ea70917c5a6e396b968c52cfa4dae9de0600881b3467f8ab20f406d2079",
+  "audit": "runs/20261119_f16_search_v1/audit.json",
+  "audit_sha256": "5913edaca521027fe7e38247492d17034910c2c3b14d984a0dfe4449c4c687fe",
+  "fixture": "configs/f16_artificial_search.json",
+  "fixture_sha256": "2546940dd107b697a054e69963998da0943aa56666fd791cecd8776b321c879b",
+  "source_archive": "reports/reproducibility/20261119_f16_search_v1.tar.gz",
+  "source_archive_sha256": "9ae4f042fef22b025adffc747683624b2bbb3fcd90e284da5cf334a419e1ace8",
+  "archive_file_count": 63,
+  "archive_manifest": "manifest.json",
+  "readonly_verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONPATH=dualstar_assoc python scripts/audit_f16_search.py verify --run-id 20261119_f16_search_v1",
+    "workspace": "passed",
+    "extracted_archive": "passed",
+    "coverage_v2_artifact_hashes": "unchanged"
+  },
+  "cases": {
+    "budget_cutoff": {
+      "search": "runs/20261119_f16_search_v1/budget_cutoff/search.json",
+      "search_sha256": "530affe0664227c2f497ead3a2f2f1bf5d40715b11c2f9d7e3d64db19614b9ca",
+      "cardinality_interval": [
+        1,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "not_applicable",
+      "pose_cell": "R03",
+      "poses_checked": 8,
+      "splits": 24,
+      "cells_checked": 6,
+      "cells_unchecked": 50,
+      "local_epoch_exclusions": 12,
+      "checked_cells_below_trivial_upper": 5,
+      "competition_forbidden_edge_upper": null,
+      "wall_seconds": 0.2586118895560503,
+      "disk_replay_seconds": 0.08190610073506832
+    },
+    "rotation_roots_only": {
+      "search": "runs/20261119_f16_search_v1/rotation_roots_only/search.json",
+      "search_sha256": "d9ff65c2719e548afe01b5561f2cd6b3ad580d8167ee332db241e8d9198b53c1",
+      "cardinality_interval": [
+        1,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "not_applicable",
+      "pose_cell": "R04",
+      "poses_checked": 8,
+      "splits": 1,
+      "cells_checked": 0,
+      "cells_unchecked": 9,
+      "local_epoch_exclusions": 0,
+      "checked_cells_below_trivial_upper": 0,
+      "competition_forbidden_edge_upper": null,
+      "wall_seconds": 0.07544638775289059,
+      "disk_replay_seconds": 0.003683437593281269
+    },
+    "rotation_child": {
+      "search": "runs/20261119_f16_search_v1/rotation_child/search.json",
+      "search_sha256": "4e75cf6e2705c91aefd996c2577737682759d993b5fc0faf39e9c3da832ff5f5",
+      "cardinality_interval": [
+        2,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "unresolved",
+      "pose_cell": "R07/1",
+      "poses_checked": 10,
+      "splits": 1,
+      "cells_checked": 0,
+      "cells_unchecked": 9,
+      "local_epoch_exclusions": 0,
+      "checked_cells_below_trivial_upper": 0,
+      "competition_forbidden_edge_upper": [
+        2,
+        2
+      ],
+      "wall_seconds": 0.0775201665237546,
+      "disk_replay_seconds": 0.010196748189628124
+    },
+    "ambiguous_full": {
+      "search": "runs/20261119_f16_search_v1/ambiguous_full/search.json",
+      "search_sha256": "7be58be564e0af639f9d4bb9a48fedbf036b25cacbcca641663c94df41f81bda",
+      "cardinality_interval": [
+        2,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "ambiguous",
+      "pose_cell": "R03",
+      "poses_checked": 8,
+      "splits": 0,
+      "cells_checked": 0,
+      "cells_unchecked": 8,
+      "local_epoch_exclusions": 0,
+      "checked_cells_below_trivial_upper": 0,
+      "competition_forbidden_edge_upper": [
+        2,
+        2
+      ],
+      "wall_seconds": 0.1140041733160615,
+      "disk_replay_seconds": 0.006205705925822258
+    },
+    "exclusive_cutoff": {
+      "search": "runs/20261119_f16_search_v1/exclusive_cutoff/search.json",
+      "search_sha256": "0efd06eacba69eed0b52842f131ff97650cdeed85dc9a61094d6e0d23cfbd40b",
+      "cardinality_interval": [
+        2,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "unresolved",
+      "pose_cell": "R07",
+      "poses_checked": 8,
+      "splits": 0,
+      "cells_checked": 7,
+      "cells_unchecked": 1,
+      "local_epoch_exclusions": 0,
+      "checked_cells_below_trivial_upper": 0,
+      "competition_forbidden_edge_upper": [
+        2,
+        2
+      ],
+      "wall_seconds": 0.276192020624876,
+      "disk_replay_seconds": 0.0206201309338212
+    },
+    "exclusive_full": {
+      "search": "runs/20261119_f16_search_v1/exclusive_full/search.json",
+      "search_sha256": "955922c24ace04e8e1db8c0b5d926bca727a35f279b9e26fce5df8558f9afb1a",
+      "cardinality_interval": [
+        2,
+        2
+      ],
+      "state": "candidate_match",
+      "identity": "excluded",
+      "pose_cell": "R07",
+      "poses_checked": 8,
+      "splits": 0,
+      "cells_checked": 8,
+      "cells_unchecked": 0,
+      "local_epoch_exclusions": 0,
+      "checked_cells_below_trivial_upper": 0,
+      "competition_forbidden_edge_upper": [
+        1,
+        1
+      ],
+      "wall_seconds": 0.31046099588274956,
+      "disk_replay_seconds": 0.020658431574702263
+    }
+  },
+  "exclusion_scope": "The two-target example uses nine artificial axis-pair epochs and a separate replayed necessary condition. No general K=2/3 exclusion or wedge-only exclusion is claimed.",
+  "resources": {
+    "accepted": "logical split, pose and cell budgets",
+    "accounted": "setup, partition, witness and bound proposals, proof filtering, replay and matching, publish/fsync and hash",
+    "disk_replay_timed_separately": true
+  },
+  "tests": {
+    "status": "passed",
+    "passed": 776,
+    "new_tests": 15,
+    "elapsed_seconds": 49.38,
+    "log": "runs/logs/20261119_f16_search_v1_full_tests.log",
+    "log_sha256": "f298681a06ddabd806a9f12a846478fc70dd2c4703ffffd5e3083a4c4fc0c28f",
+    "command": "PYTHONPATH=dualstar_assoc OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /home/ps/anaconda3/envs/shuangxing/bin/python -m pytest dualstar_assoc/tests -p no:cacheprovider -o addopts='' -q"
+  },
+  "not_accepted": [
+    "hard 60-second wall deadline and 2 GiB memory isolation",
+    "interruption and recovery of search state with bounds and witnesses",
+    "public-input native single-epoch or K=2/3 tracklet comparison",
+    "empirical or formal confirmation"
+  ],
+  "artificial_search_runs": 6,
+  "dev_association_solver_runs": 0,
+  "calibration_or_test_algorithm_runs": 0,
+  "truth_read": false,
+  "tca_policy": "STOP_BEFORE_PILOT32"
+}

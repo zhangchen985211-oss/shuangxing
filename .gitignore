@@ -1,0 +1,109 @@
+# 本仓库保留源码、测试、配置、文档、报告摘要和数据集元数据。
+# 原始数据、完整实验输出及历史快照另行备份；克隆仓库后需单独恢复。
+
+# Python 缓存、安装产物、测试和检查工具缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# 虚拟环境；env/ 存放本项目的依赖清单和复现脚本，必须保留
+.venv/
+venv/
+.conda/
+
+# 本地配置、凭据、编辑器和系统文件
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志、临时文件和压缩归档（包含文件管理器产生的临时压缩包）
+*.log
+*.log.*
+*.tmp
+*.tmp-*
+*.temp
+*.swp
+*.swo
+*~
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
+*.tar.xz
+*.txz
+*.zip
+*.7z
+*.rar
+
+# 本机硬件快照；保留 env/ 下的 requirements、Conda/pip 清单和验证脚本
+/env/host_snapshot.*
+
+# 本地数据视图、生成的数据和逐次运行结果
+/data/
+/runs/
+
+# v2：保留 README、数据卡、许可、schema、配置、划分、哈希清单和汇总图表
+/dataset_v2/scene/
+/dataset_v2/progress.jsonl
+/dataset_v2/reports/verification_log/
+
+# v3：保留说明、索引、哈希清单和公开输入格式元数据
+/dataset_v3/secret_truth/
+/dataset_v3/solver_input/*
+!/dataset_v3/solver_input/_meta.json
+
+# 实验源码/证据的历史副本体积较大；reports/ 的脚本、摘要和图表继续保留
+/reports/reproducibility/
+
+# 历史交付：保留 v4 生成器源码、配置、说明、汇总报告和论文源码
+# 不整体忽略“交付”目录，当前 scripts/ 仍依赖其中的 v4 源码
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/data/
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/baselines/extractions/
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/baselines/predictions/
+
+# 示例导出的图像和 MATLAB 数组可重新生成；保留示例说明和元数据
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/examples/**/*.png
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/examples/**/*.gif
+/双星视觉目标匹配方案/交付/双星研究数据集_v4/examples/**/*.mat
+
+# 扩展数据集中的整份项目副本和复制校验流水；保留归档说明及论文修订材料
+/双星视觉目标匹配方案/扩展数据集/项目快照/
+/双星视觉目标匹配方案/扩展数据集/*.jsonl
+/双星视觉目标匹配方案/扩展数据集/中间记录_复制时测试缓存_nodeids.json
+
+# 文献下载件另存；保留文献清单、阅读说明和项目自己生成的报告 PDF
+/文献/**/*.pdf
+/文献/_incoming/
+/双星视觉目标匹配方案/research_sources/
+
+# LaTeX 编译缓存；保留 .tex、.bib、arXiv 所需的 .bbl 和论文/图表 PDF
+*.aux
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,57 @@
+{
+  "acceptance": [
+    "all exact joint edge bounds dominate their exact B0+B1 baseline",
+    "declared positive-from-zero cases improve ordinary and competing local assignment",
+    "declared zero cases remain zero",
+    "old independent B0+B1 replay matches edge integers",
+    "competition-only cell retains zero ordinary cost and gains positive excluded-incumbent cost",
+    "Hungarian and independent DP agree for ordinary and excluded-incumbent assignment",
+    "fresh-process rational replay matches every saved exact result",
+    "source/config-only full regression passes"
+  ],
+  "cases": 33,
+  "exact_objective": "objective_v1 on real normalization of fixed binary64 JSON rays",
+  "input_sha256": {
+    "runs/20261121_tca_joint_artificial_v1/cases.json": "d90dc78734ddb4d897b8e15356e818eeb99ef1fa08ff4ecb044b97f584307c84",
+    "runs/20261121_tca_joint_artificial_v1/competition_only_k2.jsonl": "b64eb5778e0e4c44595cea43899a17da49df1bfbc65738766cca5200724b629f",
+    "runs/20261121_tca_joint_artificial_v1/seeded_varied_k3.jsonl": "fe496ff8948b30ca3ad235fee31f77965656ddd87ccf7f550c9924df8c6c675a",
+    "runs/20261121_tca_joint_artificial_v1/separated_zeroes_k2.jsonl": "668181535462520e7741bd51aa5caf2fbd5ede43691a4553b0d0af7bc0acb98d",
+    "runs/20261121_tca_joint_artificial_v1/separated_zeroes_k3.jsonl": "7e41ef739d28578b2b17db32bba648a735b3bf3ca20b5c0d24ae209192f4c9d6",
+    "runs/20261121_tca_joint_artificial_v1/zero_fallback_k2.jsonl": "35f172d6fb0e00c85b0f72c7c312c3583a7f09cf48de3d75171aa432d8c9e8dd"
+  },
+  "interpretation": "Artificial local success alone does not establish a global competing gap.",
+  "n": 5,
+  "numerical_status": "prototype_float64_noncertified",
+  "plan_snapshot": {
+    "path": "技术实施方案_从零实现_完整版_20261117.md",
+    "sha256": "d1cd127563acd9a0bbce757f6e53d949ec367e4db3b94e029f5b59c24750dc87",
+    "version": "v1.29"
+  },
+  "python": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+  "registered_at": "2026-11-21T14:30:21.595216+08:00",
+  "root_policy": "audit all 24 unsplit roots as separate local cells; no search tree or feasible upper",
+  "run_id": "20261121_tca_joint_artificial_v1",
+  "sample_seed": 4613,
+  "samples_per_cell": 34,
+  "scale_bits": 32,
+  "scope": "generated_artificial_local_cells_only",
+  "source_sha256": {
+    "docs/审查附件/TCA双历元联合界设计草案_v0.1.md": "2ee87c4baa8049f3e6390c4174a75e34e45f16878b3fb6270a54b433c57a1920",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/exact_joint_bound.py": "ff16a3483232799dc7c2cf201a92dfb2c2450fde045321c74db18d35ca9d6861",
+    "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+    "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+    "dualstar_assoc/dualstar/io/v3_reader.py": "cc25517dc7af4e337d68111a6c1084c298416e920e36f402ea3c4b2b962ed8f6",
+    "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+    "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+    "dualstar_assoc/dualstar/search/b0.py": "e3717ca21d154ec0a3defa6474cc496e83f045ddbe9148104acd351acaf7006b",
+    "dualstar_assoc/dualstar/search/b1.py": "cfa022c0ca638b9cf4b3c6728f074b2a593bac80ded0c0fc4ec15303775d26e9",
+    "dualstar_assoc/dualstar/search/joint_b1.py": "baa01c4d7e9c27604bffceb224a53a14fc1fdd2594c967268781f02a706ef34d",
+    "dualstar_assoc/dualstar/search/pose_charts.py": "161395ab7a6d6800258e416e24ed177e31039e4f9b0720f2f33e53b3c8c3f1ae",
+    "dualstar_assoc/tests/test_tca_joint_b1.py": "735c103cdea34ff4766256a8c44102ef7112ddc6e72a5325bc1e0f6152978313",
+    "scripts/audit_tca_joint_bound.py": "9f5de9bf1b285c8b3ad34b5585e7a90e70028cdad78794952e2c7a2e93321e91",
+    "scripts/run_tca_joint_artificial_screen.sh": "4963465faec0235eb4eb6b31192b335a44fad4eea595cc2d71696a72b6a7dc16"
+  },
+  "sqrt_bits": 192
+}

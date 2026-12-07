@@ -1,0 +1,506 @@
+{
+  "archive_file_count": 119,
+  "archive_manifest": "manifest.json",
+  "audit": "runs/20261119_f16_public_v1/audit.json",
+  "audit_sha256": "8c56044ba22d81335fb4c181fc9065ef9a31b76146272980b0df6ebadcbb4284",
+  "cases": {
+    "061f0a8a68cf59d3_all_epochs": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 16,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 13.216453736,
+      "epochs_used": [
+        0,
+        1
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          0,
+          5
+        ],
+        "final": [
+          0,
+          5
+        ],
+        "initial": [
+          0,
+          5
+        ],
+        "poses": [
+          0,
+          5
+        ]
+      },
+      "local_epoch_exclusions": 800,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-all-epochs-v1",
+      "minimum_cell_upper": 0,
+      "n_tracks_per_side": 5,
+      "pose_count": 14,
+      "replay_phase_seconds": 4.167528075,
+      "resource_receipt": "runs/20261119_f16_public_v1/061f0a8a68cf59d3_all_epochs/resource_receipt.json",
+      "resource_receipt_sha256": "3d3a6d846c0809ec37407d3c9eef4d99d4504d9fda116287cb808b18037d01fa",
+      "scene_id": "061f0a8a68cf59d3",
+      "search_phase_seconds": 8.835752292,
+      "source_epochs": [
+        0,
+        1
+      ],
+      "state": "undetermined",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {},
+      "worker_cgroup_peak_bytes": {
+        "search": 53014528,
+        "verify": 23957504
+      }
+    },
+    "061f0a8a68cf59d3_first_epoch": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 16,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 7.392361128,
+      "epochs_used": [
+        0
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          1,
+          5
+        ],
+        "final": [
+          1,
+          5
+        ],
+        "initial": [
+          0,
+          5
+        ],
+        "poses": [
+          1,
+          5
+        ]
+      },
+      "local_epoch_exclusions": 400,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-first-epoch-v1",
+      "minimum_cell_upper": 0,
+      "n_tracks_per_side": 5,
+      "pose_count": 14,
+      "replay_phase_seconds": 2.202942887,
+      "resource_receipt": "runs/20261119_f16_public_v1/061f0a8a68cf59d3_first_epoch/resource_receipt.json",
+      "resource_receipt_sha256": "4153adffa3de05c8f24cbabfd02db09340c6d9c0a41b9938a86a6cf063f5df56",
+      "scene_id": "061f0a8a68cf59d3",
+      "search_phase_seconds": 4.86235752,
+      "source_epochs": [
+        0,
+        1
+      ],
+      "state": "candidate_match",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {
+        "anchor-0": 1,
+        "anchor-1": 1
+      },
+      "worker_cgroup_peak_bytes": {
+        "search": 52256768,
+        "verify": 22953984
+      }
+    },
+    "3f07a7f2ce955a86_all_epochs": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 2,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 2.518690091,
+      "epochs_used": [
+        0,
+        1
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          0,
+          7
+        ],
+        "final": [
+          0,
+          7
+        ],
+        "initial": [
+          0,
+          7
+        ],
+        "poses": [
+          0,
+          7
+        ]
+      },
+      "local_epoch_exclusions": 50,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-all-epochs-v1",
+      "minimum_cell_upper": 6,
+      "n_tracks_per_side": 7,
+      "pose_count": 14,
+      "replay_phase_seconds": 0.515636938,
+      "resource_receipt": "runs/20261119_f16_public_v1/3f07a7f2ce955a86_all_epochs/resource_receipt.json",
+      "resource_receipt_sha256": "f35574e2f0829eb1791ed258a6858fef8d7472d354886603cd21a7122d5ca579",
+      "scene_id": "3f07a7f2ce955a86",
+      "search_phase_seconds": 1.795361071,
+      "source_epochs": [
+        0,
+        1
+      ],
+      "state": "undetermined",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {},
+      "worker_cgroup_peak_bytes": {
+        "search": 50966528,
+        "verify": 21762048
+      }
+    },
+    "3f07a7f2ce955a86_first_epoch": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 2,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 1.793107026,
+      "epochs_used": [
+        0
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          1,
+          7
+        ],
+        "final": [
+          1,
+          7
+        ],
+        "initial": [
+          0,
+          7
+        ],
+        "poses": [
+          1,
+          7
+        ]
+      },
+      "local_epoch_exclusions": 26,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-first-epoch-v1",
+      "minimum_cell_upper": 6,
+      "n_tracks_per_side": 7,
+      "pose_count": 14,
+      "replay_phase_seconds": 0.40047376,
+      "resource_receipt": "runs/20261119_f16_public_v1/3f07a7f2ce955a86_first_epoch/resource_receipt.json",
+      "resource_receipt_sha256": "39c94941c33f87cdfbd0a76651f50c0e7816a4ea839a6e3a09b352d90cd36519",
+      "scene_id": "3f07a7f2ce955a86",
+      "search_phase_seconds": 1.168777135,
+      "source_epochs": [
+        0,
+        1
+      ],
+      "state": "candidate_match",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {
+        "anchor-0": 1,
+        "anchor-1": 1
+      },
+      "worker_cgroup_peak_bytes": {
+        "search": 50892800,
+        "verify": 21684224
+      }
+    },
+    "6a5cd909e1b1bc3f_all_epochs": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 6,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 9.430484326,
+      "epochs_used": [
+        0,
+        1,
+        2
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          0,
+          6
+        ],
+        "final": [
+          0,
+          6
+        ],
+        "initial": [
+          0,
+          6
+        ],
+        "poses": [
+          0,
+          6
+        ]
+      },
+      "local_epoch_exclusions": 483,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-all-epochs-v1",
+      "minimum_cell_upper": 3,
+      "n_tracks_per_side": 6,
+      "pose_count": 14,
+      "replay_phase_seconds": 2.883688643,
+      "resource_receipt": "runs/20261119_f16_public_v1/6a5cd909e1b1bc3f_all_epochs/resource_receipt.json",
+      "resource_receipt_sha256": "535f633ced9633e69837f44d12848eeae5d7cb1b9f7bc411dd5c93cc064f9600",
+      "scene_id": "6a5cd909e1b1bc3f",
+      "search_phase_seconds": 6.292669022,
+      "source_epochs": [
+        0,
+        1,
+        2
+      ],
+      "state": "undetermined",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {},
+      "worker_cgroup_peak_bytes": {
+        "search": 52412416,
+        "verify": 23044096
+      }
+    },
+    "6a5cd909e1b1bc3f_first_epoch": {
+      "cell_count": 16,
+      "cells_with_upper_below_n": 6,
+      "competition": null,
+      "coverage": {
+        "frontier_count": 56,
+        "max_depth": 24,
+        "node_count": 80,
+        "root_count": 8,
+        "split_count": 24
+      },
+      "elapsed_seconds_through_durable_receipt_lt_60_verified_by_controller": true,
+      "elapsed_seconds_through_validated_terminal": 4.113592961,
+      "epochs_used": [
+        0
+      ],
+      "full_cardinality_witness": false,
+      "identity": "not_applicable",
+      "interval_by_stage": {
+        "anchors": [
+          1,
+          6
+        ],
+        "final": [
+          1,
+          6
+        ],
+        "initial": [
+          0,
+          6
+        ],
+        "poses": [
+          1,
+          6
+        ]
+      },
+      "local_epoch_exclusions": 161,
+      "logical_budget_complete": true,
+      "method": "f16-inspired-v3-first-epoch-v1",
+      "minimum_cell_upper": 3,
+      "n_tracks_per_side": 6,
+      "pose_count": 14,
+      "replay_phase_seconds": 1.134195781,
+      "resource_receipt": "runs/20261119_f16_public_v1/6a5cd909e1b1bc3f_first_epoch/resource_receipt.json",
+      "resource_receipt_sha256": "f66f197a91a601fafce4d93d2f7e49983ec7546837e513fe4cffdc71bc07dae5",
+      "scene_id": "6a5cd909e1b1bc3f",
+      "search_phase_seconds": 2.502892375,
+      "source_epochs": [
+        0,
+        1,
+        2
+      ],
+      "state": "candidate_match",
+      "stop_reason": "logical_budget",
+      "unchecked_cells": 40,
+      "witnesses_by_pose_count": {
+        "anchor-0": 1,
+        "anchor-1": 1
+      },
+      "worker_cgroup_peak_bytes": {
+        "search": 51486720,
+        "verify": 22155264
+      }
+    }
+  },
+  "decisions": {
+    "f16_formal_reference": "REFERENCE_UNAVAILABLE",
+    "m0_formal_reference": "REFERENCE_UNAVAILABLE",
+    "tca": "STOP_BEFORE_PILOT32",
+    "witness_absence_is_infeasibility": false
+  },
+  "input_sha256": {
+    "data/v3_public/solver_input/061f0a8a68cf59d3.jsonl": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+    "data/v3_public/solver_input/3f07a7f2ce955a86.jsonl": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+    "data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379"
+  },
+  "logs": {
+    "full_tests": {
+      "path": "runs/logs/20261119_f16_public_v1_full_tests.log",
+      "sha256": "ecbd3c2f5f9f25f52fc24354358ef75166768615ff2a1718a7fd04c8bf6ab639"
+    },
+    "run": {
+      "path": "runs/logs/20261119_f16_public_v1_run.log",
+      "sha256": "b24fa30c6a71571256f3632a1bc2365a5b6ed4fd14ff935064ea0c15d068f400"
+    },
+    "verify": {
+      "path": "runs/logs/20261119_f16_public_v1_verify.log",
+      "sha256": "1621cdf205418ecc86e3d69aec5805b3966a4d391a1b8e8216194287af415bab"
+    }
+  },
+  "paired_comparisons": {
+    "061f0a8a68cf59d3": {
+      "all_epochs_interval": [
+        0,
+        5
+      ],
+      "common_pose_count": 14,
+      "first_epoch_interval": [
+        1,
+        5
+      ]
+    },
+    "3f07a7f2ce955a86": {
+      "all_epochs_interval": [
+        0,
+        7
+      ],
+      "common_pose_count": 14,
+      "first_epoch_interval": [
+        1,
+        7
+      ]
+    },
+    "6a5cd909e1b1bc3f": {
+      "all_epochs_interval": [
+        0,
+        6
+      ],
+      "common_pose_count": 14,
+      "first_epoch_interval": [
+        1,
+        6
+      ]
+    }
+  },
+  "policy": {
+    "accuracy_scored": false,
+    "calibration_or_test_algorithm_runs": 0,
+    "declared_role": "previously_used_dev",
+    "formal_reference_admitted": false,
+    "independent_heldout_claim": false,
+    "tca_policy": "STOP_BEFORE_PILOT32",
+    "truth_read": false
+  },
+  "readonly_verification": {
+    "archive_manifest": "all_digests_verified",
+    "extracted_archive": "passed",
+    "extracted_replay_seconds": 10.397675118409097,
+    "extracted_specialized_tests_passed": 11,
+    "previous_artificial_resource_audit": "passed",
+    "workspace": "passed"
+  },
+  "recorded_at": "2026-11-19T14:37:04.575439+08:00",
+  "registration": "reports/20261119_f16_public_v1_registration.json",
+  "registration_sha256": "3fcd3e99b5d1b9007228c43eead1e08d72082f11f532d667660a2af37d866af0",
+  "resources": {
+    "cgroup": "v2",
+    "clock": "one monotonic deadline per scene and mode; includes launch, both readers, search, replay, terminal fsync and digest",
+    "controller_audit": "batch audit and later disk replay outside stopwatch",
+    "controller_inside_worker_cgroup": false,
+    "file_isolation": "public input contract and allowlist; no OS filesystem namespace",
+    "memory_max_bytes": 2147483648,
+    "replay_reserve_seconds": 12,
+    "search_tail_ns": 1000000000,
+    "swap_max_bytes": 0,
+    "tasks_max": 1,
+    "wall_seconds": 60
+  },
+  "run_id": "20261119_f16_public_v1",
+  "source_archive": "reports/reproducibility/20261119_f16_public_v1.tar.gz",
+  "source_archive_sha256": "3953c73ec82f64a4e08e0a928ecd11c1d3bfc1af214cb7e9837ac08766f77cab",
+  "status": "passed_public_development_diagnostic",
+  "tests": {
+    "added": 11,
+    "log": "runs/logs/20261119_f16_public_v1_full_tests.log",
+    "log_sha256": "ecbd3c2f5f9f25f52fc24354358ef75166768615ff2a1718a7fd04c8bf6ab639",
+    "passed": 794,
+    "seconds": 53.37
+  },
+  "usage": {
+    "added_events": 6,
+    "all_v3_dev_solver_runs_after": 66,
+    "all_v3_dev_solver_runs_before": 60,
+    "cumulative_manifest": "reports/session_consumption_manifest_20261117.csv",
+    "dev_parent_solve_counts_after": {
+      "061f0a8a68cf59d3": 16,
+      "3f07a7f2ce955a86": 18,
+      "6a5cd909e1b1bc3f": 16
+    },
+    "dev_parent_solve_counts_before": {
+      "061f0a8a68cf59d3": 14,
+      "3f07a7f2ce955a86": 16,
+      "6a5cd909e1b1bc3f": 14
+    },
+    "distinct_dev_parents": 11,
+    "event_ledger": "reports/usage_events_20261117.jsonl",
+    "replays_count_as_solver_runs": false
+  }
+}

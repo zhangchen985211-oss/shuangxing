@@ -1,0 +1,272 @@
+{
+  "schema_version": "tca-quality-registration-v1",
+  "status": "registered_before_execution",
+  "registered_at": "2026-11-18T20:55:27.549390+08:00",
+  "run_id": "20261118_tca_quality_v1",
+  "purpose": "Independent five-DOF local rank and ray-depth condition enclosures for fixed candidates.",
+  "scope": "Same four frozen public inputs; evaluator replay only, with all quality thresholds unset.",
+  "source_files": {
+    "scripts/audit_tca_quality.py": "acfd011fb2a09545c3445136fb608b026255dfa150058f10c5ed9a3fef94f68a",
+    "dualstar_assoc/dualstar/evaluation/quality_replay.py": "dbf73fafa7f096e14da4f9837d60e44cb6821c833df6a6b118a29ee4a9752a7b",
+    "dualstar_assoc/dualstar/evaluation/exact_candidate_replay.py": "ed56421f163d22f9dbe566afd6ff35ef72d16d3a1100cef782e11068061a1c46",
+    "dualstar_assoc/dualstar/evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+    "dualstar_assoc/dualstar/evaluation/exact_coverage_replay.py": "04b260d843805667946d241330a9ecca736a5c0b3fa4f337876ae66d278b2f39",
+    "dualstar_assoc/dualstar/evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+    "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208"
+  },
+  "source_hash": "0519932a29a3f0efeaa516f41c999b2c02e942adffbbb7bdc3f4ffb6068b1c60",
+  "test_source_files": {
+    "dualstar_assoc/tests/test_quality_replay.py": "c629b7a75d4f6e93983197c9c5022449b903b1d4454be1266bc18685eb19e8fc",
+    "dualstar_assoc/tests/test_quality_audit.py": "ebc4668f6fccce5a451f6eae33d9a52f99fa7b2877d8973865fe4e48b8c6cf8f"
+  },
+  "configuration": {
+    "sqrt_bits": 192,
+    "retry_sqrt_bits": 384,
+    "v_floor": 1e-24,
+    "quality_thresholds": {
+      "min_pose_singular_value": null,
+      "max_pose_condition": null,
+      "max_depth_condition": null
+    }
+  },
+  "parent_evidence": {
+    "coverage_registration": {
+      "path": "reports/20261118_tca_exact_coverage_v1_registration.json",
+      "sha256": "bfb8357006e60ad9c3d311705c3b45edeff7cd47058d6a2a17e7a8fcbe731859"
+    },
+    "coverage_audit": {
+      "path": "runs/20261118_tca_exact_coverage_v1/audit.json",
+      "sha256": "35b909def5e88ddd9e1189636af8a22ab1c683bffa5e6f0da4c5abc057b2caf6"
+    },
+    "candidate_registration": {
+      "path": "reports/20261118_tca_exact_candidate_v2_registration.json",
+      "sha256": "b10fc29a4dac68f9491506060a2367070d4b625794ddc69176fe2b7a5d80346e"
+    },
+    "candidate_audit": {
+      "path": "runs/20261118_tca_exact_candidate_v2/audit.json",
+      "sha256": "eb2c444efacd836dd29bf50e7b82a6c564587e941bdbc1096759aecc3497b7fa"
+    }
+  },
+  "selected_inputs": {
+    "artificial_permuted": {
+      "public_input": "runs/artificial_g0_input2/public/solver_input/artificial_permuted.jsonl",
+      "input_sha256": "42ccab81758b6c10ed8fffb6d2460bad54830c7be8c883cd35e8b4fc4572abb6",
+      "candidate_result": "runs/20261118_tca_exact_candidate_v2/artificial_permuted.json",
+      "candidate_result_sha256": "21bdac7227000c773c88c901ab776c8745adf3f799206ce94c4b93d42e7baf3b",
+      "candidate_sha256": "08af9bf51f923ab424dec49e82ceef70bc8d714d806cc51f9eaeb9f1d45f8554",
+      "incumbent_version": 1,
+      "exact_pose": {
+        "q_bar": [
+          0.9994562992755575,
+          0.01749682829746636,
+          -0.024995468996380953,
+          0.012497734498190164
+        ],
+        "t_bar": [
+          0.9801095823773068,
+          0.16661862900414184,
+          -0.10781205406150719
+        ]
+      },
+      "mapping_ids": [
+        [
+          7,
+          1033
+        ],
+        [
+          11,
+          1003
+        ],
+        [
+          23,
+          1051
+        ],
+        [
+          41,
+          1019
+        ],
+        [
+          53,
+          1031
+        ]
+      ],
+      "coverage_result": "runs/20261118_tca_exact_coverage_v1/artificial_permuted.json",
+      "coverage_result_sha256": "fe738012237ffdae2f7c2736de72c0438d5ce1cec4495a873e7b026e57d2cdca",
+      "global_competition_lower_integer": 0,
+      "competition_gap_lower_exact": {
+        "numerator": "-410180068572876039087131005851491",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      }
+    },
+    "061f0a8a68cf59d3": {
+      "public_input": "data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+      "input_sha256": "6cb668e1a6bd3e3d7c61f3d8953361a52812987254f0340c11a3da3dadb593e8",
+      "candidate_result": "runs/20261118_tca_exact_candidate_v2/061f0a8a68cf59d3.json",
+      "candidate_result_sha256": "1829dcf981e38c07ee60b41f84ce71860c96023f50f2351e794ef8a3efe39d73",
+      "candidate_sha256": "5906bd20a2f0316d5df9fa1b58bb84262bcc61b6f0bb1e593f79440cb6b4d8cb",
+      "incumbent_version": 1,
+      "exact_pose": {
+        "q_bar": [
+          -0.5668358579207703,
+          0.023827754190725883,
+          0.6246554726805215,
+          -0.5365956473507075
+        ],
+        "t_bar": [
+          -0.11740577563172237,
+          0.9649107094112985,
+          0.23486848811983693
+        ]
+      },
+      "mapping_ids": [
+        [
+          0,
+          1001
+        ],
+        [
+          1,
+          1004
+        ],
+        [
+          2,
+          1002
+        ],
+        [
+          3,
+          1003
+        ],
+        [
+          4,
+          1000
+        ]
+      ],
+      "coverage_result": "runs/20261118_tca_exact_coverage_v1/061f0a8a68cf59d3.json",
+      "coverage_result_sha256": "9f36ad425886dd14765f34c808026494718bf9d14c5e68079810b08c5e022f9a",
+      "global_competition_lower_integer": 0,
+      "competition_gap_lower_exact": {
+        "numerator": "-2987257320652860197308436043414588584872188423274957360237",
+        "denominator": "3138550867693340381917894711603833208051177722232017256448"
+      }
+    },
+    "3f07a7f2ce955a86": {
+      "public_input": "data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+      "input_sha256": "1d14c358584448127312f12fe8fc499cd623e3758fbd43cb1e3ef293204c59ee",
+      "candidate_result": "runs/20261118_tca_exact_candidate_v2/3f07a7f2ce955a86.json",
+      "candidate_result_sha256": "27c5376aac4d847ac3d2045f10721da80c16e22b17b4039a41762c2660b8fe29",
+      "candidate_sha256": "28b94c1a117b986eb2779a711f089e00b5e774621a9ba7e1e919060d9d5341ee",
+      "incumbent_version": 5,
+      "exact_pose": {
+        "q_bar": [
+          0.30465187173750297,
+          0.6293331137066798,
+          0.6146351695994952,
+          -0.36517212014403755
+        ],
+        "t_bar": [
+          -0.24146877273663955,
+          -0.9697404562008604,
+          -0.03600388035210169
+        ]
+      },
+      "mapping_ids": [
+        [
+          0,
+          1006
+        ],
+        [
+          1,
+          1001
+        ],
+        [
+          2,
+          1000
+        ],
+        [
+          3,
+          1005
+        ],
+        [
+          4,
+          1002
+        ],
+        [
+          5,
+          1003
+        ],
+        [
+          6,
+          1004
+        ]
+      ],
+      "coverage_result": "runs/20261118_tca_exact_coverage_v1/3f07a7f2ce955a86.json",
+      "coverage_result_sha256": "0e9ca87a7a7ce85c8a84c69c25b81dc8a40b8ab52940b18d4cfacaa59c2962ef",
+      "global_competition_lower_integer": 0,
+      "competition_gap_lower_exact": {
+        "numerator": "-55151674125894914851752074186719051747863308506715018856067",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      }
+    },
+    "6a5cd909e1b1bc3f": {
+      "public_input": "data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl",
+      "input_sha256": "15c25e616ab329c319c98b6f06904d1514fcaa543be07c97f9c8ce604e93b379",
+      "candidate_result": "runs/20261118_tca_exact_candidate_v2/6a5cd909e1b1bc3f.json",
+      "candidate_result_sha256": "133403893bd5c7f8bcdfc75f9452bb396dbbdfb3e177023d8b1703cffd6efd2b",
+      "candidate_sha256": "7d1d71dac2e7e5febf34db3546a677c13e6095e5e7d2b5c2432d93942011d696",
+      "incumbent_version": 6,
+      "exact_pose": {
+        "q_bar": [
+          0.07312997173413875,
+          -0.5166300167115818,
+          0.8137471732990726,
+          -0.2560487668678053
+        ],
+        "t_bar": [
+          0.7285528724442769,
+          0.3619597613380478,
+          -0.5815460800532462
+        ]
+      },
+      "mapping_ids": [
+        [
+          0,
+          1003
+        ],
+        [
+          1,
+          1001
+        ],
+        [
+          2,
+          1005
+        ],
+        [
+          3,
+          1000
+        ],
+        [
+          4,
+          1004
+        ],
+        [
+          5,
+          1002
+        ]
+      ],
+      "coverage_result": "runs/20261118_tca_exact_coverage_v1/6a5cd909e1b1bc3f.json",
+      "coverage_result_sha256": "c2413abd4635f45e6aa5985730fbe6ed19f203f92066b826ebbd988e374a6a88",
+      "global_competition_lower_integer": 0,
+      "competition_gap_lower_exact": {
+        "numerator": "-49969603869427261597911976868241151786653450165493512747647",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896"
+      }
+    }
+  },
+  "output": "runs/20261118_tca_quality_v1",
+  "association_solver_runs": 0,
+  "truth_read": false,
+  "calibration_or_test_algorithm_runs": 0,
+  "interval_certified": false,
+  "coverage_closed": false,
+  "confirmed_match": false,
+  "pruning": false
+}

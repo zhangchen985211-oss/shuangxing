@@ -1,0 +1,1069 @@
+{
+  "batch_id": "20261126_v4_static_pose_append_v1",
+  "declared_role": "same_generator_independent_synthetic_development_only",
+  "engineering_preflight": {
+    "contract_sha256": "f9f2726042bf0a60ac2108d504ce1cd8bac85ccc5ca77b532d0bfc8f6c164f26",
+    "summary_sha256": "d1c37690b94dfbc800e3eaf6d9e56e00aa008ab601bafd67c6a9059de211ccb0"
+  },
+  "environment_python": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+  "execution_contract": {
+    "arms": {
+      "C": {
+        "beam_width": 32,
+        "budget_s": 60.0,
+        "confirmation_policy": "candidate_only",
+        "five_point_subsets": 1,
+        "ftol": 1e-10,
+        "gtol": 1e-10,
+        "max_nfev": 80,
+        "method": "g0-v4-rank-norm_r2-v1",
+        "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+        "objective_version": "objective_v2",
+        "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+        "refine_seeds": 4,
+        "refinement": "so3_s2_local_trf_2point_objective_v2",
+        "seed": 20261119,
+        "seed_family": "g0-v4-covariant-beam-v1",
+        "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+        "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+        "v_floor": 1e-24,
+        "xtol": 1e-10
+      },
+      "M": {
+        "additional_starts_per_mapping": 22,
+        "append_failure": "preserve_U_prediction_and_record_failure",
+        "append_policy": "fixed_S_minus_original_U_atomic",
+        "baseline_method": "g0-v4-rank-norm_r2-v1",
+        "beam_width": 32,
+        "budget_s": 60.0,
+        "centers": "own_baseline_or_incumbent_then_incumbent",
+        "confirmation_policy": "candidate_only",
+        "five_point_subsets": 1,
+        "ftol": 1e-10,
+        "gtol": 1e-10,
+        "incumbent_method": "g0-v4-uniform-local-refit-v1",
+        "local_offsets_so3_s2": [
+          0.01,
+          0.01,
+          0.01,
+          0.1,
+          0.1
+        ],
+        "max_append": 4,
+        "max_nfev": 80,
+        "method": "g0-v4-uniform-refit-static-pose-append-dev-v1",
+        "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+        "objective_version": "objective_v2",
+        "partial_refit_policy": "no_candidate_on_deadline_no_fallback",
+        "pose_branches": 256,
+        "proposal_mappings": 64,
+        "proposal_method": "g0-v4-static-pose-dev-v1",
+        "protected_prefix": 28,
+        "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+        "refine_seeds": 4,
+        "refinement": "so3_s2_local_trf_2point_objective_v2",
+        "seed": 20261119,
+        "seed_family": "g0-v4-covariant-beam-v1",
+        "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+        "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+        "tie_break": "J_then_mapping_columns",
+        "v_floor": 1e-24,
+        "xtol": 1e-10
+      },
+      "U": {
+        "additional_starts_per_mapping": 22,
+        "baseline_method": "g0-v4-rank-norm_r2-v1",
+        "beam_width": 32,
+        "budget_s": 60.0,
+        "centers": "own_baseline_or_incumbent_then_incumbent",
+        "confirmation_policy": "candidate_only",
+        "five_point_subsets": 1,
+        "ftol": 1e-10,
+        "gtol": 1e-10,
+        "local_offsets_so3_s2": [
+          0.01,
+          0.01,
+          0.01,
+          0.1,
+          0.1
+        ],
+        "max_nfev": 80,
+        "method": "g0-v4-uniform-local-refit-v1",
+        "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+        "objective_version": "objective_v2",
+        "partial_refit_policy": "no_candidate_on_deadline_no_fallback",
+        "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+        "refine_seeds": 4,
+        "refinement": "so3_s2_local_trf_2point_objective_v2",
+        "seed": 20261119,
+        "seed_family": "g0-v4-covariant-beam-v1",
+        "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+        "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+        "tie_break": "J_then_mapping_columns",
+        "v_floor": 1e-24,
+        "xtol": 1e-10
+      }
+    },
+    "batch_id": "20261126_v4_static_pose_append_v1",
+    "factorial_generation_registration_sha256": "03adf9cedd2f07a98c5f251ddbc7501ac9ebf5490bb7098c63be81b4d9c83b15",
+    "families": 32,
+    "generation_contract": {
+      "arms_in_slot_order": [
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "C",
+          "M",
+          "U"
+        ],
+        [
+          "U",
+          "C",
+          "M"
+        ],
+        [
+          "U",
+          "M",
+          "C"
+        ],
+        [
+          "M",
+          "C",
+          "U"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "C",
+          "M",
+          "U"
+        ],
+        [
+          "U",
+          "C",
+          "M"
+        ],
+        [
+          "U",
+          "M",
+          "C"
+        ],
+        [
+          "M",
+          "C",
+          "U"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "C",
+          "M",
+          "U"
+        ],
+        [
+          "U",
+          "C",
+          "M"
+        ],
+        [
+          "U",
+          "M",
+          "C"
+        ],
+        [
+          "M",
+          "C",
+          "U"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "C",
+          "M",
+          "U"
+        ],
+        [
+          "U",
+          "C",
+          "M"
+        ],
+        [
+          "U",
+          "M",
+          "C"
+        ],
+        [
+          "M",
+          "C",
+          "U"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ],
+        [
+          "C",
+          "U",
+          "M"
+        ],
+        [
+          "M",
+          "U",
+          "C"
+        ]
+      ],
+      "batch_id": "20261126_v4_static_pose_append_v1",
+      "batch_stream_domain": "opaque_ids",
+      "family_stream_domains": [
+        "base",
+        "shot_a",
+        "read_a",
+        "local_id_a",
+        "shot_b",
+        "read_b",
+        "local_id_b"
+      ],
+      "namespace": "shuangxing/v4/fresh-dev/static-pose-append/v1",
+      "no_replacement": true,
+      "numeric_threads": 1,
+      "orbit_thresholds": {
+        "position_m": 10.0,
+        "velocity_m_s": 0.01
+      },
+      "payload_limit_bytes": 2147483648,
+      "release_authorized": false,
+      "scope": "synthetic_control_development_only",
+      "scoring_authorized": false,
+      "seed_derivation": "HMAC-SHA256 from one new 32-byte key; family domains keyed by (n,index)",
+      "slots": [
+        {
+          "baseline_km": 0.3,
+          "index": 0,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 1,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 2,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 3,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 4,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 5,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 6,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 7,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 8,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 9,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 10,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 11,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 12,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 13,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 14,
+          "n": 6
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 15,
+          "n": 6
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 0,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 1,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 2,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 3,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 4,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 5,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 6,
+          "n": 8
+        },
+        {
+          "baseline_km": 0.3,
+          "index": 7,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 8,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 9,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 10,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 11,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 12,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 13,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 14,
+          "n": 8
+        },
+        {
+          "baseline_km": 3.0,
+          "index": 15,
+          "n": 8
+        }
+      ],
+      "solver_invoked": false,
+      "times_s": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0,
+        52.0,
+        54.0,
+        56.0,
+        58.0,
+        60.0,
+        62.0,
+        64.0,
+        66.0,
+        68.0,
+        70.0,
+        72.0,
+        74.0,
+        76.0,
+        78.0,
+        80.0,
+        82.0,
+        84.0,
+        86.0,
+        88.0,
+        90.0,
+        92.0,
+        94.0,
+        96.0,
+        98.0,
+        100.0,
+        102.0,
+        104.0,
+        106.0,
+        108.0,
+        110.0,
+        112.0,
+        114.0,
+        116.0,
+        118.0,
+        120.0
+      ],
+      "worker_address_space_bytes": 2147483648,
+      "worker_file_size_bytes": 67108864
+    },
+    "jobs": {
+      "C": {
+        "adapter": {
+          "epochs": [
+            2
+          ],
+          "primary_duration_s": 32.0,
+          "thresholds": [
+            5.0
+          ]
+        },
+        "address_space_bytes": 2147483648,
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "arm": "C",
+        "exposures": {
+          "center_s": 60.0,
+          "durations_s": [
+            32.0
+          ],
+          "epochs": [
+            2
+          ],
+          "f0": {
+            "background_window": 31,
+            "edge_margin_px": 4,
+            "filter_sigma_px": 0.9,
+            "fit_window": 7,
+            "mad_scale": 1.4826,
+            "max_jacobian_condition": 100000000.0,
+            "max_nfev": 80,
+            "max_width_px": 3.0,
+            "min_width_px": 0.35,
+            "nms_radius_px": 2,
+            "noise_floor_adu": 1.0,
+            "saturation_adu": 65535,
+            "thresholds": [
+              5.0
+            ]
+          },
+          "primary_duration_s": 32.0,
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0
+        },
+        "frontend_backend": "f0_exact_reflect_median",
+        "outer_budget_s": 60.0,
+        "release_authorized": false,
+        "role": "dev_only",
+        "solver": {
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "max_nfev": 80,
+          "method": "g0-v4-rank-norm_r2-v1",
+          "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+          "objective_version": "objective_v2",
+          "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        },
+        "solver_reserve_s": 2.0,
+        "tracking": {
+          "acceleration_sigma_rad_s2": 3e-05,
+          "ambiguity_cost_delta": 0.25,
+          "birth_cost": 5.5,
+          "initial_velocity_sigma_rad_s": 0.0005,
+          "innovation_gate_d2": 9.21,
+          "max_missed_frames": 2,
+          "max_speed_rad_s": 0.002,
+          "max_step_rad": 0.02,
+          "miss_cost": 5.5,
+          "stable_consecutive_hits": 3
+        }
+      },
+      "M": {
+        "adapter": {
+          "epochs": [
+            2
+          ],
+          "primary_duration_s": 32.0,
+          "thresholds": [
+            5.0
+          ]
+        },
+        "address_space_bytes": 2147483648,
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "arm": "M",
+        "exposures": {
+          "center_s": 60.0,
+          "durations_s": [
+            32.0
+          ],
+          "epochs": [
+            2
+          ],
+          "f0": {
+            "background_window": 31,
+            "edge_margin_px": 4,
+            "filter_sigma_px": 0.9,
+            "fit_window": 7,
+            "mad_scale": 1.4826,
+            "max_jacobian_condition": 100000000.0,
+            "max_nfev": 80,
+            "max_width_px": 3.0,
+            "min_width_px": 0.35,
+            "nms_radius_px": 2,
+            "noise_floor_adu": 1.0,
+            "saturation_adu": 65535,
+            "thresholds": [
+              5.0
+            ]
+          },
+          "primary_duration_s": 32.0,
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0
+        },
+        "frontend_backend": "f0_exact_reflect_median",
+        "outer_budget_s": 60.0,
+        "release_authorized": false,
+        "role": "dev_only",
+        "solver": {
+          "additional_starts_per_mapping": 22,
+          "append_failure": "preserve_U_prediction_and_record_failure",
+          "append_policy": "fixed_S_minus_original_U_atomic",
+          "baseline_method": "g0-v4-rank-norm_r2-v1",
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "centers": "own_baseline_or_incumbent_then_incumbent",
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "incumbent_method": "g0-v4-uniform-local-refit-v1",
+          "local_offsets_so3_s2": [
+            0.01,
+            0.01,
+            0.01,
+            0.1,
+            0.1
+          ],
+          "max_append": 4,
+          "max_nfev": 80,
+          "method": "g0-v4-uniform-refit-static-pose-append-dev-v1",
+          "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+          "objective_version": "objective_v2",
+          "partial_refit_policy": "no_candidate_on_deadline_no_fallback",
+          "pose_branches": 256,
+          "proposal_mappings": 64,
+          "proposal_method": "g0-v4-static-pose-dev-v1",
+          "protected_prefix": 28,
+          "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "tie_break": "J_then_mapping_columns",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        },
+        "solver_reserve_s": 2.0,
+        "tracking": {
+          "acceleration_sigma_rad_s2": 3e-05,
+          "ambiguity_cost_delta": 0.25,
+          "birth_cost": 5.5,
+          "initial_velocity_sigma_rad_s": 0.0005,
+          "innovation_gate_d2": 9.21,
+          "max_missed_frames": 2,
+          "max_speed_rad_s": 0.002,
+          "max_step_rad": 0.02,
+          "miss_cost": 5.5,
+          "stable_consecutive_hits": 3
+        }
+      },
+      "U": {
+        "adapter": {
+          "epochs": [
+            2
+          ],
+          "primary_duration_s": 32.0,
+          "thresholds": [
+            5.0
+          ]
+        },
+        "address_space_bytes": 2147483648,
+        "admission": {
+          "basis_atol": 1e-10,
+          "center_s": 60.0,
+          "covariance_provenance_rtol": 1e-08,
+          "covariance_symmetry_rtol": 1.7763568394002505e-15,
+          "duration_s": 32.0,
+          "f0_threshold": 5.0,
+          "k": 2,
+          "motion_policy": "diagnostic_only",
+          "supported_actual_n": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0,
+          "version": "v4-candidate-admission-v1"
+        },
+        "arm": "U",
+        "exposures": {
+          "center_s": 60.0,
+          "durations_s": [
+            32.0
+          ],
+          "epochs": [
+            2
+          ],
+          "f0": {
+            "background_window": 31,
+            "edge_margin_px": 4,
+            "filter_sigma_px": 0.9,
+            "fit_window": 7,
+            "mad_scale": 1.4826,
+            "max_jacobian_condition": 100000000.0,
+            "max_nfev": 80,
+            "max_width_px": 3.0,
+            "min_width_px": 0.35,
+            "nms_radius_px": 2,
+            "noise_floor_adu": 1.0,
+            "saturation_adu": 65535,
+            "thresholds": [
+              5.0
+            ]
+          },
+          "primary_duration_s": 32.0,
+          "sync_tolerance_s": 0.05,
+          "target_tolerance_s": 1.0
+        },
+        "frontend_backend": "f0_exact_reflect_median",
+        "outer_budget_s": 60.0,
+        "release_authorized": false,
+        "role": "dev_only",
+        "solver": {
+          "additional_starts_per_mapping": 22,
+          "baseline_method": "g0-v4-rank-norm_r2-v1",
+          "beam_width": 32,
+          "budget_s": 60.0,
+          "centers": "own_baseline_or_incumbent_then_incumbent",
+          "confirmation_policy": "candidate_only",
+          "five_point_subsets": 1,
+          "ftol": 1e-10,
+          "gtol": 1e-10,
+          "local_offsets_so3_s2": [
+            0.01,
+            0.01,
+            0.01,
+            0.1,
+            0.1
+          ],
+          "max_nfev": 80,
+          "method": "g0-v4-uniform-local-refit-v1",
+          "normalization": "per_camera_mean_center_mean_radius_sqrt2_over_both_epochs",
+          "objective_version": "objective_v2",
+          "partial_refit_policy": "no_candidate_on_deadline_no_fallback",
+          "ranking": "normalized_rank2_unit_frobenius_sqrt2_covariant_proxy",
+          "refine_seeds": 4,
+          "refinement": "so3_s2_local_trf_2point_objective_v2",
+          "seed": 20261119,
+          "seed_family": "g0-v4-covariant-beam-v1",
+          "seed_ranking": "positive_depth_first_then_objective_v2_then_seed_index",
+          "stopping": "mapping_seed_and_residual_monotonic_deadline_checks",
+          "tie_break": "J_then_mapping_columns",
+          "v_floor": 1e-24,
+          "xtol": 1e-10
+        },
+        "solver_reserve_s": 2.0,
+        "tracking": {
+          "acceleration_sigma_rad_s2": 3e-05,
+          "ambiguity_cost_delta": 0.25,
+          "birth_cost": 5.5,
+          "initial_velocity_sigma_rad_s": 0.0005,
+          "innovation_gate_d2": 9.21,
+          "max_missed_frames": 2,
+          "max_speed_rad_s": 0.002,
+          "max_step_rad": 0.02,
+          "miss_cost": 5.5,
+          "stable_consecutive_hits": 3
+        }
+      }
+    },
+    "max_parallel_families": 4,
+    "protocol_sha256": "beaedf7a4be1948531a9523b9b07f515d3a61986fc70734009df6c2085f2b917",
+    "resources": {
+      "file_bytes": 67108864,
+      "memory_bytes": 2147483648,
+      "outer_s": 65.0,
+      "threads": 1,
+      "wall_s": 60.0
+    },
+    "runtime": {
+      "Pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "opencv-python-headless": "5.0.0.93",
+      "python": "3.12.16",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "scoring": {
+      "conditional_table": "complete_shared_visible_truth_bijection",
+      "context_contrasts": [
+        [
+          "C",
+          "U"
+        ],
+        [
+          "C",
+          "M"
+        ]
+      ],
+      "denominator": "all_32_registered_families",
+      "maximum_fp_increase": 0,
+      "maximum_new_runtime_or_numeric_failures": 0,
+      "maximum_scene_losses": 0,
+      "minimum_exact_scene_gain": 1,
+      "new_append_fallback_counts_as_failure": true,
+      "noncandidate_edges": 0,
+      "primary_contrast": [
+        "U",
+        "M"
+      ],
+      "protocol": {
+        "common_ids": "visible_geometry_intersection_at_all_selected_original_exposures",
+        "confirmation_policy": "candidate_only",
+        "detection": {
+          "eligible": "status_ok_with_score_at_least_f0_threshold",
+          "max_distance_px": 1.5,
+          "order": [
+            "maximum_cardinality",
+            "minimum_exact_squared_distance",
+            "lexicographic_detection_and_truth_ids"
+          ]
+        },
+        "empty_common_set": "not_exact",
+        "f0_threshold": 5.0,
+        "historical_view": {
+          "min_expected_e_on_sensor": 20.0,
+          "min_nearest_visible_px": 4.0
+        },
+        "invalid_batch": [
+          "integrity_failure",
+          "association_without_admission",
+          "any_confirmation"
+        ],
+        "k": 2,
+        "no_pair_window": "NA_and_not_exact",
+        "protocol": "v4-candidate-eval-v1",
+        "required_before_truth_access": "complete_roster_and_frozen_public_inputs_predictions_and_failures_sha256",
+        "role": "train_only_development",
+        "scene_denominator": "full_registered_roster",
+        "stage_order": [
+          "input_or_time",
+          "front_end",
+          "admission",
+          "solver"
+        ],
+        "stage_reason_order": [
+          [
+            "INPUT_INVALID",
+            "NO_COMPLETE_PAIRING",
+            "TIME_OFF_TARGET",
+            "TIME_NOT_ALIGNED"
+          ],
+          [
+            "NO_COMPLETE_TRACKS",
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH"
+          ],
+          [
+            "N_UNSUPPORTED"
+          ],
+          [
+            "WORKER_ERROR",
+            "WORKER_TIMEOUT",
+            "SOLVER_TIMEOUT",
+            "NO_FEASIBLE_CANDIDATE"
+          ]
+        ],
+        "track": {
+          "conflicting_detection_reference": "ambiguous",
+          "loss_eligible": "truth_labeled_and_front_end_stable",
+          "minimum_matched_purity": 0.95,
+          "same_label_required_at_all_selected_frames": true
+        }
+      },
+      "same_tracking_and_admission_required": true,
+      "scope": "paired_synthetic_development_descriptive_only",
+      "selected_exposures": [
+        {
+          "frame_a": 22,
+          "frame_b": 22,
+          "target_s": 44.0,
+          "time_a_s": 44.0,
+          "time_b_s": 44.0
+        },
+        {
+          "frame_a": 38,
+          "frame_b": 38,
+          "target_s": 76.0,
+          "time_a_s": 76.0,
+          "time_b_s": 76.0
+        }
+      ],
+      "truth_access": "only_this_batch_after_complete_public_prediction_lock"
+    },
+    "source_sha256": {
+      "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u5019\u9009\u6269\u5c55\u4e0e\u7edf\u4e00\u91cd\u62df\u5408\u56db\u81c2\u5f00\u53d1\u9884\u767b\u8bb0_v1.0.md": "8692b4732552f0ceb9062ba435e89bfbba1c3deff7205eb198198c9fa9766066",
+      "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u5019\u9009\u8ffd\u52a0U\u539f\u6c60\u5f00\u53d1\u9884\u767b\u8bb0_v1.0.md": "beaedf7a4be1948531a9523b9b07f515d3a61986fc70734009df6c2085f2b917",
+      "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u56fa\u5b9a\u59ff\u6001\u5019\u9009\u6269\u5c5516\u65cf\u5f00\u53d1\u9884\u767b\u8bb0_v1.0.md": "1f4298d7fe5f87adb8d1160fa0410a8ef3a3d4b4b2889c9a5343213e1b7dba07",
+      "docs/\u5ba1\u67e5\u9644\u4ef6/v4\u56fa\u5b9a\u59ff\u6001\u5019\u9009\u6269\u5c5532\u65cf\u72ec\u7acb\u5f00\u53d1\u9884\u767b\u8bb0_v1.0.md": "dd8423b07830ec3235f29b2a6a65f607308f2458bc954fd8c0984d6c39d0645c",
+      "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+      "dualstar_assoc/dualstar/baselines/__init__.py": "f52a434434c62b565705fc35bf307097cc847e219b3585fabcd61472d24dabdc",
+      "dualstar_assoc/dualstar/baselines/epoch_vote.py": "c363245b02c5fdae4ac9c039cbad22345ce1af3c2c7d6f5b8a6041c472f7af42",
+      "dualstar_assoc/dualstar/baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+      "dualstar_assoc/dualstar/baselines/g0.py": "72c0ae0003948e2d5872dd6a2e3f8c6c76f6915230281f217ff3b2f4f5ecdde5",
+      "dualstar_assoc/dualstar/baselines/g0_v4.py": "7b4127f7c64569d385442be88ab1214ec7b38613a0de1ffef1bee7583709f2cc",
+      "dualstar_assoc/dualstar/baselines/g0_v4_k3_joint.py": "8fe656881fa23f4e33b9f0f5e850f365908554cb0a3ae378af13771a0fc60a1a",
+      "dualstar_assoc/dualstar/baselines/g0_v4_pose_assignment.py": "4e5b149f95e2da0bcc62b39cd1b465ec2cc60639871980e55984305810e1eb4c",
+      "dualstar_assoc/dualstar/baselines/g0_v4_pose_assignment_iterative.py": "753cfd1e7d14d0cabb0094f726e433724de70e45a67e74cbb74b8528725ce14b",
+      "dualstar_assoc/dualstar/baselines/g0_v4_rank.py": "7a448c9df0a2a0d3acc1ae75fea01c00bbf713c67aae253857f9bf9660f1a191",
+      "dualstar_assoc/dualstar/baselines/g0_v4_seed_trace.py": "2a6911f0bff0068bd2bb6a19f3837dc264b7698c534da00d40eb60c91fe97a38",
+      "dualstar_assoc/dualstar/baselines/g0_v4_static_pose_append.py": "0ba4b05b4bd02b41697cf9a9f7091219e5e89cc47ab4558cd64269f10c34de60",
+      "dualstar_assoc/dualstar/baselines/g0_v4_static_pose_dev.py": "3be7a952203e9d9b3250e5c901429a7d403ed30f5d86820df1348323b7321231",
+      "dualstar_assoc/dualstar/baselines/g0_v4_uniform_refit.py": "3d9e263abfcd635dd3024978ec711711b96996d60c87ba6436d64a0d67eec32e",
+      "dualstar_assoc/dualstar/config.py": "aac7dc6eaed5bc0fc375a5160099b73d0ea02c0298f2eaa8351c0850a0f859b2",
+      "dualstar_assoc/dualstar/evaluation/v4_candidate_metrics.py": "6c83be9005b58655ed689a4e907fb6edf26ee964cb2535012e5ccacbaecabde6",
+      "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+      "dualstar_assoc/dualstar/f0_background_exact.py": "6292d3e87f45cedbed3c4e11d806e34647a5178ceb377c1797e0e4018d4f856d",
+      "dualstar_assoc/dualstar/f0_exact.py": "110f30bf689c6e8f76842474d8a8b5d4319e362aa1e6e5b930af596e823ff96d",
+      "dualstar_assoc/dualstar/f0_tracking.py": "cef99be24f8116b753a71f392e02d0f27aac41cfdf805519039f387253d58360",
+      "dualstar_assoc/dualstar/geometry/__init__.py": "d48a8b1450c26279372cc47337ec845b33302906f4b39d6f6bed84558016d812",
+      "dualstar_assoc/dualstar/geometry/essential.py": "026737acda99456d859a97f26d619f3de5f57dd38274b53016d0d3ef3d193ead",
+      "dualstar_assoc/dualstar/geometry/objective.py": "6257b60d2db1e4091696454592ef2586c4ce62dd053bf615196626c32c4fff0b",
+      "dualstar_assoc/dualstar/geometry/objective_v2.py": "9124b7d2dc68ddf153ef6dd531bc6d79bc7fdaaa51d4cfeeb8e731f705d05c12",
+      "dualstar_assoc/dualstar/geometry/refinement.py": "1f4bdf75dd5098b823ec2f5f1d2865d2e8a5356dda004f557cb4965fecd3143f",
+      "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+      "dualstar_assoc/dualstar/io/v4_candidate.py": "2eb17106cbd9c1c2222e44ce730bf9678d92aab853e9406f235117dbc8d31001",
+      "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+      "dualstar_assoc/dualstar/io/v4_tracklets.py": "748b10267b5e209e91edee06f7a19d589424a252e8665b2990a9b7292b7fe239",
+      "dualstar_assoc/dualstar/runner.py": "db59f7388fc93d25e81cfc40dc2d5d936667eebb80ccc650bb315853954cab58",
+      "dualstar_assoc/dualstar/schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+      "dualstar_assoc/dualstar/search/__init__.py": "dc5aa8b4698d7a59d62753747e0d7b2be50e58606d91a0973d2d5ad4720bb4e0",
+      "dualstar_assoc/dualstar/search/assignment.py": "b9ab1a71a490610142eef41de84518999847d5ec15ee2d63614ca051a855b46d",
+      "dualstar_assoc/dualstar/search/b0.py": "e3717ca21d154ec0a3defa6474cc496e83f045ddbe9148104acd351acaf7006b",
+      "dualstar_assoc/dualstar/search/b1.py": "cfa022c0ca638b9cf4b3c6728f074b2a593bac80ded0c0fc4ec15303775d26e9",
+      "dualstar_assoc/dualstar/search/candidates.py": "b2bc90585c0c74ef51384de0dc81dcdacc78125b534a5a2c15ec453ae62cef96",
+      "dualstar_assoc/dualstar/search/coverage.py": "13b8ab1bea3cb3381980f620ff81a196f627cef485aa6fb457f53ac4519171d2",
+      "dualstar_assoc/dualstar/search/pose_charts.py": "161395ab7a6d6800258e416e24ed177e31039e4f9b0720f2f33e53b3c8c3f1ae",
+      "dualstar_assoc/dualstar/utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+      "dualstar_assoc/tests/test_v4_static_pose_append.py": "79548b807e646cd4ff8ab267240d68ed6557e208d5061af7d3ca45af6d218750",
+      "dualstar_assoc/tests/test_v4_static_pose_append_generation.py": "47d8ce18b4f42325d6b10a44f26dc26db7e51bd8727b782f155ac179fcea2bcf",
+      "dualstar_assoc/tests/test_v4_static_pose_append_scoring.py": "687b108017dbfc2a532378a9b506ce9d26df4d1aa32f30c29e16efcb8c68c687",
+      "dualstar_assoc/tests/test_v4_static_pose_append_trial.py": "afaf8ac524db91a14f8fa4d044e3eaac77ad48ca459f0e85c247671cdbe62709",
+      "dualstar_assoc/tests/test_v4_static_pose_dev.py": "e426d0d9058f42d2aca544040442d4dcec4896c5d70fb50d5a186298ad703d36",
+      "dualstar_assoc/tests/test_v4_static_pose_dev_trial.py": "3403af32df8737dd2264ae3282550f63e1df2634071f2c41cdf34468f6f55a6c",
+      "dualstar_assoc/tests/test_v4_static_pose_factorial_trial.py": "1cd21a4624faf46165d23f363135baa0bac2228257cf839777ccc4f96f709c63",
+      "scripts/audit_v4_fresh_dev_arms_20261123.py": "b77ff764525719fc353b003b6647ba1bc0d54ea93f25eb6c59ddb0f824b722f7",
+      "scripts/run_v4_1_dev_preflight.py": "8ecd0de20418ad24440a0e1c20aa6c0acd3e07ee00d022c00f151108d386de29",
+      "scripts/run_v4_cl_uniform_refit_20261124.py": "802e33061328cb7a01809127434aa56adb5a114e41c0f51fb699c244a74e556c",
+      "scripts/run_v4_fresh_dev_arms_20261123.py": "c2b93d9205cd9eba8dff99efba89dea56889d7437fcc8221bbc0739eee09c57d",
+      "scripts/run_v4_fresh_dev_arms_scoring_20261123.py": "c3580b9a451e846e4bff9148841beed95f8bc024f0f5dccb1aa297882894b447",
+      "scripts/run_v4_fresh_dev_cu_20261124.py": "a7a84929105eae93c62e544eb8254333a0333a81191ac28b2d769664cce83f92",
+      "scripts/run_v4_static_pose_append_20261126.py": "f9bf006b44a9a93e3f3f18dce72c1c9721e71b616c00ede1298485ec6552d5aa",
+      "scripts/run_v4_static_pose_append_screen_20261126.sh": "9b32f37ca98092ac20074cef21ff889d8fff16a32ca57e5e366ea7f1ab82edcc",
+      "scripts/run_v4_static_pose_dev_20261126.py": "3d0f9006eb2a955bbc48214db7f77996a6153f4de871812c647c0536cd4fbbb4",
+      "scripts/run_v4_static_pose_dev_screen_20261126.sh": "6e2c8fbdb231ce3455acbd8f3a73524a42464140a00f3e394aa91d50fa1ac922",
+      "scripts/run_v4_static_pose_expand_20261126.py": "1ea9ca919036d5414ec0d87d6c7753189424db53371a7175d35ec228933498bd",
+      "scripts/run_v4_static_pose_expand_screen_20261126.sh": "a1e956b325abf07d5f2428f403f260f021dfb1f14ec7c2c5002e6281538e389a",
+      "scripts/run_v4_static_pose_factorial_20261126.py": "829bae6e9b37c483494aab9269a39e8de2d2a7624332c559ce2a32c25e107c23",
+      "scripts/run_v4_static_pose_factorial_screen_20261126.sh": "f37643fc6898aaf59e4c033442931d9588b2a174bf7989f4f7f282b633527e58",
+      "scripts/score_v4_static_pose_dev_20261126.py": "8b0c1034c0e31216be20987711bb2005fee55f8293bc77cac4dc0b99ab2b923b",
+      "scripts/v4_1_dev_evaluate.py": "bed3e7e5fcd71f4b2e56a4aadc5cfdb89a9860a91533bb643c68dac9a0187846",
+      "scripts/v4_1_dev_public_probe.py": "0fac5b74ef31b4df237b4c192d33cb6e4f550deb1ea9091c0d2000c49da6c08b",
+      "scripts/v4_1_full_dev_worker.py": "304a89477804f2bf845e06936fb707aa20bd4e21922537fd6347cdb67a7c9778",
+      "scripts/v4_1_g1_entry_qa.py": "6907dd93de5cebbb5c2cbbbfda1c8862fd409dda994b24465b9b28b5bf5f65da",
+      "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+      "scripts/v4_f0_track_worker.py": "6cf7b4d6ac50f92b6ec9cec5dbea4edeecb305f0835083a85c1f025aa2619f08",
+      "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+      "scripts/v4_fresh_dev_arm_scoring.py": "8d1d60e26c6086f090478f79ca1e9a65457fdb429c89bb348bd12c2ca7bb6352",
+      "scripts/v4_fresh_dev_arm_worker.py": "3a30fed0b4c2ed34f606e55ea1dfe8a2d0effab2c8a36c1fd51365afab80d0c6",
+      "scripts/v4_fresh_dev_arms.py": "ca91458658a145fc1a624c0a6da04b0a84cc37395f51d7041842e8e9d009b3f4",
+      "scripts/v4_pose_static_dev_worker_20261126.py": "bb2133b00dbbb1e9466aa8779e598a7ef298eb82899ada9d61bcdd16bf18d051",
+      "scripts/v4_static_pose_append_generation_20261126.py": "500ac549e86e312d56f60685c91fdfe44704fe4eb0dbcc07ba058bc196c18242",
+      "scripts/v4_static_pose_append_scoring_20261126.py": "e97bf901d58c9a6d239dccdccb37c97af953e33d061752a3f49807766842cc79",
+      "scripts/v4_static_pose_append_worker_20261126.py": "6b31a9831c5768da11dbbe3176a2211547d1e83191bbdb54aee18aef27f74859",
+      "scripts/v4_static_pose_dev_generation_20261126.py": "603a64f349f443ae6aee3f593ad1a9c41f3b1b15012c39a0405d5d6586cdc52d",
+      "scripts/v4_static_pose_factorial_worker_20261126.py": "04201171d948eec75fc436889b1a68068be45997c5f0ee0fcac260c860c23937"
+    }
+  },
+  "formal_results_modified": false,
+  "known_exclusion_families": 268,
+  "planned_terminal_rows": 96,
+  "protocol_sha256": "beaedf7a4be1948531a9523b9b07f515d3a61986fc70734009df6c2085f2b917",
+  "screen_name": "shuangxing_v4_static_pose_append_20261126"
+}

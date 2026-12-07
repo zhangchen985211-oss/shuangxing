@@ -1,0 +1,134 @@
+{
+  "contracts": {
+    "budget_cutoff": {
+      "case": "budget_cutoff",
+      "cell_budget": 6,
+      "cell_schedule": "active cells by decreasing depth then cell ID",
+      "coverage_schedule": "refine R07; sphere child 3; rotation child 1 for depths <6 then child 0",
+      "epsilon_rad": 0.02,
+      "input_sha256": "79e4498e6d10417de3d62c87716925091b99aac9790de27c631102dffbbe5f2b",
+      "method": "f16-artificial-product-pose-search-v1",
+      "mode": "first_epoch",
+      "pose_budget": 8,
+      "pose_schedule": "centers by increasing depth then cell ID",
+      "schema": "f16-artificial-search-v1",
+      "sources": {
+        "baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+        "baselines/f16_coverage.py": "72c505ab822483d771a7426fcf7c854ddd41a04c51018a2b660bff07221be22f",
+        "baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+        "baselines/f16_search.py": "613d6d745b5d4d43298c3a554cade6b7e18790d4b7cc0321c3995e5d3387f3a6",
+        "evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+        "evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+        "evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+        "evaluation/f16_coverage_replay.py": "cc81ca21c8745e5dcde7f16bd2c7e7dc169428cf5adba4e2558b45596a932aa4",
+        "evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+        "evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+        "f16_coverage_contract.py": "021d2f4757aa94929da9417ce04b1dc25cb3d1f9465666882a0250b01ba07fda",
+        "f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+        "schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+        "utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+        "verify/f16_coverage_session.py": "bb38ced98d11645e0f4bbfb5fe3c683faa2b9036ed617b953488ad100fba79cb",
+        "verify/f16_search_session.py": "dc876880041bb410b31f6a42b5caa9e05e464b3d50920f623ada7687091e66e7"
+      },
+      "split_budget": 24
+    },
+    "exclusive_full": {
+      "case": "exclusive_full",
+      "cell_budget": 8,
+      "cell_schedule": "active cells by decreasing depth then cell ID",
+      "coverage_schedule": "refine R07; sphere child 3; rotation child 1 for depths <6 then child 0",
+      "epsilon_rad": 0.02,
+      "input_sha256": "25c916b869ff2aae7663b8e66fac71cdf36d0342177c683d48687143c3849b78",
+      "method": "f16-artificial-product-pose-search-v1",
+      "mode": "all_epochs",
+      "pose_budget": 8,
+      "pose_schedule": "centers by increasing depth then cell ID",
+      "schema": "f16-artificial-search-v1",
+      "sources": {
+        "baselines/f16.py": "6e2c97d8acec81fcc267b5bcbae4afd6f1183f82046dd1c328828a8598c56d17",
+        "baselines/f16_coverage.py": "72c505ab822483d771a7426fcf7c854ddd41a04c51018a2b660bff07221be22f",
+        "baselines/f16_local.py": "642ff5c9bc39c27f35c40afa91a5ee183dd4ee46ec2fe0d206014a313689907f",
+        "baselines/f16_search.py": "613d6d745b5d4d43298c3a554cade6b7e18790d4b7cc0321c3995e5d3387f3a6",
+        "evaluation/assignment_verifier.py": "29a1dd1792c2e7d7b68276b07a9020a31f38c537e6c4187a4b7244c63bfab6a6",
+        "evaluation/exact_bound_replay.py": "402bfde1efce5ed349b2093dd7c3d57dd56afce70c85a1444f6657950a53e29a",
+        "evaluation/f16_cell_replay.py": "dd6c49e49646d57d23c1541f17d6e94b23d4e65d53a37013296825e40bc0ac83",
+        "evaluation/f16_coverage_replay.py": "cc81ca21c8745e5dcde7f16bd2c7e7dc169428cf5adba4e2558b45596a932aa4",
+        "evaluation/f16_local_replay.py": "c95d23f12f4106103807b289dc4f0c82cf5b8757b33740b9fce292d18c549973",
+        "evaluation/f16_search_replay.py": "22a087713c08fe93c2963b6911c0739e0689ff57a660634651b605130b75a818",
+        "f16_coverage_contract.py": "021d2f4757aa94929da9417ce04b1dc25cb3d1f9465666882a0250b01ba07fda",
+        "f16_search_contract.py": "41d88a9675fa6f7081612afd122583e4779d030462c792b57266dee8893322e8",
+        "schema.py": "c2152a1492416d70f82042712311bf716ac1a4f4d93694277164c965e3d4fd8c",
+        "utils.py": "b9394e9c78ce578b56347bf3a2238a4dbb8012595494cc5419d3f347eacf1208",
+        "verify/f16_coverage_session.py": "bb38ced98d11645e0f4bbfb5fe3c683faa2b9036ed617b953488ad100fba79cb",
+        "verify/f16_search_session.py": "dc876880041bb410b31f6a42b5caa9e05e464b3d50920f623ada7687091e66e7"
+      },
+      "split_budget": 0
+    }
+  },
+  "files": {
+    "configs/f16_artificial_search.json": "2546940dd107b697a054e69963998da0943aa56666fd791cecd8776b321c879b",
+    "dualstar_assoc/dualstar/verify/f16_search_checkpoint.py": "0d845714844a8e8a7fabda9c46789dcdfe79311dbd4502dbde0c02045bd784ab",
+    "dualstar_assoc/tests/test_f16_search_checkpoint.py": "67b21e07c4151ef947fd44579c2153dd1ea7c2ca39e79952a1e5c41f30aac4f7",
+    "reports/f16_search_validation_20261119.json": "1a37b53eccea5cec1afbf8dc88b83c4d58c6cc7618643e278596390da6d934c3",
+    "scripts/audit_f16_resource.py": "91fa8bcb106d9f432249f6f75287f4f953781c531a35bad36917adf6c0ee4aaf",
+    "scripts/f16_resource_worker.py": "43d5b862a1e9d2e0feaa5a07e665edf88d4feb059f02342b4f044c0c4e4c1e76"
+  },
+  "matrix": {
+    "continuous_bounded": {
+      "case": "budget_cutoff",
+      "ordinal": null,
+      "stage": null,
+      "wall_seconds": 60
+    },
+    "continuous_exclusive": {
+      "case": "exclusive_full",
+      "ordinal": null,
+      "stage": null,
+      "wall_seconds": 60
+    },
+    "interrupt_after_receipt": {
+      "case": "exclusive_full",
+      "ordinal": 12,
+      "stage": "after_receipt",
+      "wall_seconds": 60
+    },
+    "interrupt_before_receipt": {
+      "case": "exclusive_full",
+      "ordinal": 16,
+      "stage": "before_receipt",
+      "wall_seconds": 60
+    },
+    "resume_with_exclusions": {
+      "case": "budget_cutoff",
+      "ordinal": 37,
+      "stage": "after_receipt",
+      "wall_seconds": 60
+    },
+    "wall_cutoff": {
+      "case": "exclusive_full",
+      "ordinal": 15,
+      "stage": "after_receipt_stall",
+      "wall_seconds": 60
+    }
+  },
+  "reference_artifacts": {
+    "budget_cutoff": "530affe0664227c2f497ead3a2f2f1bf5d40715b11c2f9d7e3d64db19614b9ca",
+    "exclusive_full": "955922c24ace04e8e1db8c0b5d926bca727a35f279b9e26fce5df8558f9afb1a"
+  },
+  "registered_at": "2026-11-19T13:47:24.701540+08:00",
+  "resources": {
+    "cutoff_exit_observation_tolerance_ns": 250000000,
+    "kernel": "cgroup_v2",
+    "memory_max_bytes": 2147483648,
+    "probes": {
+      "memory_bytes": 50331648,
+      "wall_seconds": 5
+    },
+    "swap_max_bytes": 0,
+    "tasks_max": 1
+  },
+  "resume_policy": "same boot and monotonic deadline; committed operation counts and preceding receipt digest",
+  "run_id": "20261119_f16_resource_v1",
+  "scope": "public artificial integer rays only",
+  "status": "artificial_only"
+}

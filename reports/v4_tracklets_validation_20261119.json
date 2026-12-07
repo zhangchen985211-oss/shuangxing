@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-19",
+  "run_id": "20261119_v4_tracklets_v1",
+  "status": "TRAIN_ONLY_RAW_TRACKLET_ADAPTATION_VALIDATED_SOLVER_BLOCKED",
+  "usage_status": "development",
+  "parent_tracking_run_id": "20261119_v4_f0_tracking_v1",
+  "batch_protocol": "v4-f0-raw-tracklets-v1",
+  "sequence_denominator": 12,
+  "new_adapter_worker_invocations": 12,
+  "completed_adapter_workers": 12,
+  "primary_duration_s": 32,
+  "epochs": [2, 3],
+  "thresholds": [4, 5, 6],
+  "total_window_views": 72,
+  "window_views_are_not_independent_sequences": true,
+  "results_per_threshold_and_k": {
+    "batches_constructed": 12,
+    "structural_reject": 5,
+    "blocked_by_quality_policy_after_structure": 7,
+    "solver_ready": 0,
+    "input_invalid": 0,
+    "worker_failed": 0
+  },
+  "nonexclusive_structural_reasons_per_threshold_and_k": {
+    "MISSING_OBSERVATION": 3,
+    "N_UNSUPPORTED": 2,
+    "TRACK_COUNT_MISMATCH": 5
+  },
+  "nonexclusive_quality_reasons_per_threshold_and_k_including_structural_rejects": {
+    "SIGMA_POLICY_MISMATCH": 12,
+    "V4_QUALITY_POLICY_UNSET": 12
+  },
+  "valid_observation_cells_per_threshold": {"K2": 322, "K3": 484},
+  "all_view_observation_cells": 2418,
+  "deduplicated_original_observations_by_sequence_camera_frame_peak": 484,
+  "quarantined_windows": 0,
+  "measurement_policy": {
+    "provenance": "frozen_frame_peak_references_and_original_exposure_midpoint_times",
+    "missing_measurements": "masked_with_null_values_in_export",
+    "covariance": "unmodified_pixel_and_f0_tangent_provenance_rotated_to_geometry_tangent_basis",
+    "sigma": "per_observation_sqrt_largest_tangent_covariance_eigenvalue_uninflated_diagnostic_only",
+    "scene_sigma_assigned": false,
+    "covariance_inflation_selected": false,
+    "motion_threshold_selected": false
+  },
+  "unthresholded_diagnostic_over_the_seven_structural_passes_at_threshold_4": {
+    "definition": "median_max_track_angle_over_largest_raw_principal_sigma_in_window_not_the_solver_quality_gate",
+    "K2_range_rounded": [18.949, 126.236],
+    "K3_range_rounded": [18.949, 122.348]
+  },
+  "worker_wall_seconds_range_rounded": [0.314, 0.316],
+  "worker_wall_scope": "bwrap_launch_to_exit_excludes_host_replay_and_all_upstream_or_downstream_stages",
+  "diagnostic_timeout_seconds": 30,
+  "max_parallel_workers": 4,
+  "isolation": "bwrap_verified_per_sequence_camera_and_tracking_file_mounts_read_only_namespaces_distinct",
+  "read_only_replay": {
+    "sequences_verified": 12,
+    "adapter_recomputed_from_frozen_tracking_and_public_camera": true,
+    "registration_and_run_tree_sha256_unchanged": "d16f561ecd662b425a80a23a36856d2a4683cfc51c969d03e810f691ca744d0c"
+  },
+  "tests": {
+    "focused_passed_before_registration": 18,
+    "focused_elapsed_s": 0.62,
+    "full_passed": 887,
+    "full_elapsed_s": 60.36
+  },
+  "scope": {
+    "tracklet_batch": true,
+    "image_reads": false,
+    "detector_rerun": false,
+    "tracking_rerun": false,
+    "solver_calls": 0,
+    "cross_camera_association": false,
+    "threshold_selection": false,
+    "truth_scoring": false,
+    "validation_test_images": false,
+    "calibration": false,
+    "formal_test": false,
+    "new_v3_dev_solves": 0
+  },
+  "artifact_sha256": {
+    "reports/20261119_v4_tracklets_v1_registration.json": "fc7e33bc064a7cf63081d86b098d8ec949600554a3a8cc51443a07ea345253b8",
+    "reports/reproducibility/20261119_v4_tracklets_v1_source.tar.gz": "45584cfea43d4e2638d80f6f7e788b9f71be1b64a8a64c2a270aa67899d108a7",
+    "runs/20261119_v4_tracklets_v1/launch.json": "64a631256bb596da959f6a651bee07d22f066c46d94faea799061ba1c1d7c0f5",
+    "runs/20261119_v4_tracklets_v1/audit.json": "c0d5b87bc9ea56dd303bdd84ad17bde34a4e23f7dd4445a82fa712d7e088fc0f",
+    "runs/20261119_v4_tracklets_v1/quarantine.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/logs/20261119_v4_tracklets_focused_tests.log": "7eb1170525a0fed0e7fc4d3d58456d3ea41f52bc959226f3d1c599ed8b486464",
+    "runs/logs/20261119_v4_tracklets_prepare.log": "6f46a5714a545c7d222185ebba87eded843b90efbdcbfa3a0a7e6955fa575a4f",
+    "runs/logs/20261119_v4_tracklets_run.log": "259d7415310c09c5a96a1bcfe7339f50bea43b7b1beda0c48bc08a8c419c5b00",
+    "runs/logs/20261119_v4_tracklets_verify.log": "6e2b3ff5611ea9406254c9da898f14155f98abde090986c3380212c55ba3aa90",
+    "runs/logs/20261119_v4_tracklets_full_tests.log": "89aac5d9219ebb16b863f26ae3f19fca5844d20355602be7bcbb047c98ab0f78"
+  }
+}

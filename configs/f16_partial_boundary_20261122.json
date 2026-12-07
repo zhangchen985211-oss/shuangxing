@@ -1,0 +1,20 @@
+{
+  "schema": "f16-artificial-partial-boundary-v1",
+  "problems": {
+    "partial_shifted": {
+      "epsilon_rad": 0.02,
+      "bearing_a": [
+        [[2, 1, 4], [-3, 4, 2], [5, -2, 3]],
+        [[-4, 2, 5], [3, -5, 1], [2, 4, -3]]
+      ],
+      "bearing_b": [
+        [[3, 0, 5], [-2, 3, 3], [6, -3, 4], [4, 5, -2], [-3, 2, -4]],
+        [[-3, 1, 6], [4, -6, 2], [3, 3, -2], [5, -2, -4], [-4, -3, 2]]
+      ]
+    }
+  },
+  "trials": [
+    {"name": "partial_shifted_full_cover", "problem": "partial_shifted", "mode": "all_epochs", "rotations": 0, "probes": 8, "sphere_splits": 0, "rotation_depth": 0},
+    {"name": "partial_shifted_cutoff", "problem": "partial_shifted", "mode": "all_epochs", "rotations": 0, "probes": 2, "sphere_splits": 0, "rotation_depth": 0}
+  ]
+}

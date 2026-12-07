@@ -1,0 +1,7 @@
+{
+  "sequence": "S0274",
+  "view_rule": "clip((raw_DN-100)*0.5,0,255)",
+  "gif_frame_duration_ms": 150,
+  "gif_policy": "same array indices displayed; timestamps may differ; NOT a real-time player",
+  "raw": "unchanged uint16; original algorithm arrays remain in dataset"
+}

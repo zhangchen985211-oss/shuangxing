@@ -1,0 +1,418 @@
+{
+  "audit_scripts_sha256": {
+    "scripts/audit_v3_source_receipt.py": "8c5ec5b5ab6b9cf2553647d7f177a9dad4133d241cea8013543ce4601cb7a81d",
+    "scripts/audit_v4_subset16_validation_queue_qualification_20261205.py": "5749b00d19abaadca5268c9644f75aa2a9381d965f90e264af436084b85597d2",
+    "scripts/audit_v4_subset16_validation_queue_qualification_revision_2_20261205.py": "77b2c24f479fc6b96ed040b5baa58b286664053a9c9036eb8ecbae3c964b9c08"
+  },
+  "candidate_queue": {
+    "M128_roster_overlap_with_q_gate": 32,
+    "batch_id": "v4_ua_uac_adaptive_replication_v1",
+    "candidate_matches_subset16_method_contract": false,
+    "execution_ready": false,
+    "full_source_catalog_coverage": false,
+    "may_open_truth": false,
+    "may_score": false,
+    "method_contract_note": "The frozen subset16 run is an M128 proposal-pool/incumbent-union experiment; this queued study registers UA/UAC arms and does not contain that M128 candidate pool.",
+    "presampling_ready": false,
+    "q_gate_truth_archives_opened": 126,
+    "registered_arms": {
+      "UA": {
+        "continuation_enabled": false,
+        "five_point_subsets": 1,
+        "method": "g0-v4-uf-affine-width32-local-refit-v1"
+      },
+      "UAC": {
+        "candidate_pool": "affine_shortlist_then_uniform_refit_v1",
+        "continuation_enabled": true,
+        "five_point_subsets": 1,
+        "method": "g0-v4-affine-adaptive-continuation-v4"
+      }
+    },
+    "release_authorized": false,
+    "roster_count": 32,
+    "truth_opened": false,
+    "unknown_history_excluded": false,
+    "unrecorded_history_by_preflight": {
+      "catalog_preflight.json": "unknown",
+      "cu_catalog_preflight.json": "unknown",
+      "expanded_catalog_preflight.json": "unknown"
+    }
+  },
+  "date": "2026-12-05",
+  "decision": "NO_GO_V3_SOURCE_CHAIN_NOT_RECOVERED_AND_QUEUE_PROTOCOL_MISMATCH",
+  "eligible_for_independent_subset16_confirmation": false,
+  "excluded_from_source_scan": [
+    "data",
+    "scene",
+    "solver_input",
+    "secret_truth",
+    "evaluation_only",
+    "__pycache__",
+    ".git"
+  ],
+  "files_read_sha256": {
+    "data/.v4_1_sealed/20261120_v4_1_sealed_v1/bundle/private/lineage.json": "cd243a971443bb8fdcee530ebe96584e9f3b2643dfff5be362cd93800a95c44f",
+    "data/.v4_1_sealed/20261120_v4_1_sealed_v1/snapshot/metadata/full_dev_receipt.json": "a3db66f1e11117148ef395061cb1109264a531c8e6e0a4bd7671e1c0c4370925",
+    "data/v4_fresh_dev/20261123_v4_fresh_dev_v1/private/lineage.json": "774a8e2f66fa23e2ef35593fdc1fb407725103ab12dc6cb453ce6589d9fdc98a",
+    "data/v4_fresh_dev/20261124_v4_fresh_dev_cl_v1/private/lineage.json": "9f72783d8602f452c502b6cdccb00c7139885981621e770d0614bb46b50eeb2b",
+    "data/v4_fresh_dev/20261124_v4_fresh_dev_cu_v1/private/lineage.json": "9b95e394abfd1e4be73c6c6428d845dfc60c3ba474cd16bc782c60222151e983",
+    "data/v4_fresh_dev/20261126_v4_fullwindow_refit_v1/private/lineage.json": "21afc9ea939f803dd49ed3ce181337593f0fba340a839ae2f0c61c58d947294a",
+    "data/v4_fresh_dev/20261126_v4_static_pose_append_v1/private/lineage.json": "a305b2aea5fc179ae4cd5cea0cd3bcf12817dcb45277e5db24dd734d90d54ab6",
+    "data/v4_fresh_dev/20261126_v4_static_pose_dev_v1/private/lineage.json": "9b071a023eda0c3188d35913f1c2de531bfd03adb842785660458a7034401c35",
+    "data/v4_fresh_dev/20261126_v4_static_pose_expand_v1/private/lineage.json": "091a316ac447ed68a337be9c82caa93e4e4bb27772f9c64573d2d9036d57eb4f",
+    "data/v4_fresh_dev/20261126_v4_static_pose_factorial_v1/private/lineage.json": "bec377f0abc004b3117a1163967fa4d8c5d83167fb6a15eb13ba17358bee5a4b",
+    "data/v4_fresh_dev/20261126_v4_uf_stratified_v1/private/lineage.json": "28c82a20adce8f1c0e6a74a61d41024fa4218f1f68f65a346cb47f04b8296d6b",
+    "data/v4_fresh_dev/v4_affine_replication_v1/private/lineage.json": "7e07f726af6740ceae50796766dbbde7837f171f66f62234b8ddbf109cd8c04b",
+    "data/v4_fresh_dev/v4_affine_trial_v1/private/lineage.json": "bec9e25d4619723d3205f8ad7aa4f50b85740332309c9cffa6ea37b467dc753c",
+    "data/v4_fresh_dev/v4_c_ua_gap_validation_v1/private/lineage.json": "e8fd5743f224a2367ea12d49becd9df86a1a1a044ab706930b8c6b13fbeceafa",
+    "data/v4_fresh_dev/v4_c_ua_independent_replication_v4/private/lineage.json": "5c65a4734b6ba5e1f2c4e53b89a5abe3cd348d63c8d04b0050ef01ff7fe2bea5",
+    "data/v4_fresh_dev/v4_c_ua_pair_v1/private/lineage.json": "5f2c1c8b2398f2334180f9036793c516150248f4f53c813a763c972cc26b0e81",
+    "data/v4_fresh_dev/v4_ua_bridge_pair_v1/private/lineage.json": "f4007f453ab5a710ef76314167d49c428a8a0fede205ddd25d1b7fd12fdc79c0",
+    "data/v4_fresh_dev/v4_ua_uac_adaptive_replication_v1/private/lineage.json": "569815d390c98035b3600609bc787e5417c718981fdfb04e33a5d1e045a0b3b0",
+    "data/v4_fresh_dev/v4_ua_uac_uaf_fallback_replication_v1_1/private/lineage.json": "9846705238aa24bc1d1b2be7af8c5b292aa4d3fe9b7cd691ca8a772e5dcdf853",
+    "data/v4_fresh_dev/v4_white_acceleration_validation_v2/private/lineage.json": "09052f046f3ce61bde4a6746be3da579a1bafc69d86fcf1b354c3a912b284447",
+    "reports/v3_source_receipt_audit_20261121.json": "ab90afbe88a49d5b702276a76c081853ab74df7113f77b38963214b77674665e",
+    "runs/20261123_v4_fresh_dev_v1/generation_receipt.json": "1bbfcdf0106fb6b0998f2bac27ab377a57677dc1df398e305aaa0df5e37ce63c",
+    "runs/20261123_v4_fresh_dev_v1/registration.json": "30b690ff4f64729b6115cd95abf30457e21500a2730b3f0b7adc6fd361abde79",
+    "runs/20261124_v4_fresh_dev_cl_v1/generation_receipt.json": "6e5b4e73f4b30da174f21420418e5ada73d5ebfd1533982cf38995468e20557c",
+    "runs/20261124_v4_fresh_dev_cl_v1/registration.json": "e30730f767543971cba40a6739338cecc516d5c31629bd970474860fef880e07",
+    "runs/20261124_v4_fresh_dev_cu_v1/generation_receipt.json": "dc7eafe51fc9f01bed39498b2123eb32f1e1a3847b713b3e7b4d8e385d8eea73",
+    "runs/20261124_v4_fresh_dev_cu_v1/registration.json": "c4dd49b675ec79d3b398ef7032c63b2041c90062bafe0ef4ba3166ecaefda416",
+    "runs/20261126_v4_fullwindow_refit_v1/generation_receipt.json": "01e7a37eb60d4a6124ca56f74e3be1a4e205e1307efb3b650a1186d1f1976465",
+    "runs/20261126_v4_fullwindow_refit_v1/generation_registration.json": "b01573be4649eb21ea9ac01220cb15e45a4de4add43ecfabe2d32fa5b64f6b3c",
+    "runs/20261126_v4_static_pose_append_v1/generation_receipt.json": "468a9776979bbd64db4bcf05a621f90405b124b40d5ec8f4288eaa419f67cf20",
+    "runs/20261126_v4_static_pose_append_v1/generation_registration.json": "2de0acedd471e61902046fea9dfc79ee14ae9bf587ae84462983e3319a3ccfad",
+    "runs/20261126_v4_static_pose_dev_v1/generation_receipt.json": "8e13a62433c88ca90ae40097f6f8ae8c77532ff1cf1ff5f83f0b7ffdec44a0d6",
+    "runs/20261126_v4_static_pose_dev_v1/generation_registration.json": "9551365c1d1dbf42785cee1d7591050edce56e028bb9ab65d126fe01723651c7",
+    "runs/20261126_v4_static_pose_expand_v1/generation_receipt.json": "8e59660a62f1f752365d5f563bd62820bf16b60ec268a007d55b31c7622ec630",
+    "runs/20261126_v4_static_pose_expand_v1/generation_registration.json": "4c5923b4d8700f494891cdf66315d27730f29e8c87f1584e280ba9dba38dbf9c",
+    "runs/20261126_v4_static_pose_factorial_v1/generation_receipt.json": "1401738f46bd3b105764b1a2c11ca7b479817331cbcb3d3a1ff3114d3a313609",
+    "runs/20261126_v4_static_pose_factorial_v1/generation_registration.json": "03adf9cedd2f07a98c5f251ddbc7501ac9ebf5490bb7098c63be81b4d9c83b15",
+    "runs/20261126_v4_uf_stratified_v1/generation_receipt.json": "5133fa3b8683f0d3b36cd13362ad8475af540f8c0b3b26816388121eda3fb9c2",
+    "runs/20261126_v4_uf_stratified_v1/generation_registration.json": "de9fed50a30449a64a677459d6d52a6579dc4fc966b8836a0c973a67f1cb607f",
+    "runs/20261130_v4_c_ua_gap_validation_v1/generation_receipt.json": "a88a58c7d0811b60f2ec6ce23322ad1408c85f86ae46942b589cbe631d91114f",
+    "runs/20261130_v4_c_ua_gap_validation_v1/generation_registration.json": "104e7e3b2708d5d7c39480c7aa37669eb3868913e1ff44794c3585f249a604b7",
+    "runs/20261130_v4_c_ua_gap_validation_v1/registration.json": "deb506e077af103b1f09a1ea76910e5d66963677e614425ca3e6dde7bfdfb925",
+    "runs/20261201_v4_c_ua_independent_replication_v4/generation_receipt.json": "f2702fbbfc8cbdb989508ee6324293f200bc858afe3b77796507e0eb78ee2a88",
+    "runs/20261201_v4_c_ua_independent_replication_v4/generation_registration.json": "7d3b6d55a4e512b3e2f096d3178b5c24c736377fb3466664478b63275ed46924",
+    "runs/20261201_v4_c_ua_independent_replication_v4/registration.json": "b3eeb7f6f9beb357446cf034aecc8a1305dedd4db0c7efa14642bfed20958bac",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_receipt.json": "9b96496ec1eafdecfbd2c1b0b52bbb34846c8fceff0050cdd0eae804d9770d37",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_registration.json": "f7647079273cb29bc237520655d53c3ab9bf89bfd38ed1cb69683514a1122241",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_snapshot/catalog_preflight.json": "aad93d4d3a0614e8a7348269817faf81ac0353fae3625d85b225d10db36422a0",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_snapshot/cu_catalog_preflight.json": "f5922be54119c644b1329788b7dda06e75a3fde278d4b7fc94b54585ed29c9be",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_snapshot/expanded_catalog_preflight.json": "72e4043219f4377621643fd93676bef630f4e86e1af619e241e81b7bc0934fd4",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/post_generation_verification.json": "379ad2b89f294529d192fa56a82eea88ff9efbb7a94b99ae59edad6f5c4e93b6",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/prediction_registration.json": "d7bba1a68ef02b04486d9c2f528dd4b174474656f275f5f9eae5e6a54767471d",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/predictions/predictions_frozen.json": "be668130835f6e47a85bc76e612744e653aa647cc91b03707aaeaec1ae962bc6",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/presampling_registration.json": "c2a4a3e6de3abd4b5e6bf1041ca04d18837c9499ef9d05264b9c7f4b78a3f78c",
+    "runs/20261202_v4_ua_uac_adaptive_replication_v1/registration.json": "2212d9af1819e4768f8130917757b4f3e2bbae6fa0910ee4378f193fe567ea29",
+    "runs/20261202_v4_ua_uac_uaf_fallback_replication_v1_1/generation_receipt.json": "b37f7b60665dc785de16a07eff6a4beb66d914e1338756c561793b47b8f32d99",
+    "runs/20261202_v4_ua_uac_uaf_fallback_replication_v1_1/generation_registration.json": "f496bf8def2a9c2a4d6aa667252299ab06e416bef2b4f5927919419868e2bd2a",
+    "runs/20261202_v4_ua_uac_uaf_fallback_replication_v1_1/registration.json": "aa2047896fb5a3d9228011eca9c5ae60f458d76bccc94b4111c565f250a0006d",
+    "runs/20261203_v4_white_acceleration_validation_v2/generation_receipt.json": "f227ef0255f498405cefe6722443c7ad09088150dc6744c8bbda1c70e016d32f",
+    "runs/20261203_v4_white_acceleration_validation_v2/generation_registration.json": "91471cffa11dee5a3dada85466de98992c7231f1e597b785828e6462df5565d5",
+    "runs/20261203_v4_white_acceleration_validation_v2/registration.json": "0a415bf67ab804b129a581e1e52b1306daffc3b62b3b6d2938ed5f853516c22e",
+    "runs/20261204_v4_m_proposal128_retrospective_v1/predictions_frozen.json": "92b9a8f0613d0de860e351d9f8626df158a0197cc65c1f2cb50034fba0ab429a",
+    "runs/20261204_v4_project_subset_q_gate_validation_v1/evaluation_lock.json": "1f1d4eebd18772b3e2d3ff1fa6f4dec15a85b0c242b3549fbb334ee4042e3296",
+    "runs/20261204_v4_project_subset_q_gate_validation_v1/registration.json": "d17dedbbb4a656837886ae07abe0aa72d7c13ce6caddc308158c9dbe1bc47520",
+    "runs/v4_affine_replication_v1/generation_receipt.json": "0c5c349e8377286bf259bc8aa33b21d0b5b868a0d12361126e00fd6b34a5711f",
+    "runs/v4_affine_replication_v1/generation_registration.json": "597e230b290ca543819a9ab6ba9c0ba06cfca91c983a79ce35bfec8b02c6bcf5",
+    "runs/v4_affine_trial_v1/generation_receipt.json": "298f34a21e607b77a556fd86a4c56b01f03d8e9850d077c867e6bccd77e20f5b",
+    "runs/v4_affine_trial_v1/generation_registration.json": "902decc428c14e5679bdf1fefa4b5b51e7ec958bb9615a79d6b6abbca43a51ff",
+    "runs/v4_c_ua_pair_v1/generation_receipt.json": "1be771b20a3bba66a246b2012ebd2cb3dc70c04fa6333ac98ff7532be1267e43",
+    "runs/v4_c_ua_pair_v1/generation_registration.json": "acaa2f6cb551f477abeb4589335d90d9e53f51c930a490f56866830af94416fb",
+    "runs/v4_ua_bridge_pair_v1_guarded_v2/generation_receipt.json": "3c99a5cc3dc8435191c7827a64fa0b0fe3e4b736fece988cdc08613648d487af",
+    "runs/v4_ua_bridge_pair_v1_guarded_v2/generation_registration.json": "2bad825edbb1df1766503ef9df170a564fd696d639482386294c1ff4c7a7d925"
+  },
+  "kind": "v4_subset16_validation_queue_source_qualification_audit_revision_2_v1",
+  "next_actions_possible_inside_workspace": [
+    "Preserve this source qualification failure as an explicit study limitation.",
+    "If a non-independent exploratory comparison is desired, create a separate registration that discloses unknown upstream history and adapts proposal128 candidate generation to the UA/UAC batch without using its labels.",
+    "If no such exploratory run is desired, wait for a new dataset with auditable complete lineage before any independent-confirmation claim."
+  ],
+  "private_lineage_metadata_read": true,
+  "raw_truth_archive_opened": false,
+  "read_scope": "all-project source basename/hash scan with payload-directory exclusions; V3 history metadata; generation receipt, registration, public-roster and access-state metadata",
+  "recorded_v4_lineage_catalog": {
+    "batches": [
+      {
+        "batch_id": "20261123_v4_fresh_dev_v1",
+        "known_before": 112,
+        "lineage_sha256": "774a8e2f66fa23e2ef35593fdc1fb407725103ab12dc6cb453ce6589d9fdc98a",
+        "new_families": 12,
+        "receipt_sha256": "1bbfcdf0106fb6b0998f2bac27ab377a57677dc1df398e305aaa0df5e37ce63c",
+        "registration_binding": "runs/20261123_v4_fresh_dev_v1/registration.json",
+        "run": "20261123_v4_fresh_dev_v1"
+      },
+      {
+        "batch_id": "20261124_v4_fresh_dev_cl_v1",
+        "known_before": 124,
+        "lineage_sha256": "9f72783d8602f452c502b6cdccb00c7139885981621e770d0614bb46b50eeb2b",
+        "new_families": 32,
+        "receipt_sha256": "6e5b4e73f4b30da174f21420418e5ada73d5ebfd1533982cf38995468e20557c",
+        "registration_binding": "runs/20261124_v4_fresh_dev_cl_v1/registration.json",
+        "run": "20261124_v4_fresh_dev_cl_v1"
+      },
+      {
+        "batch_id": "20261124_v4_fresh_dev_cu_v1",
+        "known_before": 156,
+        "lineage_sha256": "9b95e394abfd1e4be73c6c6428d845dfc60c3ba474cd16bc782c60222151e983",
+        "new_families": 32,
+        "receipt_sha256": "dc7eafe51fc9f01bed39498b2123eb32f1e1a3847b713b3e7b4d8e385d8eea73",
+        "registration_binding": "runs/20261124_v4_fresh_dev_cu_v1/registration.json",
+        "run": "20261124_v4_fresh_dev_cu_v1"
+      },
+      {
+        "batch_id": "20261126_v4_static_pose_dev_v1",
+        "known_before": 188,
+        "lineage_sha256": "9b071a023eda0c3188d35913f1c2de531bfd03adb842785660458a7034401c35",
+        "new_families": 16,
+        "receipt_sha256": "8e13a62433c88ca90ae40097f6f8ae8c77532ff1cf1ff5f83f0b7ffdec44a0d6",
+        "registration_binding": "runs/20261126_v4_static_pose_dev_v1/generation_registration.json",
+        "run": "20261126_v4_static_pose_dev_v1"
+      },
+      {
+        "batch_id": "20261126_v4_static_pose_expand_v1",
+        "known_before": 204,
+        "lineage_sha256": "091a316ac447ed68a337be9c82caa93e4e4bb27772f9c64573d2d9036d57eb4f",
+        "new_families": 32,
+        "receipt_sha256": "8e59660a62f1f752365d5f563bd62820bf16b60ec268a007d55b31c7622ec630",
+        "registration_binding": "runs/20261126_v4_static_pose_expand_v1/generation_registration.json",
+        "run": "20261126_v4_static_pose_expand_v1"
+      },
+      {
+        "batch_id": "20261126_v4_static_pose_factorial_v1",
+        "known_before": 236,
+        "lineage_sha256": "bec377f0abc004b3117a1163967fa4d8c5d83167fb6a15eb13ba17358bee5a4b",
+        "new_families": 32,
+        "receipt_sha256": "1401738f46bd3b105764b1a2c11ca7b479817331cbcb3d3a1ff3114d3a313609",
+        "registration_binding": "runs/20261126_v4_static_pose_factorial_v1/generation_registration.json",
+        "run": "20261126_v4_static_pose_factorial_v1"
+      },
+      {
+        "batch_id": "20261126_v4_static_pose_append_v1",
+        "known_before": 268,
+        "lineage_sha256": "a305b2aea5fc179ae4cd5cea0cd3bcf12817dcb45277e5db24dd734d90d54ab6",
+        "new_families": 32,
+        "receipt_sha256": "468a9776979bbd64db4bcf05a621f90405b124b40d5ec8f4288eaa419f67cf20",
+        "registration_binding": "runs/20261126_v4_static_pose_append_v1/generation_registration.json",
+        "run": "20261126_v4_static_pose_append_v1"
+      },
+      {
+        "batch_id": "20261126_v4_fullwindow_refit_v1",
+        "known_before": 300,
+        "lineage_sha256": "21afc9ea939f803dd49ed3ce181337593f0fba340a839ae2f0c61c58d947294a",
+        "new_families": 32,
+        "receipt_sha256": "01e7a37eb60d4a6124ca56f74e3be1a4e205e1307efb3b650a1186d1f1976465",
+        "registration_binding": "runs/20261126_v4_fullwindow_refit_v1/generation_registration.json",
+        "run": "20261126_v4_fullwindow_refit_v1"
+      },
+      {
+        "batch_id": "20261126_v4_uf_stratified_v1",
+        "known_before": 332,
+        "lineage_sha256": "28c82a20adce8f1c0e6a74a61d41024fa4218f1f68f65a346cb47f04b8296d6b",
+        "new_families": 48,
+        "receipt_sha256": "5133fa3b8683f0d3b36cd13362ad8475af540f8c0b3b26816388121eda3fb9c2",
+        "registration_binding": "runs/20261126_v4_uf_stratified_v1/generation_registration.json",
+        "run": "20261126_v4_uf_stratified_v1"
+      },
+      {
+        "batch_id": "v4_affine_trial_v1",
+        "known_before": 380,
+        "lineage_sha256": "bec9e25d4619723d3205f8ad7aa4f50b85740332309c9cffa6ea37b467dc753c",
+        "new_families": 16,
+        "receipt_sha256": "298f34a21e607b77a556fd86a4c56b01f03d8e9850d077c867e6bccd77e20f5b",
+        "registration_binding": "runs/v4_affine_trial_v1/generation_registration.json",
+        "run": "v4_affine_trial_v1"
+      },
+      {
+        "batch_id": "v4_ua_bridge_pair_v1",
+        "known_before": 396,
+        "lineage_sha256": "f4007f453ab5a710ef76314167d49c428a8a0fede205ddd25d1b7fd12fdc79c0",
+        "new_families": 16,
+        "receipt_sha256": "3c99a5cc3dc8435191c7827a64fa0b0fe3e4b736fece988cdc08613648d487af",
+        "registration_binding": "runs/v4_ua_bridge_pair_v1_guarded_v2/generation_registration.json",
+        "run": "v4_ua_bridge_pair_v1_guarded_v2"
+      },
+      {
+        "batch_id": "v4_affine_replication_v1",
+        "known_before": 412,
+        "lineage_sha256": "7e07f726af6740ceae50796766dbbde7837f171f66f62234b8ddbf109cd8c04b",
+        "new_families": 32,
+        "receipt_sha256": "0c5c349e8377286bf259bc8aa33b21d0b5b868a0d12361126e00fd6b34a5711f",
+        "registration_binding": "runs/v4_affine_replication_v1/generation_registration.json",
+        "run": "v4_affine_replication_v1"
+      },
+      {
+        "batch_id": "v4_c_ua_pair_v1",
+        "known_before": 444,
+        "lineage_sha256": "5f2c1c8b2398f2334180f9036793c516150248f4f53c813a763c972cc26b0e81",
+        "new_families": 32,
+        "receipt_sha256": "1be771b20a3bba66a246b2012ebd2cb3dc70c04fa6333ac98ff7532be1267e43",
+        "registration_binding": "runs/v4_c_ua_pair_v1/generation_registration.json",
+        "run": "v4_c_ua_pair_v1"
+      },
+      {
+        "batch_id": "v4_c_ua_gap_validation_v1",
+        "known_before": 476,
+        "lineage_sha256": "e8fd5743f224a2367ea12d49becd9df86a1a1a044ab706930b8c6b13fbeceafa",
+        "new_families": 32,
+        "receipt_sha256": "a88a58c7d0811b60f2ec6ce23322ad1408c85f86ae46942b589cbe631d91114f",
+        "registration_binding": "runs/20261130_v4_c_ua_gap_validation_v1/generation_registration.json",
+        "run": "20261130_v4_c_ua_gap_validation_v1"
+      },
+      {
+        "batch_id": "v4_c_ua_independent_replication_v4",
+        "known_before": 508,
+        "lineage_sha256": "5c65a4734b6ba5e1f2c4e53b89a5abe3cd348d63c8d04b0050ef01ff7fe2bea5",
+        "new_families": 32,
+        "receipt_sha256": "f2702fbbfc8cbdb989508ee6324293f200bc858afe3b77796507e0eb78ee2a88",
+        "registration_binding": "runs/20261201_v4_c_ua_independent_replication_v4/generation_registration.json",
+        "run": "20261201_v4_c_ua_independent_replication_v4"
+      },
+      {
+        "batch_id": "v4_ua_uac_adaptive_replication_v1",
+        "known_before": 540,
+        "lineage_sha256": "569815d390c98035b3600609bc787e5417c718981fdfb04e33a5d1e045a0b3b0",
+        "new_families": 32,
+        "receipt_sha256": "9b96496ec1eafdecfbd2c1b0b52bbb34846c8fceff0050cdd0eae804d9770d37",
+        "registration_binding": "runs/20261202_v4_ua_uac_adaptive_replication_v1/generation_registration.json",
+        "run": "20261202_v4_ua_uac_adaptive_replication_v1"
+      },
+      {
+        "batch_id": "v4_ua_uac_uaf_fallback_replication_v1_1",
+        "known_before": 572,
+        "lineage_sha256": "9846705238aa24bc1d1b2be7af8c5b292aa4d3fe9b7cd691ca8a772e5dcdf853",
+        "new_families": 32,
+        "receipt_sha256": "b37f7b60665dc785de16a07eff6a4beb66d914e1338756c561793b47b8f32d99",
+        "registration_binding": "runs/20261202_v4_ua_uac_uaf_fallback_replication_v1_1/generation_registration.json",
+        "run": "20261202_v4_ua_uac_uaf_fallback_replication_v1_1"
+      },
+      {
+        "batch_id": "v4_white_acceleration_validation_v2",
+        "known_before": 604,
+        "lineage_sha256": "09052f046f3ce61bde4a6746be3da579a1bafc69d86fcf1b354c3a912b284447",
+        "new_families": 32,
+        "receipt_sha256": "f227ef0255f498405cefe6722443c7ad09088150dc6744c8bbda1c70e016d32f",
+        "registration_binding": "runs/20261203_v4_white_acceleration_validation_v2/generation_registration.json",
+        "run": "20261203_v4_white_acceleration_validation_v2"
+      }
+    ],
+    "full_source_catalog_coverage": false,
+    "interrupted_duplicate_sha256": "28c82a20adce8f1c0e6a74a61d41024fa4218f1f68f65a346cb47f04b8296d6b",
+    "known_unique_families": 636,
+    "new_lineage_rows": 524,
+    "status": "PASS_RECORDED_LINEAGE_CHAIN_ONLY",
+    "unknown_history_excluded": false
+  },
+  "root_key_opened": false,
+  "sealed_legacy_source_evidence": {
+    "legacy_control_families": 50,
+    "per_row_state_values_emitted": false,
+    "previously_consumed_development_families": 2,
+    "qualification_effect": "confirms the recorded 112-family base but explicitly leaves older unrecorded history unknown",
+    "reconstructed_known_legacy_catalog": 112,
+    "release_authorized": false,
+    "sealed_lineage_families": 60,
+    "sealed_source_lineage_sha256": "cd243a971443bb8fdcee530ebe96584e9f3b2643dfff5be362cd93800a95c44f",
+    "sealed_source_receipt_sha256": "a3db66f1e11117148ef395061cb1109264a531c8e6e0a4bd7671e1c0c4370925",
+    "unrecorded_history": "unknown_not_a_clean_bill_for_old_versions"
+  },
+  "timezone": "Asia/Shanghai",
+  "truth_arrays_or_score_rows_read": false,
+  "v3_source_recovery": {
+    "audit_artifact_sha256": {
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dataset_v2/configs/freeze.json": "234f01498ff96975023d42ef414afa81ccdc6d28b4509bd6d38e1e426e1b3da5",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/reports/preflight/archive_list.txt": "9df19ff3c9c8544019ee33e8447d817954dd22b0fb49e922b21ab4365ce94da5",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/reports/session_consumption_manifest_20261117.csv": "bc8993161f3de4a3c4f0bbdc5640202db6d300eb3f6a5e70a57c60cec9ef0084",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/audit_v3_source_receipt.py": "8c5ec5b5ab6b9cf2553647d7f177a9dad4133d241cea8013543ce4601cb7a81d",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/TwinSatAssoc_arxiv_source_v0.1.zip": "12c5f18bc2c18e682ee50331f2469c1b2315f25ee5e197a203894ae322397e93",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_Threejs\u793a\u610f\u56fe\u8865\u5145\u5305.zip": "fcdebe83e4dbfa296873d07424d1da3c1c3d512376f37676442e2b13a54bc69a",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip": "e2ab1576a801360ed42f7c9f42ee6dfe2793d8f46374845fdfad98c2727d2ddc"
+    },
+    "expanded_scope_status": "SOURCE_CHAIN_NOT_RECOVERED",
+    "expanded_scope_verified_entries": 0,
+    "frozen_source_entries": 26,
+    "local_zip_archives_checked": [
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/TwinSatAssoc_arxiv_source_v0.1.zip",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_Threejs\u793a\u610f\u56fe\u8865\u5145\u5305.zip",
+      "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip"
+    ],
+    "main_calibration_nominal": {
+      "check": {
+        "rows": 958,
+        "unique_parent_scenes": 958,
+        "usage_status": {
+          "unknown": 958
+        }
+      },
+      "select": {
+        "rows": 1053,
+        "unique_parent_scenes": 1053,
+        "usage_status": {
+          "unknown": 1053
+        }
+      }
+    },
+    "prior_scope_verified_entries": 0,
+    "prior_scoped_audit_status": "SOURCE_CHAIN_NOT_RECOVERED",
+    "prior_tar_index_candidates_not_verified": [
+      "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py"
+    ],
+    "same_basename_candidates": [
+      {
+        "candidate_path": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py",
+        "candidate_sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4",
+        "expected_match": false,
+        "file": "validate.py"
+      },
+      {
+        "candidate_path": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4_\u6e90\u7801\u4e0e\u62a5\u544a.zip::\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/validate.py",
+        "candidate_sha256": "84900e924cd2bc4afba882e381d7e84a151775c47f5a6698d8ee82263bb224a4",
+        "expected_match": false,
+        "file": "validate.py"
+      }
+    ],
+    "unique_frozen_source_basenames": 25,
+    "unresolved_records_requested_by_existing_audit": [
+      "matching proto source snapshot and license",
+      "locked dependencies",
+      "generation, certification, label repair and export commands",
+      "parent seed lineage and historical access evidence"
+    ],
+    "unverified_filenames": [
+      "scenegen.py",
+      "certifier.py",
+      "exporter.py",
+      "core3.py",
+      "parallel_export.py",
+      "make_splits.py",
+      "export_h0.py",
+      "export_v3_split.py",
+      "export_degraded.py",
+      "export_m1.py",
+      "degrade.py",
+      "degraded_certify.py",
+      "add_target_labels.py",
+      "add_evidence_level.py",
+      "check_splits.py",
+      "check_u0.py",
+      "validate_v3.py",
+      "regress_bitexact.py",
+      "run_gates.py",
+      "recert2.py",
+      "repair_counters.py",
+      "fix_notes.py",
+      "validate.py",
+      "recert_h0.py",
+      "sync_cert_fields.py",
+      "add_target_labels.py"
+    ],
+    "v3_history_rows": 17200,
+    "v3_usage_status": {
+      "unknown": 17200
+    }
+  },
+  "why_known_v4_dedup_does_not_close_the_gap": "The V4 chain verifies 636 recorded families, but the older V3 source audit found 0/26 frozen source hashes in the expanded project-tree/ZIP scan and all 17,200 V3 usage records remain unknown. The candidate UA/UAC queue also registers a different solver/candidate-pool protocol.",
+  "workspace_root": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing"
+}

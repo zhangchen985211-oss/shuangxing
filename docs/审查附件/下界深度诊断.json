@@ -1,0 +1,299 @@
+{
+  "diagnostic_only": true,
+  "method_status": "float64_bound_tightness_probe_not_solver_result",
+  "selection": "first_three_dev_rows_by_SHA256(pilot-v1/parent_scene_id), seven N/K design layers, 21 scenes total",
+  "truth_used_only_by_evaluator_to_locate_reference_pose": true,
+  "max_analytic_E_error": 5.551115123125783e-16,
+  "max_Bernstein_sampling_violation": 0,
+  "max_lower_sampling_violation": 0,
+  "zero_competitor_at_2^-8_or_ancestor_path_count": 11,
+  "aggregated_rows": [
+    {
+      "config_id": "N5_K2_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.6,
+          "zero_edge_fraction_max": 1.0
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.28,
+          "zero_edge_fraction_max": 0.44
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 406637.95395733207,
+          "zero_edge_fraction_median": 0.28,
+          "zero_edge_fraction_max": 0.28
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 951309.7303485522,
+          "zero_edge_fraction_median": 0.2,
+          "zero_edge_fraction_max": 0.28
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 212.77706316749865,
+          "competitor_lower_max": 1274071.036989799,
+          "zero_edge_fraction_median": 0.2,
+          "zero_edge_fraction_max": 0.24
+        }
+      ]
+    },
+    {
+      "config_id": "N6_K2_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.8055555555555556,
+          "zero_edge_fraction_max": 0.8055555555555556
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.3333333333333333,
+          "zero_edge_fraction_max": 0.3888888888888889
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 2508511.3989840224,
+          "zero_edge_fraction_median": 0.19444444444444445,
+          "zero_edge_fraction_max": 0.2222222222222222
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 207516.26532187735,
+          "competitor_lower_max": 5936683.8824327905,
+          "zero_edge_fraction_median": 0.16666666666666666,
+          "zero_edge_fraction_max": 0.16666666666666666
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 475257.1025639878,
+          "competitor_lower_max": 7432185.571067803,
+          "zero_edge_fraction_median": 0.16666666666666666,
+          "zero_edge_fraction_max": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "config_id": "N6_K3_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.6111111111111112,
+          "zero_edge_fraction_max": 0.7777777777777778
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.3333333333333333,
+          "zero_edge_fraction_max": 0.3611111111111111
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 791381.9801679096,
+          "zero_edge_fraction_median": 0.2222222222222222,
+          "zero_edge_fraction_max": 0.3055555555555556
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 21529.941477942764,
+          "competitor_lower_max": 4246418.675680328,
+          "zero_edge_fraction_median": 0.16666666666666666,
+          "zero_edge_fraction_max": 0.16666666666666666
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 107533.86224223857,
+          "competitor_lower_max": 5406795.635817465,
+          "zero_edge_fraction_median": 0.16666666666666666,
+          "zero_edge_fraction_max": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "config_id": "N7_K2_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.7346938775510204,
+          "zero_edge_fraction_max": 0.8163265306122449
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.30612244897959184,
+          "zero_edge_fraction_max": 0.30612244897959184
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 494.91064616944203,
+          "zero_edge_fraction_median": 0.1836734693877551,
+          "zero_edge_fraction_max": 0.20408163265306123
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 223.96602176973246,
+          "competitor_lower_max": 94306.89435477731,
+          "zero_edge_fraction_median": 0.14285714285714285,
+          "zero_edge_fraction_max": 0.16326530612244897
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 9255.665461465072,
+          "competitor_lower_max": 365142.34090290323,
+          "zero_edge_fraction_median": 0.14285714285714285,
+          "zero_edge_fraction_max": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "config_id": "N7_K3_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.6122448979591837,
+          "zero_edge_fraction_max": 0.6530612244897959
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.30612244897959184,
+          "zero_edge_fraction_max": 0.3877551020408163
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 35700.2142957868,
+          "zero_edge_fraction_median": 0.1836734693877551,
+          "zero_edge_fraction_max": 0.22448979591836735
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 49847.10755066811,
+          "competitor_lower_max": 782669.8622890123,
+          "zero_edge_fraction_median": 0.14285714285714285,
+          "zero_edge_fraction_max": 0.14285714285714285
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 175658.5791773433,
+          "competitor_lower_max": 1267016.0393577423,
+          "zero_edge_fraction_median": 0.14285714285714285,
+          "zero_edge_fraction_max": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "config_id": "N8_K2_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.640625,
+          "zero_edge_fraction_max": 0.703125
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.28125,
+          "zero_edge_fraction_max": 0.34375
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 435145.8528153273,
+          "zero_edge_fraction_median": 0.15625,
+          "zero_edge_fraction_max": 0.15625
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 14989.542272310002,
+          "competitor_lower_max": 2457173.9059553933,
+          "zero_edge_fraction_median": 0.125,
+          "zero_edge_fraction_max": 0.15625
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 42551.190973866745,
+          "competitor_lower_max": 3195561.729528743,
+          "zero_edge_fraction_median": 0.125,
+          "zero_edge_fraction_max": 0.125
+        }
+      ]
+    },
+    {
+      "config_id": "N8_K3_s2_B100_R800_d480_static",
+      "scenes_diagnostic": 3,
+      "levels": [
+        {
+          "halfwidth": 0.0625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.703125,
+          "zero_edge_fraction_max": 0.9375
+        },
+        {
+          "halfwidth": 0.015625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 0.0,
+          "zero_edge_fraction_median": 0.296875,
+          "zero_edge_fraction_max": 0.390625
+        },
+        {
+          "halfwidth": 0.00390625,
+          "competitor_lower_min": 0.0,
+          "competitor_lower_max": 179492.56738464857,
+          "zero_edge_fraction_median": 0.140625,
+          "zero_edge_fraction_max": 0.1875
+        },
+        {
+          "halfwidth": 0.0009765625,
+          "competitor_lower_min": 334204.3432867188,
+          "competitor_lower_max": 1319490.057854783,
+          "zero_edge_fraction_median": 0.125,
+          "zero_edge_fraction_max": 0.125
+        },
+        {
+          "halfwidth": 0.000244140625,
+          "competitor_lower_min": 727338.7686414158,
+          "competitor_lower_max": 1983177.1305445167,
+          "zero_edge_fraction_median": 0.125,
+          "zero_edge_fraction_max": 0.125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2909 @@
+{
+  "arm_diagnostics": {
+    "C": {
+      "actual_n": {
+        "5": 1,
+        "6": 10,
+        "8": 15,
+        "None": 6
+      },
+      "by_actual_n": {
+        "5": {
+          "count": 1,
+          "max_s": 3.3094178326427937,
+          "median_s": 3.3094178326427937
+        },
+        "6": {
+          "count": 10,
+          "max_s": 4.168757576495409,
+          "median_s": 3.645572979003191
+        },
+        "8": {
+          "count": 15,
+          "max_s": 8.592905279248953,
+          "median_s": 6.630298679694533
+        }
+      },
+      "extra_refinement_attempts": 0,
+      "extra_refinement_errors": 0,
+      "failure_classes": {
+        "admitted_subset_only": 1,
+        "not_selected_after_feasible_fit": 6,
+        "outside_shortlist": 3,
+        "refused": 6
+      },
+      "families": 32,
+      "full_common_reference_families": 25,
+      "full_reference_in_shortlist": 22,
+      "phase_times": {
+        "frontend_admission": {
+          "count": 32,
+          "max_s": 1.108413865789771,
+          "median_s": 0.6268651820719242
+        },
+        "setup_read_pair_and_digest": {
+          "count": 32,
+          "max_s": 0.4314482491463423,
+          "median_s": 0.22402615658938885
+        },
+        "solver": {
+          "count": 32,
+          "max_s": 6.363487206399441,
+          "median_s": 2.635873538441956
+        }
+      },
+      "refit_states": {},
+      "saved_feasible_poses_replayed": 471,
+      "scene_exact": 16,
+      "verified_commit_wall": {
+        "count": 32,
+        "max_s": 8.592905279248953,
+        "median_s": 3.9933750862255692
+      }
+    },
+    "U": {
+      "actual_n": {
+        "5": 1,
+        "6": 10,
+        "8": 15,
+        "None": 6
+      },
+      "by_actual_n": {
+        "5": {
+          "count": 1,
+          "max_s": 36.14980764314532,
+          "median_s": 36.14980764314532
+        },
+        "6": {
+          "count": 10,
+          "max_s": 39.16029191017151,
+          "median_s": 31.594688137061894
+        },
+        "8": {
+          "count": 15,
+          "max_s": 46.07924395613372,
+          "median_s": 36.686564991250634
+        }
+      },
+      "extra_refinement_attempts": 18304,
+      "extra_refinement_errors": 0,
+      "failure_classes": {
+        "admitted_subset_only": 1,
+        "outside_shortlist": 3,
+        "refused": 6
+      },
+      "families": 32,
+      "full_common_reference_families": 25,
+      "full_reference_in_shortlist": 22,
+      "phase_times": {
+        "frontend_admission": {
+          "count": 32,
+          "max_s": 1.3200098536908627,
+          "median_s": 0.6117188390344381
+        },
+        "setup_read_pair_and_digest": {
+          "count": 32,
+          "max_s": 0.6114416345953941,
+          "median_s": 0.24235954880714417
+        },
+        "solver": {
+          "count": 32,
+          "max_s": 43.96208884567022,
+          "median_s": 30.11564993765205
+        }
+      },
+      "refit_states": {
+        "complete": 26
+      },
+      "saved_feasible_poses_replayed": 764,
+      "scene_exact": 22,
+      "verified_commit_wall": {
+        "count": 32,
+        "max_s": 46.07924395613372,
+        "median_s": 31.95720811188221
+      }
+    }
+  },
+  "audit_source_sha256": {
+    "scripts/audit_v4_cl_uniform_refit_pilot_20261124.py": "d5cd83081ce2e30b681e665170d81cefa5ea00576bedf996e417c769aa04dff8",
+    "scripts/audit_v4_fresh_dev_arms_20261123.py": "b77ff764525719fc353b003b6647ba1bc0d54ea93f25eb6c59ddb0f824b722f7"
+  },
+  "evaluation_lock_sha256": "51b35acd00c34ff12e393060183c2aca205cc88e0e1bbf4783580e9ac6a5aa95",
+  "evaluation_sha256": "eeb7acf160eac702280fe3790848f8f6d00556902245902910146a8b4a0c8ef7",
+  "formal_assets_accessed": false,
+  "gained": [
+    "S3163",
+    "S6024",
+    "S5994",
+    "S1500",
+    "S3053",
+    "S0714"
+  ],
+  "lost": [],
+  "prediction_lock_sha256": "a016520bc107012ee95062a74be214f22e63b7946df890b40de50bbd703fb184",
+  "raw_images_reopened": false,
+  "registration_sha256": "c8d291d09879a79613972f09ad92285bd93cd31e9d901d173aaa2d6542c1da57",
+  "scenes": {
+    "S0530": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 28,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03949957154691219,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 82.66161763695364,
+            "winner_source": "refined:five_point:(1, 2, 8, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5086286570876837,
+            "setup_read_pair_and_digest": 0.1742210891097784,
+            "solver": 2.594134122133255
+          },
+          "rank_wall_s": 0.03949957154691219,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 28,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.8183253426104784,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.8179925959557295
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04252471402287483,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 82.66050057921004,
+            "winner_source": "refined:own:2:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5290037672966719,
+            "setup_read_pair_and_digest": 0.1830965057015419,
+            "solver": 28.51215069554746
+          },
+          "rank_wall_s": 0.04252471402287483,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 29.734241500496864,
+          "uniform_refit": {
+            "baseline_solver_s": 2.593903785571456,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 25.918228020891547,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 29.733845952898264
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S0714": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 14,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.2350480128079653,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 1486.304771305164,
+            "winner_J": 141.49767550463056,
+            "winner_source": "refined:five_point:(5, 7, 10, 12, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6979731600731611,
+            "setup_read_pair_and_digest": 0.19271885231137276,
+            "solver": 5.076181646436453
+          },
+          "rank_wall_s": 2.2350480128079653,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 14,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.780600043013692,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.7800048943609
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.1836418453603983,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 5.4478594140330685,
+            "winner_J": 5.4478594140330685,
+            "winner_source": "refined:frozen_incumbent:1:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.7197609972208738,
+            "setup_read_pair_and_digest": 0.392001761123538,
+            "solver": 43.93938712589443
+          },
+          "rank_wall_s": 2.1836418453603983,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 46.07968867011368,
+          "uniform_refit": {
+            "baseline_solver_s": 4.941503178328276,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 38.997837260365486,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 46.07924395613372
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S0819": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 21,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.0431633573025465,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 1360.7051032269487,
+            "winner_source": "refined:five_point:(0, 1, 4, 6, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5380187220871449,
+            "setup_read_pair_and_digest": 0.29199785739183426,
+            "solver": 2.362445540726185
+          },
+          "rank_wall_s": 0.0431633573025465,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 21,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.7741196192801,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.7736975140869617
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04230230115354061,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 54.1921973379706,
+            "winner_source": "refined:own:3:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5024161115288734,
+            "setup_read_pair_and_digest": 0.2979092225432396,
+            "solver": 32.35262005776167
+          },
+          "rank_wall_s": 0.04230230115354061,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 33.76007152721286,
+          "uniform_refit": {
+            "baseline_solver_s": 2.3709847815334797,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 29.98162261210382,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 33.759741278365254
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S0834": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.05368061177432537,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 94.52803589396414,
+            "winner_J": 94.52803589396414,
+            "winner_source": "refined:five_point:(0, 5, 6, 8, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.485008904710412,
+            "setup_read_pair_and_digest": 0.18455697409808636,
+            "solver": 2.6023352555930614
+          },
+          "rank_wall_s": 0.05368061177432537,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 24,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.799203984439373,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.798872033134103
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.0426976066082716,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 94.52803589324004,
+            "winner_J": 94.52803589324004,
+            "winner_source": "refined:own:2:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.49576871655881405,
+            "setup_read_pair_and_digest": 0.17516381479799747,
+            "solver": 33.764976331964135
+          },
+          "rank_wall_s": 0.0426976066082716,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 34.943716341629624,
+          "uniform_refit": {
+            "baseline_solver_s": 2.553867844864726,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 31.211096132174134,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 34.94339340366423
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S1219": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.5325498133897781,
+            "setup_read_pair_and_digest": 0.17576037719845772,
+            "solver": 1.9241124391555786e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.3076863884925842,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.3073084969073534
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.5158625096082687,
+            "setup_read_pair_and_digest": 0.1765671744942665,
+            "solver": 9.927898645401e-07
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.30109984241426,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.3007809799164534
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S1500": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.1484695859253407,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 94.57866424148506,
+            "winner_J": 42.79755900608538,
+            "winner_source": "refined:five_point:(1, 8, 12, 13, 14)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6531716268509626,
+            "setup_read_pair_and_digest": 0.3205246049910784,
+            "solver": 4.926319746300578
+          },
+          "rank_wall_s": 2.1484695859253407,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 24,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.617915337905288,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.617539225146174
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.1245822105556726,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 35.7639281953792,
+            "winner_J": 35.7639281953792,
+            "winner_source": "refined:frozen_incumbent:2:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6988021805882454,
+            "setup_read_pair_and_digest": 0.3334465082734823,
+            "solver": 24.978367103263736
+          },
+          "rank_wall_s": 2.1245822105556726,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 26.718567740172148,
+          "uniform_refit": {
+            "baseline_solver_s": 5.023921268060803,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 19.954420862719417,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 26.717989092692733
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S1670": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 14,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0773700643330812,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 60.39339401595997,
+            "winner_J": 60.39339401595997,
+            "winner_source": "refined:five_point:(0, 3, 5, 9, 13)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6913845967501402,
+            "setup_read_pair_and_digest": 0.24515176564455032,
+            "solver": 4.221853705123067
+          },
+          "rank_wall_s": 2.0773700643330812,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 14,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.140808906406164,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.140385603532195
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.070628309622407,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 60.39339401595029,
+            "winner_J": 60.39339401595029,
+            "winner_source": "refined:own:3:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6737325377762318,
+            "setup_read_pair_and_digest": 0.1827218271791935,
+            "solver": 38.08985277079046
+          },
+          "rank_wall_s": 2.070628309622407,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 39.48789780959487,
+          "uniform_refit": {
+            "baseline_solver_s": 4.18501696549356,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 33.90481203980744,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 39.48744701221585
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S3017": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 3,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 3
+          },
+          "phase_s": {
+            "frontend_admission": 0.5490468256175518,
+            "setup_read_pair_and_digest": 0.1781718898564577,
+            "solver": 6.221234798431396e-07
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.1921751648187637,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.1918907091021538
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH",
+            "N_UNSUPPORTED"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 3,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 3
+          },
+          "phase_s": {
+            "frontend_admission": 0.5225255787372589,
+            "setup_read_pair_and_digest": 0.18141763843595982,
+            "solver": 5.532056093215942e-07
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.193451477214694,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.19320834800601
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S3053": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0825608037412167,
+            "refinement_errors": 0,
+            "shortlist_position": 3,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 711.6008805027344,
+            "winner_J": 173.57801877369428,
+            "winner_source": "refined:five_point:(0, 4, 7, 11, 14)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6687044315040112,
+            "setup_read_pair_and_digest": 0.18352265283465385,
+            "solver": 4.426925117149949
+          },
+          "rank_wall_s": 2.0825608037412167,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 17,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 5.993765279650688,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 5.993298897519708
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.01191134005785,
+            "refinement_errors": 0,
+            "shortlist_position": 3,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 43.890856539327615,
+            "winner_J": 43.890856539327615,
+            "winner_source": "refined:own:2:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6825779881328344,
+            "setup_read_pair_and_digest": 0.42371049150824547,
+            "solver": 30.070640236139297
+          },
+          "rank_wall_s": 2.01191134005785,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 32.14159901253879,
+          "uniform_refit": {
+            "baseline_solver_s": 4.2779226042330265,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 25.792685510590672,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 32.14090362004936
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S3163": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 18,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.039453305304050446,
+            "refinement_errors": 0,
+            "shortlist_position": 31,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 1155.1970205624664,
+            "winner_J": 738.2727722879079,
+            "winner_source": "refined:five_point:(2, 6, 9, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.4803150314837694,
+            "setup_read_pair_and_digest": 0.28288853727281094,
+            "solver": 2.1395057663321495
+          },
+          "rank_wall_s": 0.039453305304050446,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 18,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.3951297141611576,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.3948364686220884
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03978487849235535,
+            "refinement_errors": 0,
+            "shortlist_position": 31,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 20.987013561829528,
+            "winner_J": 20.987013561829528,
+            "winner_source": "refined:frozen_incumbent:base"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5151274167001247,
+            "setup_read_pair_and_digest": 0.18062127567827702,
+            "solver": 27.85825609974563
+          },
+          "rank_wall_s": 0.03978487849235535,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 29.097707306966186,
+          "uniform_refit": {
+            "baseline_solver_s": 2.1587246004492044,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 25.699518671259284,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 29.097385365515947
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S3426": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 11,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.042188601568341255,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 6125.522052789939,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.515917943790555,
+            "setup_read_pair_and_digest": 0.23751022294163704,
+            "solver": 1.9063135422766209
+          },
+          "rank_wall_s": 0.042188601568341255,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 11,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.256645591929555,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.256297269836068
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "outside_shortlist",
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04516738839447498,
+            "refinement_errors": 0,
+            "shortlist_position": null,
+            "shortlist_size": 32,
+            "state": "outside_shortlist",
+            "truth_mapping_fit_J": null,
+            "winner_J": 6125.5220527895535,
+            "winner_source": "refined:own:1:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 5,
+            "extra_edges": 5,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5248754508793354,
+            "setup_read_pair_and_digest": 0.22731269150972366,
+            "solver": 18.890733867883682
+          },
+          "rank_wall_s": 0.04516738839447498,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 20.16427955031395,
+          "uniform_refit": {
+            "baseline_solver_s": 1.932455811649561,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 16.95826201699674,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 20.163970932364464
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S3768": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 12,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0414885841310024,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 110.13428176431876,
+            "winner_J": 110.13428176431876,
+            "winner_source": "refined:five_point:(1, 4, 7, 11, 14)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6491939965635538,
+            "setup_read_pair_and_digest": 0.2947430666536093,
+            "solver": 4.064778316766024
+          },
+          "rank_wall_s": 2.0414885841310024,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 12,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.038083055987954,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.037669224664569
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.153524100780487,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 110.1342817639918,
+            "winner_J": 110.1342817639918,
+            "winner_source": "refined:own:0:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6439410150051117,
+            "setup_read_pair_and_digest": 0.30641746148467064,
+            "solver": 39.71266091801226
+          },
+          "rank_wall_s": 2.153524100780487,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 41.51696982048452,
+          "uniform_refit": {
+            "baseline_solver_s": 4.063702438026667,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 35.64893385767937,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 41.516346361488104
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S4454": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.023121200501919,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 12.676680682700143,
+            "winner_J": 12.676680682700143,
+            "winner_source": "refined:five_point:(1, 5, 10, 11, 14)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.679801594465971,
+            "setup_read_pair_and_digest": 0.21181951649487019,
+            "solver": 5.061989130452275
+          },
+          "rank_wall_s": 2.023121200501919,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 22,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.636598894372582,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.636117395013571
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 28,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.005395421758294,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 12.676680682694187,
+            "winner_J": 12.676680682694187,
+            "winner_source": "refined:own:0:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6672169379889965,
+            "setup_read_pair_and_digest": 0.20612319558858871,
+            "solver": 27.909903712570667
+          },
+          "rank_wall_s": 2.005395421758294,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 28,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 29.64718985557556,
+          "uniform_refit": {
+            "baseline_solver_s": 4.813444739207625,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 23.096441384404898,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 29.64654224179685
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S4579": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 13,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.2795605584979057,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 138.26727783115308,
+            "winner_J": 138.26727783115308,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 1.108413865789771,
+            "setup_read_pair_and_digest": 0.3017839416861534,
+            "solver": 5.8373138308525085
+          },
+          "rank_wall_s": 2.2795605584979057,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 13,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 8.163886468857527,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 8.163369193673134
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.7300778161734343,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 45.35792434254235,
+            "winner_J": 45.35792434254235,
+            "winner_source": "refined:own:2:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.828361451625824,
+            "setup_read_pair_and_digest": 0.20515520870685577,
+            "solver": 43.96208884567022
+          },
+          "rank_wall_s": 2.7300778161734343,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 46.00431323237717,
+          "uniform_refit": {
+            "baseline_solver_s": 5.171374052762985,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 38.79069052822888,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 46.00364856980741
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S4748": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.552217174321413,
+            "setup_read_pair_and_digest": 0.2218645177781582,
+            "solver": 1.0263174772262573e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.6251527313143015,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.6248454581946135
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6276464145630598,
+            "setup_read_pair_and_digest": 0.24846075847744942,
+            "solver": 1.8943101167678833e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.5109961908310652,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.5106213707476854
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S4939": {
+      "arms": {
+        "C": {
+          "actual_n": 5,
+          "admission_reasons": [],
+          "failure_class": "admitted_subset_only",
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.005653683096170425,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 28.398923774524555,
+            "winner_J": 27.863367076675555,
+            "winner_source": "refined:five_point:(0, 1, 3, 4, 8)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.4900320116430521,
+            "setup_read_pair_and_digest": 0.17295322380959988,
+            "solver": 2.1250627618283033
+          },
+          "rank_wall_s": 0.005653683096170425,
+          "reference_mapping_scope": "admitted_subset_only",
+          "saved_feasible_poses_replayed": 19,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.3097404036670923,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.3094178326427937
+        },
+        "U": {
+          "actual_n": 5,
+          "admission_reasons": [],
+          "failure_class": "admitted_subset_only",
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.005760977044701576,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 16.626734836666742,
+            "winner_J": 14.90497945018934,
+            "winner_source": "refined:own:4:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.46404619328677654,
+            "setup_read_pair_and_digest": 0.26460594311356544,
+            "solver": 34.93478946760297
+          },
+          "rank_wall_s": 0.005760977044701576,
+          "reference_mapping_scope": "admitted_subset_only",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 36.15017928183079,
+          "uniform_refit": {
+            "baseline_solver_s": 2.1159285940229893,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 32.81884905509651,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 36.14980764314532
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S5151": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 19,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04112640768289566,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 48.76725974526997,
+            "winner_J": 48.76725974526997,
+            "winner_source": "refined:five_point:(0, 1, 7, 8, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5072726476937532,
+            "setup_read_pair_and_digest": 0.1721931118518114,
+            "solver": 2.1948200166225433
+          },
+          "rank_wall_s": 0.04112640768289566,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 19,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.343115910887718,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.3427983932197094
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.041603174060583115,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 13.333192047202536,
+            "winner_J": 13.333192047202536,
+            "winner_source": "refined:own:3:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5016875378787518,
+            "setup_read_pair_and_digest": 0.17615307308733463,
+            "solver": 34.803540451452136
+          },
+          "rank_wall_s": 0.041603174060583115,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 35.99769517965615,
+          "uniform_refit": {
+            "baseline_solver_s": 2.234192693606019,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 32.56932715699077,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 35.997368901968
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S5481": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 15,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04889308102428913,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 12717.826777155791,
+            "winner_J": 12717.826777155791,
+            "winner_source": "refined:five_point:(0, 2, 8, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.49060012586414814,
+            "setup_read_pair_and_digest": 0.24508507549762726,
+            "solver": 2.2933176178485155
+          },
+          "rank_wall_s": 0.04889308102428913,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 15,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.6067453790456057,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.6064557898789644
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03838803060352802,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 48.66696021314064,
+            "winner_J": 48.66696021314064,
+            "winner_source": "refined:own:3:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5056800153106451,
+            "setup_read_pair_and_digest": 0.24289968609809875,
+            "solver": 37.8366688080132
+          },
+          "rank_wall_s": 0.03838803060352802,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 39.16068130545318,
+          "uniform_refit": {
+            "baseline_solver_s": 2.270666664466262,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 35.5659852437675,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 39.16029191017151
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    },
+    "S5487": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6206301655620337,
+            "setup_read_pair_and_digest": 0.29693554900586605,
+            "solver": 1.4659017324447632e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.5748687479645014,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.5745846182107925
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.5513227172195911,
+            "setup_read_pair_and_digest": 0.472030995413661,
+            "solver": 1.8533319234848022e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 2.7269701287150383,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 2.7266473080962896
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S5994": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.04722354747355,
+            "refinement_errors": 0,
+            "shortlist_position": 17,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 23941.170110300947,
+            "winner_J": 1060.4530129143914,
+            "winner_source": "refined:five_point:(6, 9, 10, 11, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6331001985818148,
+            "setup_read_pair_and_digest": 0.24351422674953938,
+            "solver": 4.799268735572696
+          },
+          "rank_wall_s": 2.04722354747355,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 24,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.654303761199117,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.653729677200317
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.126213390380144,
+            "refinement_errors": 0,
+            "shortlist_position": 17,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 33.673482740296365,
+            "winner_J": 33.673482740296365,
+            "winner_source": "refined:frozen_incumbent:3:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6581429466605186,
+            "setup_read_pair_and_digest": 0.24522865749895573,
+            "solver": 32.98116052336991
+          },
+          "rank_wall_s": 2.126213390380144,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 34.57855003140867,
+          "uniform_refit": {
+            "baseline_solver_s": 4.760914742946625,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 28.220229851081967,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 34.57793361134827
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S6024": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": "not_selected_after_feasible_fit",
+          "fate": {
+            "feasible_mappings": 23,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.048918217420578,
+            "refinement_errors": 0,
+            "shortlist_position": 25,
+            "shortlist_size": 32,
+            "state": "not_selected_after_feasible_fit",
+            "truth_mapping_fit_J": 19904.560646383787,
+            "winner_J": 2429.4765453281784,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 2,
+            "extra_edges": 2,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5587663445621729,
+            "setup_read_pair_and_digest": 0.31617180071771145,
+            "solver": 2.6694118212908506
+          },
+          "rank_wall_s": 0.048918217420578,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 23,
+          "scene_exact": false,
+          "terminal": "candidate",
+          "terminal_wall_s": 4.169161260128021,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 4.168757576495409
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.03932967036962509,
+            "refinement_errors": 0,
+            "shortlist_position": 25,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 109.86480018003398,
+            "winner_J": 109.86480018003398,
+            "winner_source": "refined:own:3:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5039334613829851,
+            "setup_read_pair_and_digest": 0.17441969737410545,
+            "solver": 30.089783363044262
+          },
+          "rank_wall_s": 0.03932967036962509,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 31.41619893349707,
+          "uniform_refit": {
+            "baseline_solver_s": 2.6521116495132446,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 27.437650876119733,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 31.415863670408726
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S6033": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04891493730247021,
+            "refinement_errors": 0,
+            "shortlist_position": 20,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 32.46092558931436,
+            "winner_J": 32.46092558931436,
+            "winner_source": "refined:five_point:(2, 6, 8, 10, 11)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5631660167127848,
+            "setup_read_pair_and_digest": 0.2376666683703661,
+            "solver": 2.155971860513091
+          },
+          "rank_wall_s": 0.04891493730247021,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 20,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.6849943473935127,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.6846901681274176
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 32,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04428846947848797,
+            "refinement_errors": 0,
+            "shortlist_position": 20,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 32.46092558929551,
+            "winner_J": 32.46092558929551,
+            "winner_source": "refined:own:4:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.546251593157649,
+            "setup_read_pair_and_digest": 0.44857700914144516,
+            "solver": 30.14151651225984
+          },
+          "rank_wall_s": 0.04428846947848797,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 32,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 31.77390125580132,
+          "uniform_refit": {
+            "baseline_solver_s": 2.1658715903759003,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 27.975609831511974,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 31.773512603715062
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S6053": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0836542677134275,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 72.79750156557012,
+            "winner_J": 72.79750156557012,
+            "winner_source": "refined:five_point:(0, 1, 8, 13, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6967396456748247,
+            "setup_read_pair_and_digest": 0.4314482491463423,
+            "solver": 4.737150141969323
+          },
+          "rank_wall_s": 2.0836542677134275,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 20,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.630929181352258,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.630298679694533
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 26,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 1.9821282383054495,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 72.79750156556754,
+            "winner_J": 72.79750156556754,
+            "winner_source": "refined:own:1:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6553496401757002,
+            "setup_read_pair_and_digest": 0.3085394036024809,
+            "solver": 27.34446493908763
+          },
+          "rank_wall_s": 1.9821282383054495,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 26,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 29.707928951829672,
+          "uniform_refit": {
+            "baseline_solver_s": 4.6234980672597885,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 22.72095196507871,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 29.707408141344786
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S6798": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 24,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0760860852897167,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 53.3876621080764,
+            "winner_J": 53.3876621080764,
+            "winner_source": "refined:five_point:(3, 4, 8, 12, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6489853579550982,
+            "setup_read_pair_and_digest": 0.412176163867116,
+            "solver": 4.471508527174592
+          },
+          "rank_wall_s": 2.0760860852897167,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 24,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.23458256572485,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.234145293012261
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 26,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.0579710584133863,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 53.387662096509466,
+            "winner_J": 53.387662096509466,
+            "winner_source": "refined:own:4:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5871987380087376,
+            "setup_read_pair_and_digest": 0.17479683458805084,
+            "solver": 24.093665521591902
+          },
+          "rank_wall_s": 2.0579710584133863,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 26,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 25.47097110375762,
+          "uniform_refit": {
+            "baseline_solver_s": 4.3818773329257965,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 19.711773086339235,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 25.470186848193407
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S7063": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6167037971317768,
+            "setup_read_pair_and_digest": 0.2261877954006195,
+            "solver": 2.169981598854065e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.73885459266603,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.7384974602609873
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 5,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6022830009460449,
+            "setup_read_pair_and_digest": 0.24181941151618958,
+            "solver": 2.2388994693756104e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.7244061920791864,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.7241151463240385
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 6
+    },
+    "S7100": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 17,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.199100708588958,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 105.99347896020399,
+            "winner_J": 105.99347896020399,
+            "winner_source": "refined:five_point:(0, 1, 4, 8, 9)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.8189136385917664,
+            "setup_read_pair_and_digest": 0.1958076674491167,
+            "solver": 4.6862689312547445
+          },
+          "rank_wall_s": 2.199100708588958,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 17,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 6.590345896780491,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 6.589769853278995
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.196543477475643,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 105.99347896017393,
+            "winner_J": 105.99347896017393,
+            "winner_source": "refined:own:0:-1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.8294396549463272,
+            "setup_read_pair_and_digest": 0.22236518003046513,
+            "solver": 33.49000675790012
+          },
+          "rank_wall_s": 2.196543477475643,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 22,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 35.72317675128579,
+          "uniform_refit": {
+            "baseline_solver_s": 4.792893288657069,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 28.697087543085217,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 35.72247868031263
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S7522": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 12,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.5283372551202774,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 72.33701046596912,
+            "winner_J": 72.33701046596912,
+            "winner_source": "refined:five_point:(0, 4, 5, 6, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.9779479429125786,
+            "setup_read_pair_and_digest": 0.21400287561118603,
+            "solver": 5.0388458501547575
+          },
+          "rank_wall_s": 2.5283372551202774,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 12,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 7.1373221557587385,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 7.1366362776607275
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 22,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.26702992990613,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 72.33701046596912,
+            "winner_J": 72.33701046596912,
+            "winner_source": "refined:five_point:(0, 4, 5, 6, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.7615090869367123,
+            "setup_read_pair_and_digest": 0.5088455677032471,
+            "solver": 42.19848006218672
+          },
+          "rank_wall_s": 2.26702992990613,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 22,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 44.33882867358625,
+          "uniform_refit": {
+            "baseline_solver_s": 4.61990575119853,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 37.57854943536222,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 44.33820532076061
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S7657": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 3.3707416635006666,
+            "refinement_errors": 0,
+            "shortlist_position": 16,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 63.85616152668363,
+            "winner_J": 63.85616152668363,
+            "winner_source": "refined:five_point:(5, 6, 9, 10, 15)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.7983452156186104,
+            "setup_read_pair_and_digest": 0.2568651810288429,
+            "solver": 6.363487206399441
+          },
+          "rank_wall_s": 3.3707416635006666,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 20,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 8.593380523845553,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 8.592905279248953
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 28,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.9262254647910595,
+            "refinement_errors": 0,
+            "shortlist_position": 16,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 63.85616152667164,
+            "winner_J": 63.85616152667164,
+            "winner_source": "refined:own:4:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 1.3200098536908627,
+            "setup_read_pair_and_digest": 0.30343399196863174,
+            "solver": 33.98914549686015
+          },
+          "rank_wall_s": 2.9262254647910595,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 28,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 36.687241384759545,
+          "uniform_refit": {
+            "baseline_solver_s": 5.494506996124983,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 28.494602182880044,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 36.686564991250634
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S8312": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 11,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.107962278649211,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 82.087946765874,
+            "winner_J": 82.087946765874,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.7040536664426327,
+            "setup_read_pair_and_digest": 0.1971298959106207,
+            "solver": 4.421072451397777
+          },
+          "rank_wall_s": 2.107962278649211,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 11,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 5.974931688979268,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 5.974365470930934
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 25,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.1167611312121153,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 82.0879467658351,
+            "winner_J": 82.0879467658351,
+            "winner_source": "refined:own:base"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6211546771228313,
+            "setup_read_pair_and_digest": 0.26169072464108467,
+            "solver": 35.11990937963128
+          },
+          "rank_wall_s": 2.1167611312121153,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 25,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 36.92845130153,
+          "uniform_refit": {
+            "baseline_solver_s": 4.25236271135509,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 30.867518620565534,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 36.927854089066386
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S8815": {
+      "arms": {
+        "C": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 7,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6769851110875607,
+            "setup_read_pair_and_digest": 0.20689659006893635,
+            "solver": 7.286667823791504e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.7823498770594597,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.781921986490488
+        },
+        "U": {
+          "actual_n": null,
+          "admission_reasons": [
+            "MISSING_OBSERVATION",
+            "TRACK_COUNT_MISMATCH"
+          ],
+          "failure_class": "refused",
+          "fate": {
+            "state": "refused"
+          },
+          "losses": {
+            "admission": 7,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 1
+          },
+          "phase_s": {
+            "frontend_admission": 0.6681442447006702,
+            "setup_read_pair_and_digest": 0.1858944222331047,
+            "solver": 1.3522803783416748e-06
+          },
+          "rank_wall_s": null,
+          "reference_mapping_scope": "not_admitted",
+          "saved_feasible_poses_replayed": 0,
+          "scene_exact": false,
+          "terminal": "refused",
+          "terminal_wall_s": 1.5312279537320137,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 1.5307601392269135
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 8
+    },
+    "S8913": {
+      "arms": {
+        "C": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 16,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.404649956151843,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 32.506474510109754,
+            "winner_J": 32.506474510109754,
+            "winner_source": "refined:linear"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.7953885030001402,
+            "setup_read_pair_and_digest": 0.20808728598058224,
+            "solver": 5.50293673761189
+          },
+          "rank_wall_s": 2.404649956151843,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 16,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 7.155864121392369,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 7.155311271548271
+        },
+        "U": {
+          "actual_n": 8,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 23,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 2.055651171132922,
+            "refinement_errors": 0,
+            "shortlist_position": 1,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 32.50647451007161,
+            "winner_J": 32.50647451007161,
+            "winner_source": "refined:own:base"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.6532608363777399,
+            "setup_read_pair_and_digest": 0.6114416345953941,
+            "solver": 38.529538651928306
+          },
+          "rank_wall_s": 2.055651171132922,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 23,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 40.75282842665911,
+          "uniform_refit": {
+            "baseline_solver_s": 5.135015541687608,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 33.394469713792205,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 40.752268159762025
+        }
+      },
+      "baseline_km": 3.0,
+      "design_n": 8
+    },
+    "S9695": {
+      "arms": {
+        "C": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 13,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.04436970129609108,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 45.11694704302181,
+            "winner_J": 45.11694704302181,
+            "winner_source": "refined:five_point:(1, 3, 4, 9, 10)"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5031422898173332,
+            "setup_read_pair_and_digest": 0.17381206341087818,
+            "solver": 1.954903656616807
+          },
+          "rank_wall_s": 0.04436970129609108,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 13,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 3.146919509395957,
+          "uniform_refit": null,
+          "verified_commit_wall_s": 3.1466202065348625
+        },
+        "U": {
+          "actual_n": 6,
+          "admission_reasons": [],
+          "failure_class": null,
+          "fate": {
+            "feasible_mappings": 20,
+            "k2_incumbents_positive_on_three_epochs": null,
+            "loo_mappings_evaluated": null,
+            "loo_state": null,
+            "mappings_completed": 32,
+            "rank_wall_s": 0.05077187158167362,
+            "refinement_errors": 0,
+            "shortlist_position": 2,
+            "shortlist_size": 32,
+            "state": "selected",
+            "truth_mapping_fit_J": 45.11694699260806,
+            "winner_J": 45.11694699260806,
+            "winner_source": "refined:own:4:+1"
+          },
+          "losses": {
+            "admission": 0,
+            "association_misses": 0,
+            "extra_edges": 0,
+            "front_end": 0
+          },
+          "phase_s": {
+            "frontend_admission": 0.5086397677659988,
+            "setup_read_pair_and_digest": 0.18260496482253075,
+            "solver": 27.797169893980026
+          },
+          "rank_wall_s": 0.05077187158167362,
+          "reference_mapping_scope": "full_common_set",
+          "saved_feasible_poses_replayed": 20,
+          "scene_exact": true,
+          "terminal": "candidate",
+          "terminal_wall_s": 29.042728204280138,
+          "uniform_refit": {
+            "baseline_solver_s": 1.9517536703497171,
+            "expected_starts": 704,
+            "extra_refinement_attempts": 704,
+            "extra_refinement_errors": 0,
+            "refit_s": 25.845396583899856,
+            "state": "complete"
+          },
+          "verified_commit_wall_s": 29.042420890182257
+        }
+      },
+      "baseline_km": 0.3,
+      "design_n": 6
+    }
+  },
+  "scope": "post_lock_used_development_pilot_diagnostics",
+  "solver_reruns": 0,
+  "truth_archives_reopened": false
+}

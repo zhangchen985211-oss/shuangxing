@@ -1,0 +1,404 @@
+{
+  "audit_date": "2026-11-25",
+  "audit_type": "read-only readiness, metadata and source-text inspection",
+  "audit_status": "PASS_METADATA_AUDIT",
+  "audit_validation": {
+    "checks": {
+      "freeze_sha_matches_archive_audit": true,
+      "archive_path_and_size_match": true,
+      "archive_inventory_counts_match_freeze": true,
+      "archive_match_count_is_internally_consistent": true,
+      "archive_scan_was_read_only": true,
+      "frozen_metadata_hashes_match": true,
+      "scene_index_matches_documented_total": true,
+      "scene_and_split_ids_are_unique_and_joined": true,
+      "parent_ids_do_not_cross_splits": true,
+      "public_truth_names_match_scene_index": true,
+      "file_hash_manifest_metadata_is_complete": true,
+      "toy_design_dependencies_present": true
+    },
+    "errors": [],
+    "archive_audit_receipt": "reports/v3_archive_source_audit_20261125.json",
+    "archive_audit_receipt_sha256": "70e8ea7e0ac40be16ffba726d539627e2550e268ceada684cd7af5ca5315ee21",
+    "frozen_metadata_sha256": {
+      "splits/split_manifest.csv": "4edf2722cf05f0d3305fae9a9f250f52c230a098a6467b10003bc56b5cd86641",
+      "configs/scenario_catalog.yaml": "8e0f9ebc02aa6632a679eed8f724f0397ac84979f8f18c51de1bad4479e97d2e",
+      "schema/sample.schema.json": "07f7b2a5890e4b7081f2d3ebef3f01d6bc775f2b6aa6bd8f9e3b8b5b868060f8",
+      "schema/label.schema.json": "1e8b123380bfb4c90b423d442cf16816f0456f9464ca70a73018753a0cce63bd",
+      "dataset_v3/scene_index.csv": "80f99057ac668a6b19756ff0e2f2a5db097ea6d94fa9d321699d4bb301581b89",
+      "dataset_v3/configs/file_hashes.csv": "47259c0ccd77a76be08f2149eccf3de1e2d601e88014a92c6390c5ddbf6d9e65",
+      "dataset_v3/README.md": "a1a1feb587742c6a18fe13f6ce7291d029d1e8b630389d44b67174177d572aed",
+      "dataset_v3/solver_input/_meta.json": "63106d261410e043906f768b653863129c34e8650cd0ff794f71cf6def1e1664",
+      "configs/split_manifest.csv": "4edf2722cf05f0d3305fae9a9f250f52c230a098a6467b10003bc56b5cd86641"
+    },
+    "frozen_metadata_mismatches": []
+  },
+  "workspace": "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing",
+  "project_goal_context": {
+    "primary_problem": "unknown-correspondence geometry for two monocular bearing-track sets",
+    "paper_scope": "synchronous short window, approximately fixed relative pose, full sharing, N=5-8 and K=2-3",
+    "dataset_v2_v3_relationship": "v3 is the isolated solver/evaluator export of v2, not a new independent dataset",
+    "image_dataset_v4_relationship": "separate teacher-provided synthetic image resource"
+  },
+  "data_access_boundary": {
+    "opened_scene_npz_payloads": false,
+    "parsed_per_scene_solver_observations": false,
+    "opened_secret_truth_payloads": false,
+    "executed_historical_or_v4_generator": false,
+    "executed_solver_or_evaluator": false,
+    "writes_to_existing_datasets": false,
+    "hashes_recomputed_for_scene_payloads": false,
+    "archive_bytes_rescanned": false
+  },
+  "historical_v3_inventory": {
+    "v2_dataset_version": "v2.5",
+    "v3_dataset_version": "v3.2",
+    "freeze_file_sha256": "234f01498ff96975023d42ef414afa81ccdc6d28b4509bd6d38e1e426e1b3da5",
+    "freeze_seed0": 20261102,
+    "freeze_rng_derivation": "np.random.default_rng([seed0, ci, s])，ci=网格内配置序号，s=格内场景序号",
+    "documented_total_scenes": 17200,
+    "scene_index_rows": 17200,
+    "v2_split_rows": 17200,
+    "parent_ids_crossing_splits": 0,
+    "split_counts_from_manifest": {
+      "calibration": 2109,
+      "challenge": 5550,
+      "dev": 532,
+      "pressure": 150,
+      "test_id": 7859,
+      "test_ood": 1000
+    },
+    "scene_family_counts_from_manifest": {
+      "continuous_motion": 300,
+      "correspondence_boundary": 1000,
+      "degraded_detection": 400,
+      "information_diversity": 3500,
+      "nominal": 3000,
+      "null_correspondence": 200,
+      "parallax_sweep": 4150,
+      "partial_overlap": 200,
+      "pose_drift": 1000,
+      "spatial_degeneracy": 400,
+      "timing_error": 3050
+    },
+    "scene_index_duplicate_opaque_ids": 0,
+    "scene_index_duplicate_source_ids": 0,
+    "split_duplicate_scene_ids": 0,
+    "v3_index_to_v2_split_missing": [],
+    "v3_index_to_v2_split_extra": [],
+    "solver_input_file_count_including_meta": 17201,
+    "solver_input_scene_file_count": 17200,
+    "secret_truth_file_count_by_name_only": 17200,
+    "scene_index_to_solver_input_name_missing_count": 0,
+    "scene_index_to_solver_input_name_missing_examples": [],
+    "solver_input_name_without_scene_index_count": 0,
+    "solver_input_name_without_scene_index_examples": [],
+    "scene_index_to_secret_truth_name_missing_by_name_only_count": 0,
+    "scene_index_to_secret_truth_name_missing_by_name_only_examples": [],
+    "secret_truth_name_without_scene_index_by_name_only_count": 0,
+    "secret_truth_name_without_scene_index_by_name_only_examples": [],
+    "file_hash_manifest_rows": 34400,
+    "malformed_file_hash_manifest_rows": 0,
+    "file_hash_manifest_kind_counts": {
+      "secret_truth": 17200,
+      "solver_input": 17200
+    },
+    "listed_files_missing_by_metadata_count": 0,
+    "listed_files_missing_by_metadata_examples": [],
+    "listed_file_size_mismatch_count": 0,
+    "listed_file_size_mismatch_examples": [],
+    "scene_hashes_recomputed": false
+  },
+  "historical_source_availability": {
+    "freeze_source_entry_count": 19,
+    "freeze_label_repair_entry_count": 7,
+    "freeze_total_source_and_repair_entry_count": 26,
+    "expected_original_generator_paths": {
+      "proto/scenegen.py": false,
+      "proto/certifier.py": false,
+      "proto/export_v3_split.py": false
+    },
+    "reproduction_commands_referenced_by_v2_readme": [
+      "proto/add_per_obs_fields.py",
+      "proto/add_reference_state.py",
+      "proto/backfill_cert_model.py",
+      "proto/certifier.py",
+      "proto/check_splits.py",
+      "proto/exporter.py",
+      "proto/make_splits.py",
+      "proto/parallel_export.py",
+      "proto/partial_certify.py",
+      "proto/probe_motion_similarity.py",
+      "proto/rebuild_postflight.py",
+      "proto/rebuild_preflight.py",
+      "proto/report.py",
+      "proto/run_gates.py",
+      "proto/scenegen.py",
+      "proto/validate.py"
+    ],
+    "archive_sha_match_count_from_prior_audit": 0,
+    "archive_audit_receipt": {
+      "archive_member_count": 7765,
+      "regular_member_count": 6107,
+      "candidate_member_count": 1,
+      "read_only_no_extraction_no_code_execution": true,
+      "freeze_sha256_matches_current": true
+    },
+    "exact_original_v3_generation_replay_status": "BLOCKED_ORIGINAL_GENERATOR_SOURCE_NOT_AVAILABLE"
+  },
+  "new_independent_version_inputs": {
+    "v2_readme_present": true,
+    "v2_datasheet_present": true,
+    "scenario_catalog_present": true,
+    "split_manifest_present": true,
+    "sample_schema_present": true,
+    "label_schema_present": true,
+    "v3_public_contract": {
+      "scene_keys_from_v3_readme": [
+        "epoch",
+        "camera",
+        "tracklet",
+        "bearing",
+        "sigma_rad",
+        "frame_time_s"
+      ],
+      "scene_keys_enforced_by_current_reader": true,
+      "secret_truth_split_documented": true,
+      "independent_tracklet_permutation_documented": true,
+      "v3_schema_versions_documented": [
+        "v3.0",
+        "v3.1",
+        "v3.2"
+      ]
+    },
+    "project_scope_configs_present": [
+      "v3_dev.yaml",
+      "v3_g0_dev_diag_n5_1subset.yaml",
+      "v3_g0_dev_diag_n7_1subset.yaml",
+      "v3_g0_dev_diag_n7_4subset.yaml",
+      "v3_g0_smoke_n5.yaml",
+      "v3_g0_smoke_n7.yaml"
+    ],
+    "solver_source_functions": {
+      "dualstar_assoc/dualstar/io/v3_reader.py": [
+        "_finite_number",
+        "_invalid_constant",
+        "_unique_object",
+        "read_public_meta",
+        "read_scene"
+      ],
+      "dualstar_assoc/dualstar/schema.py": [
+        "InputError",
+        "TrackletBatch",
+        "__init__",
+        "core_reasons",
+        "k",
+        "n_a",
+        "n_b",
+        "require_core"
+      ],
+      "dualstar_assoc/dualstar/geometry/essential.py": [
+        "decompose_essential",
+        "essential_from_pose",
+        "essential_from_quaternion",
+        "normalize_quaternion",
+        "project_essential",
+        "quaternion_from_rotation",
+        "rotation_from_quaternion",
+        "skew",
+        "tangent_basis",
+        "unit_vector"
+      ],
+      "dualstar_assoc/dualstar/geometry/objective.py": [
+        "ObjectiveValue",
+        "PairedObservations",
+        "epipolar_residuals",
+        "evaluate_objective",
+        "m",
+        "observations_for_mapping",
+        "residual_components",
+        "whitened_residuals"
+      ],
+      "dualstar_assoc/dualstar/geometry/refinement.py": [
+        "PoseCandidate",
+        "VirtualCamera",
+        "_as_cv_essential_roots",
+        "_best_hemisphere",
+        "_deduplicate_seeds",
+        "_depths",
+        "_five_point_matrix",
+        "_left_rotation_jacobian",
+        "_parameter_pose",
+        "_sha_seed",
+        "check_positive_depth",
+        "design_matrix",
+        "fit_mapping",
+        "jacobian",
+        "linear_essential_seed",
+        "local_residual_jacobian",
+        "pose_seeds",
+        "refine_pose",
+        "residual",
+        "virtual_camera_for_bearings"
+      ],
+      "dualstar_assoc/dualstar/baselines/g0.py": [
+        "_base_result",
+        "_candidate_row",
+        "_fit_one",
+        "_json_float",
+        "_json_safe",
+        "_mapping_ids",
+        "_ranking_score",
+        "solve_g0"
+      ],
+      "dualstar_assoc/dualstar/search/assignment.py": [
+        "AssignmentResult",
+        "CompetitionResult",
+        "_hungarian_core",
+        "_matrix",
+        "competition_assignment",
+        "integer_assignment",
+        "lower_cost_float",
+        "quantize_lower_costs"
+      ],
+      "dualstar_assoc/dualstar/search/b0.py": [
+        "B0Result",
+        "b0_cost_lower"
+      ],
+      "dualstar_assoc/dualstar/search/b1.py": [
+        "B1Result",
+        "CombinedBounds",
+        "_b1_from_b0",
+        "_linear3",
+        "_multiply3",
+        "_polynomial_coefficients",
+        "_power_to_bernstein",
+        "_rotation_polynomial",
+        "_translation_coefficients",
+        "b1_cost_lower",
+        "bisect_bernstein",
+        "combine",
+        "combined_cost_lower",
+        "residual_bernstein"
+      ]
+    },
+    "required_design_and_model_docs_present": {
+      "dataset_v2/README.md": true,
+      "dataset_v2/DATASHEET.md": true,
+      "dataset_v2/configs/scenario_catalog.yaml": true,
+      "dataset_v2/configs/split_manifest.csv": true,
+      "dataset_v2/schema/sample.schema.json": true,
+      "dataset_v2/schema/label.schema.json": true,
+      "dataset_v3/README.md": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/docs/数据卡与论文记录.md": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/docs/模型方程与参数来源.md": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/docs/真值字段与坐标约定.md": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/configs/manifest.json": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/configs/schema.json": true,
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/configs/splits.json": true
+    },
+    "v4_source_functions_static_inventory": {
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/design.py": [
+        "backward_elements",
+        "family",
+        "fingerprint",
+        "make",
+        "measure",
+        "observe",
+        "preflight",
+        "recovered",
+        "rotation",
+        "seed",
+        "serial_scene",
+        "set_observers"
+      ],
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/generate.py": [
+        "PROFILES_INDEX",
+        "main",
+        "run",
+        "savez_fast",
+        "sha",
+        "simulate_camera"
+      ],
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/orbit_core.py": [
+        "add_psf",
+        "build_scene",
+        "camera_rotation",
+        "default_camera",
+        "earth_blocks",
+        "expected_frame",
+        "gaussian_nodes",
+        "generate",
+        "instant",
+        "intrinsic",
+        "kepler",
+        "load_device",
+        "main",
+        "make_preview",
+        "ndtr",
+        "phase_lambert",
+        "photoelectrons",
+        "project",
+        "rtn",
+        "rx",
+        "ry",
+        "rz",
+        "sample_sensor",
+        "save_csv",
+        "save_json",
+        "unit",
+        "validate_camera"
+      ],
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/legacy_geometry.py": [
+        "cached_states",
+        "camera_rotation",
+        "config",
+        "elements_from_state",
+        "family",
+        "geometry",
+        "longest_run",
+        "metrics",
+        "observe",
+        "state_parameters"
+      ],
+      "双星视觉目标匹配方案/交付/双星研究数据集_v4/src/validate.py": [
+        "check_one",
+        "independent_orbit_check",
+        "main",
+        "rhs"
+      ]
+    },
+    "v4_dataset_manifest": {
+      "version": "4.0.0-research",
+      "sequence_count": 400,
+      "family_count": 50,
+      "profile_count": 8,
+      "release_inventory_present": true,
+      "model_equations_doc_present": true,
+      "coordinate_convention_doc_present": true,
+      "image_model_is_directly_equivalent_to_v2_bearing_scene_generator": false
+    },
+    "existing_model_evidence": {
+      "v2_readme_has_reproduction_section": true,
+      "v2_readme_has_generation_lineage": true,
+      "v2_readme_has_physical_and_measurement_spec": true,
+      "v3_schema_contract_is_usable_for_solver_input": true,
+      "v4_orbit_and_image_model_docs_present": true
+    }
+  },
+  "readiness_decision": {
+    "continue_v4_local_tuning": false,
+    "recover_exact_v3_v2_generated_dataset": false,
+    "create_new_version_under_separate_root_and_manifest": true,
+    "independent_geometry_rebuild_readiness": "CONDITIONAL_READY_FOR_DESIGN_AND_TOY_GENERATOR",
+    "conditions": [
+      "Treat v2/v3 documentation and schemas as design evidence, not as proof that the historical generator has been reproduced.",
+      "Define a new geometry-only generator and an independent seed/family registry before creating study samples.",
+      "Keep algorithm input and evaluator truth separate, with opaque identities and independent tracklet permutations.",
+      "Validate geometry, noise, timestamps, identity mapping, and deterministic replay against independently written checks.",
+      "Do not merge the new version's metrics with historical v2/v3 results or the separate v4 image dataset.",
+      "Do not open the frozen test split to tune parameters or claim an independent holdout from old v3."
+    ],
+    "next_step": "Specify v3_rebuild_v1 scope, data model, seed lineage, split plan and toy invariants, then implement only the generator smoke prototype before full generation."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "address_space_bytes": 2147483648,
+  "archived_stream_overlap_rejected": true,
+  "artifact_sha256": {
+    "dualstar_assoc/dualstar/__init__.py": "c000aee2bae87fe282469f2e86b65b651181af734ad74d71cd8d221bafdaeb7c",
+    "dualstar_assoc/dualstar/f0.py": "bbfcc54ea5928b5207a9f14698c25b26e1329334da347b92bab98deee6de2d09",
+    "dualstar_assoc/dualstar/io/__init__.py": "a4c0a26c4a3c31ddb06b8a8a7f760413b089c127f3342863b9d14c3951e4d56a",
+    "dualstar_assoc/dualstar/io/v4_reader.py": "f8c5a1c2b428d7a0e93e9476ae1c544390c67f01ee7afd7f54c1837d54003131",
+    "dualstar_assoc/tests/test_v4_1_g1_sampling.py": "02ff9bec0b47909873df2b3557e6eea5f52753f050fdb4663c46d5357bc09c78",
+    "reports/20261120_v4_1_full_dev_v1_registration.json": "7f09e82aab71ce0ce8fd3b40dddea85908f3103489692edc07c115b40f24b224",
+    "scripts/audit_v4_1_g1_artificial.py": "bfda8d19a94b7e90d6b53abe8c6404f6c695d7100d54d273d9809bccf87bc1e1",
+    "scripts/run_v4_1_g1_artificial.py": "8d5f473af89f03fed4cb61985bd0491e36a890a6f6f68d25346b8106b247662c",
+    "scripts/run_v4_1_g1_artificial_screen.sh": "be763d5e0f20377919d147421f1eb771a0c6eaffdc2e815a8a345f2c86932d7a",
+    "scripts/v4_1_dev_public_probe.py": "0fac5b74ef31b4df237b4c192d33cb6e4f550deb1ea9091c0d2000c49da6c08b",
+    "scripts/v4_1_g1_sampling.py": "edb23c060b94e0af9868c05d5bbe857534ec7bb125f709d86427a7a8c688d916",
+    "scripts/v4_candidate_artifacts.py": "a5533e8a488ef232541c0129320aabadf5af51d31c7685717b41519a81928615",
+    "scripts/v4_f0_worker.py": "f1e65d3824d67befefb99839ee257ef079af4dd14170b8ec541f791745cb3603",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/design.py": "a862df586b8d30b16f002de88130f9961d290efd9b48ab4487b61ebb81b9ed32",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/generate.py": "ef127ca047f02879f6872abd588df95b915182e297c0dfdcedf4774feeab3750",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/legacy_geometry.py": "0841d5ca8a2faea2b6fbbd79a5da1a0b8b9b1d46dfab7d885a9b357a1f77be8f",
+    "\u53cc\u661f\u89c6\u89c9\u76ee\u6807\u5339\u914d\u65b9\u6848/\u4ea4\u4ed8/\u53cc\u661f\u7814\u7a76\u6570\u636e\u96c6_v4/src/orbit_core.py": "53e7164a90ffa745b3a5b5a803bc8a0ec57f8e4ca7f74e81719ed320f57f5028"
+  },
+  "artificial_view_sha256": "fcf5f4381ef3ac6aaeeb1f5dbe3b5ae97018234fd1d6c100b18c0ac46e75206d",
+  "counts_per_role": {
+    "check": {
+      "6": 10,
+      "8": 10
+    },
+    "select": {
+      "6": 10,
+      "8": 10
+    },
+    "test": {
+      "6": 10,
+      "8": 10
+    }
+  },
+  "environment": {
+    "Pillow": "13.0.0",
+    "executable": "/home/ps/anaconda3/envs/shuangxing/bin/python",
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "fixture_baseline_counts": {
+    "0.3": 31,
+    "3.0": 29
+  },
+  "fixture_slots": 60,
+  "formal_seeds_or_roster_created": false,
+  "generation_authorized": false,
+  "geometry_cases": [
+    {
+      "absolute_error_m": 6.986624612181913e-10,
+      "baseline_km": 0.3,
+      "measured_baseline_m": 299.99999999930134,
+      "n": 6
+    },
+    {
+      "absolute_error_m": 2.728938852669671e-09,
+      "baseline_km": 3.0,
+      "measured_baseline_m": 3000.000000002729,
+      "n": 6
+    },
+    {
+      "absolute_error_m": 1.6183321349672042e-10,
+      "baseline_km": 0.3,
+      "measured_baseline_m": 300.00000000016183,
+      "n": 8
+    },
+    {
+      "absolute_error_m": 2.130946086253971e-09,
+      "baseline_km": 3.0,
+      "measured_baseline_m": 3000.000000002131,
+      "n": 8
+    }
+  ],
+  "images_rendered": 0,
+  "old_payloads_accessed": false,
+  "reference_draw_parity": [
+    6,
+    8,
+    6,
+    8
+  ],
+  "release_authorized": false,
+  "scoring_authorized": false,
+  "source_only_isolation_verified": true,
+  "split_sha256": "e3623f473cc7483d65d03489e02f7a461dbd9f61ddadb972c9f9f06e7f28b851",
+  "status": "ARTIFICIAL_SAMPLING_INTERFACE_PASSED_NO_AUTHORIZATION",
+  "tampered_split_rejected": true,
+  "thread_counts": [
+    1,
+    1
+  ],
+  "unique_slot_level_seeds": 360
+}

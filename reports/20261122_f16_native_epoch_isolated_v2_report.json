@@ -1,0 +1,6195 @@
+{
+  "run_id": "20261122_f16_native_epoch_isolated_v2",
+  "status": "passed_native_isolated_development_prefix",
+  "recorded_at": "2026-11-22T14:05:49.667855+08:00",
+  "method": "f16-native-epoch-separator-prototype-v1",
+  "formal_reference_admitted": false,
+  "declared_role": "public_development_only",
+  "policy": {
+    "observations_read": true,
+    "truth_read": false,
+    "association_solver_runs": 3,
+    "calibration_or_test_algorithm_runs": 0,
+    "native_solver": true,
+    "independent_replay": true,
+    "file_isolation": "bwrap",
+    "resource_isolation": "systemd cgroup v2"
+  },
+  "cases": {
+    "061f0a8a68cf59d3": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_061f0a8a68cf59d3_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_061f0a8a68cf59d3_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/061f0a8a68cf59d3",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287823122947650"
+        ],
+        "returncode": 0,
+        "started_ns": 8287763123657294,
+        "finished_ns": 8287763515276791,
+        "elapsed_seconds": 0.391619497,
+        "stdout_sha256": "10a0cd3f4a4757f2ddb3787ad60f0333a58bea380d510041f28b1dc0f7e1f333",
+        "log_sha256": "bb9e0af3adbea056ddb8ad78c075b65fa37363297c53c9ec2b15e6e29c4b1ca0",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "4930574559260ea258e0ba137a99b2f3a840673de6a78d4b864f36a977942c53",
+            "published_ns": 8287763491694525
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "probe_budget",
+            "probe_count": 14,
+            "split_count": 6,
+            "artifact_sha256": "4930574559260ea258e0ba137a99b2f3a840673de6a78d4b864f36a977942c53",
+            "finished_ns": 8287763492034463
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_061f0a8a68cf59d3_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_061f0a8a68cf59d3_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/061f0a8a68cf59d3.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/061f0a8a68cf59d3",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287823122947650"
+        ],
+        "returncode": 0,
+        "started_ns": 8287763515828763,
+        "finished_ns": 8287763771036466,
+        "elapsed_seconds": 0.255207703,
+        "stdout_sha256": "890914e1f4da62ffcd4d2904a3cff8b697ef49eea2242abb80a93ee3a8b3d1c6",
+        "log_sha256": "0ad530d8448d74809b78df6200de5b459f76b7f55eddd34eb3b4198e5dbd6c65",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "04f2901a7eee02f929ceb5957cfa4bee9988cb4afa0f3dbb98c9dbb4310dcd4b",
+            "replay_done_ns": 8287763748050321
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "061f0a8a68cf59d3",
+        "contract_sha256": "fb30372f0648e74e08644105591c95accb4477205d76806894a911dda6a308e5",
+        "search_sha256": "4930574559260ea258e0ba137a99b2f3a840673de6a78d4b864f36a977942c53",
+        "summary_sha256": "04f2901a7eee02f929ceb5957cfa4bee9988cb4afa0f3dbb98c9dbb4310dcd4b",
+        "summary": {
+          "interval": [
+            0,
+            5
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": null,
+          "mapping": [],
+          "state": "undetermined",
+          "confirmed_match": false,
+          "frontier": {
+            "R000000": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R000001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R00001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R0001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R1": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 5,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 5,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 7,
+          "product_frontier_count": 56,
+          "unchecked_cells": 50,
+          "counts": {
+            "probe": 14,
+            "rotate": 6,
+            "sphere": 0
+          },
+          "local_verified_exclusions": 0,
+          "midpoints": {},
+          "logical_stop": "probe_budget"
+        },
+        "replay_done_ns": 8287763748050321,
+        "deadline_ns": 8287823122947650,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.625102671,
+      "artifact_sha256": "4930574559260ea258e0ba137a99b2f3a840673de6a78d4b864f36a977942c53",
+      "summary": {
+        "interval": [
+          0,
+          5
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": null,
+        "mapping": [],
+        "state": "undetermined",
+        "confirmed_match": false,
+        "frontier": {
+          "R000000": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R000001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R00001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R0001": {
+            "rotation_lower": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R1": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 5,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 5,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 7,
+        "product_frontier_count": 56,
+        "unchecked_cells": 50,
+        "counts": {
+          "probe": 14,
+          "rotate": 6,
+          "sphere": 0
+        },
+        "local_verified_exclusions": 0,
+        "midpoints": {},
+        "logical_stop": "probe_budget"
+      }
+    },
+    "3f07a7f2ce955a86": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_3f07a7f2ce955a86_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_3f07a7f2ce955a86_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/3f07a7f2ce955a86",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287823771416302"
+        ],
+        "returncode": 0,
+        "started_ns": 8287763772161723,
+        "finished_ns": 8287764251029459,
+        "elapsed_seconds": 0.478867736,
+        "stdout_sha256": "e549426082d41619f7bbe1e7430f8a081a1b66ebbcd52076fa84d2749f9575fb",
+        "log_sha256": "eb41f8582db29f9008d09c6a2d49328f94827348ef0ca9a29d60f237a88c389d",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "e458788c39ba3353aabdf2f47b396afbfd3366c9b1c89d52d2febba6c17420ab",
+            "published_ns": 8287764227574530
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "probe_budget",
+            "probe_count": 14,
+            "split_count": 6,
+            "artifact_sha256": "e458788c39ba3353aabdf2f47b396afbfd3366c9b1c89d52d2febba6c17420ab",
+            "finished_ns": 8287764227929846
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_3f07a7f2ce955a86_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_3f07a7f2ce955a86_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/3f07a7f2ce955a86.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/3f07a7f2ce955a86",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287823771416302"
+        ],
+        "returncode": 0,
+        "started_ns": 8287764251365266,
+        "finished_ns": 8287764516904701,
+        "elapsed_seconds": 0.265539435,
+        "stdout_sha256": "bb66fd6d7192a80ae0ff87585fe4c9c622f69b01cf25dcd7a13b0848fa1c1fd0",
+        "log_sha256": "0286e917088b0438f6ceed62b0a547d2d563b3fa6e9180dbe46269d5cb60d3f8",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "ac29f7e551c65a76e9bd720d7cdcde75da10db4a4489470177b1b030704c8785",
+            "replay_done_ns": 8287764493427751
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "3f07a7f2ce955a86",
+        "contract_sha256": "6dce39d35cae9cd0a8e9170ddecdf8e02f0f778b7587eccd64205a5f2ea58af3",
+        "search_sha256": "e458788c39ba3353aabdf2f47b396afbfd3366c9b1c89d52d2febba6c17420ab",
+        "summary_sha256": "ac29f7e551c65a76e9bd720d7cdcde75da10db4a4489470177b1b030704c8785",
+        "summary": {
+          "interval": [
+            0,
+            7
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": null,
+          "mapping": [],
+          "state": "undetermined",
+          "confirmed_match": false,
+          "frontier": {
+            "R000000": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R000001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R00001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R0001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R1": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 7,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 7,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 7,
+          "product_frontier_count": 56,
+          "unchecked_cells": 50,
+          "counts": {
+            "probe": 14,
+            "rotate": 6,
+            "sphere": 0
+          },
+          "local_verified_exclusions": 0,
+          "midpoints": {},
+          "logical_stop": "probe_budget"
+        },
+        "replay_done_ns": 8287764493427751,
+        "deadline_ns": 8287823771416302,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.722011449,
+      "artifact_sha256": "e458788c39ba3353aabdf2f47b396afbfd3366c9b1c89d52d2febba6c17420ab",
+      "summary": {
+        "interval": [
+          0,
+          7
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": null,
+        "mapping": [],
+        "state": "undetermined",
+        "confirmed_match": false,
+        "frontier": {
+          "R000000": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R000001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R00001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R0001": {
+            "rotation_lower": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R1": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 7,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 7,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 7,
+        "product_frontier_count": 56,
+        "unchecked_cells": 50,
+        "counts": {
+          "probe": 14,
+          "rotate": 6,
+          "sphere": 0
+        },
+        "local_verified_exclusions": 0,
+        "midpoints": {},
+        "logical_stop": "probe_budget"
+      }
+    },
+    "6a5cd909e1b1bc3f": {
+      "search": {
+        "phase": "search",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_6a5cd909e1b1bc3f_search",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_6a5cd909e1b1bc3f_search",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/6a5cd909e1b1bc3f",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "search",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287824517378218"
+        ],
+        "returncode": 0,
+        "started_ns": 8287764518139520,
+        "finished_ns": 8287765101248315,
+        "elapsed_seconds": 0.583108795,
+        "stdout_sha256": "20d0a5d9287c55a80c1bc5967b226ccbf088cba55223d0522fe24f2259965c36",
+        "log_sha256": "ff9cc34173dd0bab078661a6c7fff06b0822cf7581ac1a970dd8e5fcb7caa6bc",
+        "events": [
+          {
+            "event": "checkpoint",
+            "stage": "final",
+            "sha256": "b112d78a654d451124bd0de6431048065fe2387eb4927fba43d70a479621d0f1",
+            "published_ns": 8287765075768676
+          },
+          {
+            "event": "result",
+            "logical_budget_complete": true,
+            "stop_reason": "probe_budget",
+            "probe_count": 14,
+            "split_count": 6,
+            "artifact_sha256": "b112d78a654d451124bd0de6431048065fe2387eb4927fba43d70a479621d0f1",
+            "finished_ns": 8287765076117365
+          }
+        ]
+      },
+      "verify": {
+        "phase": "verify",
+        "unit": "20261122_f16_native_epoch_isolated_v2_3351936_6a5cd909e1b1bc3f_verify",
+        "command": [
+          "systemd-run",
+          "--user",
+          "--wait",
+          "--pipe",
+          "--collect",
+          "--unit=20261122_f16_native_epoch_isolated_v2_3351936_6a5cd909e1b1bc3f_verify",
+          "--property=Type=exec",
+          "--property=KillMode=control-group",
+          "--property=KillSignal=SIGKILL",
+          "--property=MemoryMax=2147483648",
+          "--property=MemorySwapMax=0",
+          "--property=TasksMax=8",
+          "--property=OOMPolicy=kill",
+          "--property=RuntimeMaxSec=60s",
+          "--",
+          "/usr/bin/bwrap",
+          "--die-with-parent",
+          "--new-session",
+          "--unshare-all",
+          "--cap-drop",
+          "ALL",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--ro-bind",
+          "/home/ps/anaconda3/envs/shuangxing",
+          "/runtime",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/dualstar_assoc",
+          "/app/dualstar_assoc",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/scripts/f16_native_worker.py",
+          "/app/scripts/f16_native_worker.py",
+          "--ro-bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/data/v3_public/solver_input/6a5cd909e1b1bc3f.jsonl",
+          "/input/scene.jsonl",
+          "--bind",
+          "/home/DATA/Downloads/UsrSourceCode/ZhangPan/shuangxing/runs/20261122_f16_native_epoch_isolated_v2/6a5cd909e1b1bc3f",
+          "/output",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--remount-ro",
+          "/",
+          "--chdir",
+          "/app",
+          "--setenv",
+          "PATH",
+          "/runtime/bin:/usr/bin",
+          "--setenv",
+          "PYTHONPATH",
+          "/app/dualstar_assoc",
+          "--setenv",
+          "PYTHONNOUSERSITE",
+          "1",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "--setenv",
+          "HOME",
+          "/tmp",
+          "--setenv",
+          "TZ",
+          "Asia/Shanghai",
+          "--setenv",
+          "OMP_NUM_THREADS",
+          "1",
+          "--setenv",
+          "OPENBLAS_NUM_THREADS",
+          "1",
+          "--setenv",
+          "MKL_NUM_THREADS",
+          "1",
+          "--setenv",
+          "NUMEXPR_NUM_THREADS",
+          "1",
+          "/runtime/bin/python",
+          "-B",
+          "/app/scripts/f16_native_worker.py",
+          "verify",
+          "--session",
+          "/output/session.json",
+          "--deadline-ns",
+          "8287824517378218"
+        ],
+        "returncode": 0,
+        "started_ns": 8287765101573877,
+        "finished_ns": 8287765419661661,
+        "elapsed_seconds": 0.318087784,
+        "stdout_sha256": "a77466b02b9ed4da235e302ee0bc908751104efb982ea71a72d992a42ddd03bb",
+        "log_sha256": "2115cdcce6e716fd748ba1aba719bf9d2b4ff3cb1c22d4a2cdcf60afaa754e3a",
+        "events": [
+          {
+            "event": "verified",
+            "summary_sha256": "ec40b8d876b2fe1cef99b4f5f74fb1f176e3490e0f5e53fada99d95708db7eb1",
+            "replay_done_ns": 8287765393717149
+          }
+        ]
+      },
+      "terminal": {
+        "status": "verified_native_prefix",
+        "scene_id": "6a5cd909e1b1bc3f",
+        "contract_sha256": "3865092f3019d3e93a3fb4034ebd1cbd2f2c5b8d3fcbb090e55a05967812e605",
+        "search_sha256": "b112d78a654d451124bd0de6431048065fe2387eb4927fba43d70a479621d0f1",
+        "summary_sha256": "ec40b8d876b2fe1cef99b4f5f74fb1f176e3490e0f5e53fada99d95708db7eb1",
+        "summary": {
+          "interval": [
+            0,
+            6
+          ],
+          "identity": "not_applicable",
+          "competition": null,
+          "pose_id": null,
+          "mapping": [],
+          "state": "undetermined",
+          "confirmed_match": false,
+          "frontier": {
+            "R000000": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 4,
+                  "forbidden_upper": null,
+                  "checked": true,
+                  "deleted_edges": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      4
+                    ],
+                    [
+                      0,
+                      5
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      1,
+                      5
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      2,
+                      4
+                    ],
+                    [
+                      2,
+                      5
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ],
+                    [
+                      3,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      3,
+                      4
+                    ],
+                    [
+                      3,
+                      5
+                    ],
+                    [
+                      4,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ],
+                    [
+                      4,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ],
+                    [
+                      4,
+                      5
+                    ]
+                  ],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R000001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R00001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R0001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  2
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R001": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R01": {
+              "rotation_lower": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            },
+            "R1": {
+              "rotation_lower": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ]
+              ],
+              "rotation_upper": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "upper": 6,
+              "sphere_frontier": {
+                "T0": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T1": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T2": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T3": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x-",
+                    "y+",
+                    "z+"
+                  ]
+                },
+                "T4": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z-"
+                  ]
+                },
+                "T5": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y-",
+                    "z+"
+                  ]
+                },
+                "T6": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z-"
+                  ]
+                },
+                "T7": {
+                  "upper": 6,
+                  "forbidden_upper": null,
+                  "checked": false,
+                  "deleted_edges": [],
+                  "vertices": [
+                    "x+",
+                    "y+",
+                    "z+"
+                  ]
+                }
+              }
+            }
+          },
+          "rotation_frontier_count": 7,
+          "product_frontier_count": 56,
+          "unchecked_cells": 50,
+          "counts": {
+            "probe": 14,
+            "rotate": 6,
+            "sphere": 0
+          },
+          "local_verified_exclusions": 23,
+          "midpoints": {},
+          "logical_stop": "probe_budget"
+        },
+        "replay_done_ns": 8287765393717149,
+        "deadline_ns": 8287824517378218,
+        "truth_read": false,
+        "calibration_or_test_algorithm_runs": 0,
+        "formal_reference_admitted": false
+      },
+      "elapsed_seconds": 0.876338931,
+      "artifact_sha256": "b112d78a654d451124bd0de6431048065fe2387eb4927fba43d70a479621d0f1",
+      "summary": {
+        "interval": [
+          0,
+          6
+        ],
+        "identity": "not_applicable",
+        "competition": null,
+        "pose_id": null,
+        "mapping": [],
+        "state": "undetermined",
+        "confirmed_match": false,
+        "frontier": {
+          "R000000": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 4,
+                "forbidden_upper": null,
+                "checked": true,
+                "deleted_edges": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    3,
+                    0
+                  ],
+                  [
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    4,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R000001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R00001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                -1,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R0001": {
+            "rotation_lower": [
+              [
+                -1,
+                2
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R001": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R01": {
+            "rotation_lower": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          },
+          "R1": {
+            "rotation_lower": [
+              [
+                0,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ],
+            "rotation_upper": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "upper": 6,
+            "sphere_frontier": {
+              "T0": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T1": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T2": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T3": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x-",
+                  "y+",
+                  "z+"
+                ]
+              },
+              "T4": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z-"
+                ]
+              },
+              "T5": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y-",
+                  "z+"
+                ]
+              },
+              "T6": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z-"
+                ]
+              },
+              "T7": {
+                "upper": 6,
+                "forbidden_upper": null,
+                "checked": false,
+                "deleted_edges": [],
+                "vertices": [
+                  "x+",
+                  "y+",
+                  "z+"
+                ]
+              }
+            }
+          }
+        },
+        "rotation_frontier_count": 7,
+        "product_frontier_count": 56,
+        "unchecked_cells": 50,
+        "counts": {
+          "probe": 14,
+          "rotate": 6,
+          "sphere": 0
+        },
+        "local_verified_exclusions": 23,
+        "midpoints": {},
+        "logical_stop": "probe_budget"
+      }
+    }
+  },
+  "next_action": "Read-only audit and compare the native prefix with the frozen bridge; do not admit formal reference yet."
+}

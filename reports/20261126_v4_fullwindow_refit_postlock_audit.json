@@ -1,0 +1,376 @@
+{
+  "arms": {
+    "U": {
+      "accepted_splits": 0,
+      "admitted": 24,
+      "commit_wall_s": {
+        "count": 32,
+        "max": 42.08231961913407,
+        "median": 30.270527554675937
+      },
+      "design_cells": {
+        "N6_0.3km": {
+          "FN": 10,
+          "FP": 8,
+          "TP": 38,
+          "families": 8,
+          "scene_exact": 4,
+          "scene_exact_rate": 0.5
+        },
+        "N6_3.0km": {
+          "FN": 11,
+          "FP": 5,
+          "TP": 37,
+          "families": 8,
+          "scene_exact": 6,
+          "scene_exact_rate": 0.75
+        },
+        "N8_0.3km": {
+          "FN": 40,
+          "FP": 6,
+          "TP": 24,
+          "families": 8,
+          "scene_exact": 1,
+          "scene_exact_rate": 0.125
+        },
+        "N8_3.0km": {
+          "FN": 26,
+          "FP": 1,
+          "TP": 38,
+          "families": 8,
+          "scene_exact": 4,
+          "scene_exact_rate": 0.5
+        }
+      },
+      "doublefit_wall_s": {
+        "count": 32,
+        "max": 0.0,
+        "median": 0.0
+      },
+      "edges": {
+        "FN": 87,
+        "FP": 20,
+        "TP": 137
+      },
+      "fates": {
+        "feasible_not_selected": 1,
+        "no_complete_truth_bijection": 5,
+        "outside_shortlist": 3,
+        "refused": 8,
+        "selected": 15
+      },
+      "fit_attempts": 0,
+      "losses": {
+        "admission": 48,
+        "association_misses": 19,
+        "extra_edges": 20,
+        "front_end": 20
+      },
+      "refinement_errors": 0,
+      "refusal_primary_reasons": {
+        "MISSING_OBSERVATION": 7,
+        "TRACK_COUNT_MISMATCH": 1
+      },
+      "scene_exact": 15,
+      "terminal_counts": {
+        "candidate": 24,
+        "refused": 8
+      }
+    },
+    "UF": {
+      "accepted_splits": 227,
+      "admitted": 25,
+      "commit_wall_s": {
+        "count": 32,
+        "max": 48.617155434563756,
+        "median": 36.763022953644395
+      },
+      "design_cells": {
+        "N6_0.3km": {
+          "FN": 6,
+          "FP": 6,
+          "TP": 42,
+          "families": 8,
+          "scene_exact": 5,
+          "scene_exact_rate": 0.625
+        },
+        "N6_3.0km": {
+          "FN": 11,
+          "FP": 5,
+          "TP": 37,
+          "families": 8,
+          "scene_exact": 6,
+          "scene_exact_rate": 0.75
+        },
+        "N8_0.3km": {
+          "FN": 28,
+          "FP": 4,
+          "TP": 36,
+          "families": 8,
+          "scene_exact": 3,
+          "scene_exact_rate": 0.375
+        },
+        "N8_3.0km": {
+          "FN": 24,
+          "FP": 0,
+          "TP": 40,
+          "families": 8,
+          "scene_exact": 5,
+          "scene_exact_rate": 0.625
+        }
+      },
+      "doublefit_wall_s": {
+        "count": 32,
+        "max": 8.631496088579297,
+        "median": 6.40695852227509
+      },
+      "edges": {
+        "FN": 69,
+        "FP": 15,
+        "TP": 155
+      },
+      "fates": {
+        "feasible_not_selected": 1,
+        "outside_shortlist": 5,
+        "refused": 7,
+        "selected": 19
+      },
+      "fit_attempts": 6980,
+      "losses": {
+        "admission": 40,
+        "association_misses": 15,
+        "extra_edges": 15,
+        "front_end": 14
+      },
+      "refinement_errors": 0,
+      "refusal_primary_reasons": {
+        "MISSING_OBSERVATION": 6,
+        "TRACK_COUNT_MISMATCH": 1
+      },
+      "scene_exact": 19,
+      "terminal_counts": {
+        "candidate": 25,
+        "refused": 7
+      }
+    }
+  },
+  "batch_id": "20261126_v4_fullwindow_refit_v1",
+  "changed_outcomes": [
+    {
+      "baseline_km": 0.3,
+      "edges": [
+        {
+          "FN": 3,
+          "FP": 2,
+          "TP": 3
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 6
+        }
+      ],
+      "fates": [
+        "no_complete_truth_bijection",
+        "selected"
+      ],
+      "n": 6,
+      "opaque_id": "S0521",
+      "splits": 34
+    },
+    {
+      "baseline_km": 0.3,
+      "edges": [
+        {
+          "FN": 3,
+          "FP": 2,
+          "TP": 5
+        },
+        {
+          "FN": 2,
+          "FP": 2,
+          "TP": 6
+        }
+      ],
+      "fates": [
+        "no_complete_truth_bijection",
+        "outside_shortlist"
+      ],
+      "n": 8,
+      "opaque_id": "S1170",
+      "splits": 34
+    },
+    {
+      "baseline_km": 0.3,
+      "edges": [
+        {
+          "FN": 3,
+          "FP": 2,
+          "TP": 3
+        },
+        {
+          "FN": 2,
+          "FP": 2,
+          "TP": 4
+        }
+      ],
+      "fates": [
+        "no_complete_truth_bijection",
+        "outside_shortlist"
+      ],
+      "n": 6,
+      "opaque_id": "S2560",
+      "splits": 34
+    },
+    {
+      "baseline_km": 0.3,
+      "edges": [
+        {
+          "FN": 8,
+          "FP": 0,
+          "TP": 0
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 8
+        }
+      ],
+      "fates": [
+        "refused",
+        "selected"
+      ],
+      "n": 8,
+      "opaque_id": "S4152",
+      "splits": 17
+    },
+    {
+      "baseline_km": 0.3,
+      "edges": [
+        {
+          "FN": 3,
+          "FP": 2,
+          "TP": 5
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 8
+        }
+      ],
+      "fates": [
+        "no_complete_truth_bijection",
+        "selected"
+      ],
+      "n": 8,
+      "opaque_id": "S5935",
+      "splits": 34
+    },
+    {
+      "baseline_km": 3.0,
+      "edges": [
+        {
+          "FN": 8,
+          "FP": 0,
+          "TP": 0
+        },
+        {
+          "FN": 0,
+          "FP": 0,
+          "TP": 8
+        }
+      ],
+      "fates": [
+        "refused",
+        "selected"
+      ],
+      "n": 8,
+      "opaque_id": "S8818",
+      "splits": 18
+    },
+    {
+      "baseline_km": 3.0,
+      "edges": [
+        {
+          "FN": 2,
+          "FP": 1,
+          "TP": 6
+        },
+        {
+          "FN": 8,
+          "FP": 0,
+          "TP": 0
+        }
+      ],
+      "fates": [
+        "no_complete_truth_bijection",
+        "refused"
+      ],
+      "n": 8,
+      "opaque_id": "S9687",
+      "splits": 17
+    }
+  ],
+  "decision": "PASS_FULLWINDOW_DEV_ONLY",
+  "families": 32,
+  "families_with_splits": 10,
+  "formal_receipt_sha256": "0d6db5039abc42c391187534cc38ab91ff9c07646dfb6a07d45dcccd33b7e34f",
+  "frames": 3904,
+  "known_exclusion_families": 300,
+  "paired_U_to_UF": {
+    "admission_gained": [
+      "S4152",
+      "S8818"
+    ],
+    "admission_lost": [
+      "S9687"
+    ],
+    "complete_paired_shortlist_denominator": 19,
+    "coverage_regressed": [],
+    "coverage_rescued": [],
+    "descriptive_only": false,
+    "families": 32,
+    "fp_difference": -5,
+    "gained": [
+      "S0521",
+      "S4152",
+      "S5935",
+      "S8818"
+    ],
+    "increased_scene_refinement_errors": [],
+    "lost": [],
+    "missing_shared_input_receipts": [],
+    "net_exact_gain": 4,
+    "new_process_or_runtime_failures": [],
+    "new_runtime_or_numeric_failures": [],
+    "resource_exceptions": {
+      "U": [],
+      "UF": []
+    },
+    "stop_reasons": [],
+    "true_mapping_in_pool": {
+      "U": 16,
+      "UF": 16
+    }
+  },
+  "pixels_opened": false,
+  "scope": "registered_development_batch_postlock_diagnostic_not_new_validation",
+  "scored_label_archives_per_original_pass": 64,
+  "solver_invoked": false,
+  "source_sha256": {
+    "engineering_preflight.json": "b11cd17644508adf867b55d2e7b195db0ba8ba09dbb88a83c4bfe4852a81fb4b",
+    "evaluation.json": "6f572e3f41a939dd6f8cc12e87b124265b23e436bd1b9a5f3bbae997cd1202cd",
+    "evaluation_lock.json": "f19b220c93bfae7c134c0f36805fed72041e789e4b39a3c7390ea2fbbba5154c",
+    "evaluation_replay.json": "429b52b1dfb613635630014ed2031dbc7fca3976ef3e4619f41e369931c3aad2",
+    "generation_receipt.json": "01e7a37eb60d4a6124ca56f74e3be1a4e205e1307efb3b650a1186d1f1976465",
+    "generation_registration.json": "b01573be4649eb21ea9ac01220cb15e45a4de4add43ecfabe2d32fa5b64f6b3c",
+    "prediction_registration.json": "64aea2a1b060d551f11f3065ec8d9d6914eba52eb8d5e76d66f74907e678c74b",
+    "predictions/predictions_frozen.json": "38a0e57fe4a748a754b941fa860bf13de180e817c253fa2a5698757f747e0e0a",
+    "reports/20261126_v4_fullwindow_refit_v1_registration.json": "4dc63002484dd8b92f1bc9b2908184fd81fa250f2d83884c1bade32c73719254",
+    "score_authorization.json": "1afeeea329b66adc46b620c5c7d6fd6a54692cd51deec7a7cbc56e3d4a84ee65",
+    "summary.json": "1df7b43056299a45ff23c7282a871c372091cbbfceaadf956df6bb7f9136e2da"
+  },
+  "truth_reopened": false,
+  "unknown_history_excluded": false,
+  "verified_terminal_rows": 64
+}
